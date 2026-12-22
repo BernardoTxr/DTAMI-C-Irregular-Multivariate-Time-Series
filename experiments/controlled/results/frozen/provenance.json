@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "description": "Checksum ledger for the frozen controlled evidence used in the ASOC manuscript.",
+  "public_normalization": [
+    "Renamed the proposed-model machine identifier to dtami_c.",
+    "Omitted repository-revision metadata; numeric result fields are unchanged.",
+    "Derived beta_study.json and beta_study.csv from the three standalone sweeps and the first three beta=0.5 runs in main_results.json."
+  ],
+  "public_reproduction_source_sha256": {
+    "data.py": "4924dcd1807b01231d60c6c4e68fe9180befbd5f95b16cd133df4be2978c1ff2",
+    "models.py": "2b03967ff7d3a04c7856703f40563d717e7f55884fc7bbdb1820186b52eff202",
+    "run_experiment.py": "b362b123fa444f419a0062e94cfaea32bbd05b756617942895e4e6b2357bc720",
+    "run_beta_study.py": "2925d002927678aa3903abafdabd2b06103e50bd046bb2c37f9396afdf1c92c2",
+    "benchmark_inference.py": "64ef7d265ff32d673014efb0093f4eb9af3c43a83e8ac4919c99bd5c5f093e82",
+    "make_figure.py": "13b625652e916d14a7c8be4501738f8456c9643ecba6aa4bc003d7840fa66f58",
+    "requirements.txt": "da6f15b367ca53a8c2ac1c369864992d5815983e847e9842e8460bd788aaa19c"
+  },
+  "source_artifact_sha256": {
+    "main_results.json": "6313f049157bd5f5526b918abad953f956b0ae6cee65e163c34d315b4bf8e45f",
+    "main_results.csv": "20a6c8ab866d94e2e9189d8e04eec89c4e3e6f632770129b10e17bfdb833baae",
+    "beta_0.json": "a91b1377d31638a4e560c72726f3820d11f42964070af5aba9189695eb5d2b10",
+    "beta_0.csv": "7edd1cc9fb591978fe15a248340f7c96f85fc1fd1a4622c4aaa66409bc07ab6e",
+    "beta_0p1.json": "44adea5da390cf42119bfb3f81d0fff8c2381feafece9ea1a2941f95a17f0d9f",
+    "beta_0p1.csv": "980e33023517aaf31e664408f6c26b207c526157b2935a068a2f65edf90faed6",
+    "beta_1.json": "4d7c8252fead837f504c6cc002e31881612f286536bb6e14f7466391bc2fdacc",
+    "beta_1.csv": "48096335245346e7ecc96c3bece45f82c2785a9fa3bc41ae53308fc4a0620256",
+    "inference_benchmark.json": "06b575f130beec9a1fd9c0d19c33745ac42dc54d0b8547d070d443ad328e4965"
+  },
+  "frozen_artifact_sha256": {
+    "main_results.json": "aaf15da3af06ffd8524362b1720835112c278e0b3a6a40949a4e81fcefbc3950",
+    "main_results.csv": "3628b0fe9def062d89694fb355c2f7f952b307fac16404787023884c3cfcc4ac",
+    "beta_0.json": "094f1ede79ced2183a489f2479ab674a701a39be632dcebcb80fb773b7ccbd53",
+    "beta_0.csv": "7ffa4d90d39dc6e936672c423417ee8ceee5113b099e010ab649ced5187a4f9c",
+    "beta_0p1.json": "fc87b0f6103583985f9d408f0d80c4b520dbba47048e01e6e7c0b36145135550",
+    "beta_0p1.csv": "38bcd9ff136387723663315aeebee54fa86b968ef2fc3fc053ef729e5e684e0c",
+    "beta_1.json": "b2a175926c17d8c2694a1e346f64f2c2d2ecb6be28afd1252b01509255cf0cc2",
+    "beta_1.csv": "09463e9f0c4de7dfb6ac1b138bf862ec28e0ae87b3505da615934e99be64f9f8",
+    "beta_study.json": "2e2975174ea763ff7a95d2a7abf9d318f720d09a55dbcc80f88ff59f5e78586c",
+    "beta_study.csv": "1b92f010591d67866c52b9cc998c10b0fd243120137521530a9b3bece9299b2a",
+    "inference_benchmark.json": "04c820f0cf15bd167cb40a30c7139876f4e50d6130ef9c5064ffe936c26b8435"
+  }
+}

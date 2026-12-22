@@ -1,0 +1,13 @@
+{
+  "access": "384 noisy training prefixes of 24 observations each provide three shared frequency centers; prediction reads 24 noisy prefix observations and target timestamps only. No scored test series provides suffix observations to this control.",
+  "centers": "../../classical_reference/results/fit_prefix.json",
+  "centers_sha256": "ec1ebc4c155b9485d9a0f546607bd1c8a3079c21543f6898f5f9156f5bd22a97",
+  "common_informed_driver_sha256": "0db85c21403002ff8cb94ea415f2f87bdf903add205eafcf3383347a97195d00",
+  "past_only_driver_sha256": "75ce316aab3e613271872465a7975df7579d5cb85f6e7d1f81b3fd0579f558df",
+  "seeds": [2024,2025,2026,2027,2028],
+  "intervals": "Uniform independent jitter from -0.5 to +0.5 cycles/unit around training-only prefix-fit centers, seed offset 84171. Compare with two-sided informed checkpoint with the same jitter and non-frequency parameters.",
+  "training": "Reuse identical single Adam, initial shared LR 0.003, validation plateau and guarded updates, same noisy train/validation gaps. Earliest minimum noisy validation MSE selects checkpoint. No epoch cap.",
+  "holdout_seed": 44004,
+  "n_test": 192,
+  "comparison": "Pair clean gap MSE on each trajectory and seed with two-sided peak-initialized predictions. Also record one-to-one fitted modes, +/-0.125 cycles/unit all-three criterion, stop counts, hashes, sample SD; no result selection."
+}

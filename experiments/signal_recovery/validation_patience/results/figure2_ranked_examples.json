@@ -1,0 +1,41 @@
+{
+  "holdout_seed": 44004,
+  "training_seed": 2024,
+  "holdout_tracks": 192,
+  "channel": "first mixed observed channel (zero-based column 0)",
+  "selection_rule": "First row repeats prespecified trajectory 0 for comparison. Remaining rows rank all 192 tracks by ascending eight-query clean-channel RMSE; ties use original zero-based trajectory index. One-based nearest rank ceil(p*n).",
+  "case_labels": [
+    "original",
+    "p50",
+    "p90"
+  ],
+  "target_percentiles": [
+    null,
+    50,
+    90
+  ],
+  "one_based_ranks": [
+    63,
+    96,
+    173
+  ],
+  "zero_based_test_ids": [
+    0,
+    75,
+    26
+  ],
+  "channel_1_rmse": [
+    0.08287753531040062,
+    0.10083934465825606,
+    0.16137535744253406
+  ],
+  "observation_layout": "24 noisy prefix values, 8 hidden interior values, 12 noisy suffix values; only context_noisy enters the model.",
+  "dense_curve": "Physical simulator evaluated on 801 times [0,2] using the original seeded amplitudes/phases, recovered only after ranking. All 192 x 44 x 3 clean samples reproduced bit-for-bit after the original float32 cast.",
+  "hashes": {
+    "seed_2024.pt": "baa4a6d07f2c265d193980a90576df789b8fefe32832506ecbde144265911611",
+    "seed_2024_holdout.npz": "3c8c01d9914f87b52c44ebe9ff19593ff9244b99e2e7f98f086b3f3bd9d44b76",
+    "summary.json": "bc2f94c5edeff0377fd97abaebd3a05adc035407ba8cd385bd4a3751ab009e03",
+    "ranked_figure_data.py": "5bb2ae1041db519bb338e7c85fde4965fd41d67fca43e137c28be189cdf232ef",
+    "figure2_ranked_examples.npz": "7c5b88fe864b8c4807fced52b5129fa9f1925143bf8a23ad79fd763981f3eeb9"
+  }
+}

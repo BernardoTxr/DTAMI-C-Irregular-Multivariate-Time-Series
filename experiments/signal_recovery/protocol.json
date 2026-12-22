@@ -1,0 +1,20 @@
+{
+  "study": "Three-component recovery with the current causal DTAMI-C adapter",
+  "frequencies": [1.0, 2.25, 3.75],
+  "decay_rates": [0.15, 0.45, 0.75],
+  "mix_numerator": [[2, -2, 1], [1, 2, 2], [-2, -1, 2]],
+  "mix_denominator": 3.0,
+  "time_windows": [[0.0, 0.8], [0.8, 1.2], [1.2, 2.0]],
+  "point_counts": [24, 8, 12],
+  "amplitude_range": [0.6, 1.4],
+  "channel_noise_sd": 0.05,
+  "split_sizes": {"train": 384, "validation": 96, "test": 192},
+  "split_seeds": {"train": 11001, "validation": 22002, "test": 33003},
+  "training_seeds": [2024, 2025, 2026, 2027, 2028],
+  "width": 6,
+  "beta": 0.5,
+  "adam_lr": 0.003,
+  "batch_size": 48,
+  "max_epochs": 100,
+  "patience": 15
+}

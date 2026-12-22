@@ -1,0 +1,49 @@
+% Shared scales and typography for both real-data forecasting studies.
+\centering
+\tikzset{
+  efficiency/other/.style={draw=black!75,fill=black!19,line width=.35pt},
+  efficiency/focal/.style={draw=blue!45!black,fill=blue!45!black,line width=.35pt},
+  efficiency/label/.style={inner sep=.5pt,font=\sffamily\fontsize{7.3}{8.5}\selectfont},
+  efficiency/link/.style={draw=black!55,line width=.35pt}
+}
+\def\forecastmarker#1#2#3{%
+  \draw[efficiency/#3] (#1) circle[radius=#2pt];
+  \coordinate (#1north) at ([yshift=#2pt]#1);
+  \coordinate (#1south) at ([yshift=-#2pt]#1);}
+\def\forecastbubble#1#2#3#4#5#6{%
+  \coordinate (#1) at (axis cs:#2,#3);
+  \ifnum\forecastphase=1\relax
+    \forecastmarker{#1}{#4}{#6}%
+  \else
+    \forecastmarker{#1}{#5}{#6}%
+  \fi}
+\def\forecastkey#1#2{%
+  \tikz[baseline=-2.5pt]{\draw[efficiency/other] (0,0) circle[radius=#2pt];}\kern2pt #1}
+\def\forecastphaseplot#1{%
+\def\forecastphase{#1}%
+\begin{tikzpicture}
+\begin{axis}[
+  scale only axis, width=.78\linewidth, height=4.25cm,
+  xmode=log, xmin=1000, xmax=4200000, forecast MSE axis,
+  xtick={1000,10000,100000,1000000}, xticklabels={1k,10k,100k,1M},
+  axis lines=left, axis line style={-,black!65,thin}, tick align=outside,
+  minor x tick num=0, ymajorgrids, grid style={black!12}, scaled y ticks=false,
+  tick label style={font=\footnotesize}, label style={font=\small},
+  xlabel={Trainable parameters}, ylabel={Test MSE},
+  ylabel style={yshift=-.4ex}, clip=false]
+  \input{\studyfigdir/\forecaststudy_points.tex}
+  \forecastlabels
+\end{axis}
+\end{tikzpicture}}
+\noindent
+\begin{minipage}[t]{.491\linewidth}
+  \centering\forecastphaseplot{1}
+  \studypanelcaption{a}{Peak training memory}
+\end{minipage}\hfill
+\begin{minipage}[t]{.491\linewidth}
+  \centering\forecastphaseplot{2}
+  \studypanelcaption{b}{Peak inference memory}
+\end{minipage}
+\par\vspace{5pt}
+{\centering\sffamily\fontsize{8}{10}\selectfont
+  Peak GPU memory (MiB)\hspace{7pt}\input{\studyfigdir/\forecaststudy_sizes.tex}\par}

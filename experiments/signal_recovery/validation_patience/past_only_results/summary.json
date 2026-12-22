@@ -1,0 +1,43 @@
+{
+  "holdout_seed": 44004,
+  "test_trajectories": 192,
+  "seeds": [
+    {
+      "seed": 2024,
+      "selected_epoch": 559,
+      "reduction_epoch": 551,
+      "stopped_epoch": 560,
+      "clean_channel_mse": 0.0005570423126514566
+    },
+    {
+      "seed": 2025,
+      "selected_epoch": 175,
+      "reduction_epoch": 166,
+      "stopped_epoch": 175,
+      "clean_channel_mse": 0.0012865192689747863
+    },
+    {
+      "seed": 2026,
+      "selected_epoch": 79,
+      "reduction_epoch": 69,
+      "stopped_epoch": 79,
+      "clean_channel_mse": 0.1422071235675271
+    },
+    {
+      "seed": 2027,
+      "selected_epoch": 48,
+      "reduction_epoch": 40,
+      "stopped_epoch": 48,
+      "clean_channel_mse": 0.13301761104986964
+    },
+    {
+      "seed": 2028,
+      "selected_epoch": 72,
+      "reduction_epoch": 61,
+      "stopped_epoch": 72,
+      "clean_channel_mse": 0.03880833905498696
+    }
+  ],
+  "mean_clean_gap_mse": 0.06317532705080198,
+  "sample_sd": 0.06976566797333003
+}

@@ -1,0 +1,62 @@
+{
+  "method": "peak-initialized two-sided DTAMI-C",
+  "training_seed": 2024,
+  "holdout_seed": 44004,
+  "holdout_tracks": 192,
+  "channel": "first mixed observed channel (zero-based column 0)",
+  "selection": "Original ID 0, nearest ranks ceil(.5*n) and ceil(.9*n) by ascending channel-1 eight-query clean RMSE, ties in index order.",
+  "case_labels": [
+    "original",
+    "p50",
+    "p90"
+  ],
+  "target_percentiles": [
+    null,
+    50,
+    90
+  ],
+  "one_based_ranks": [
+    150,
+    96,
+    173
+  ],
+  "zero_based_test_ids": [
+    0,
+    29,
+    60
+  ],
+  "channel_1_rmse": [
+    0.038897712685709726,
+    0.03107971807712027,
+    0.049558929292591376
+  ],
+  "observed_query_clean_maxima": [
+    {
+      "test_id": 0,
+      "time": 0.9818745255470276,
+      "clean": 0.9721393585205078,
+      "prediction": 1.008864402770996
+    },
+    {
+      "test_id": 29,
+      "time": 0.8451792001724243,
+      "clean": 0.076726533472538,
+      "prediction": 0.13917505741119385
+    },
+    {
+      "test_id": 60,
+      "time": 0.8912943005561829,
+      "clean": 0.8364102244377136,
+      "prediction": 0.7514355778694153
+    }
+  ],
+  "dense_curve": "Exact generator amplitudes and phases replayed only after inference and ranking; clean samples verified bitwise across the entire cohort.",
+  "hashes": {
+    "seed_2024.pt": "540f9f1abb3c87a54729fc9e3197688c6709ae15a635329af23d140f10aae4b4",
+    "seed_2024_holdout.npz": "3f83df446a0831525499ec1114dff3795d27283f2d7e4425e40aefc78340ed6c",
+    "summary.json": "baf7fb641c891e3718967341365b48992e424babc222dddc5f1b7011fef727c1",
+    "figure_examples.py": "406c8e133e316dfdcaef37fcde0bb67198ec13fc1096c80c000a24db4fc023ff",
+    "ranked_figure_data.py": "5bb2ae1041db519bb338e7c85fde4965fd41d67fca43e137c28be189cdf232ef",
+    "figure2_ranked_examples.npz": "5107f96f79c93c8818faf5b1f30096b2735102fc11a3b55cb00a56f0debbaa7e"
+  }
+}

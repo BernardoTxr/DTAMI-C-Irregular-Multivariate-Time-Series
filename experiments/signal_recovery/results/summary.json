@@ -1,0 +1,97 @@
+{
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "test_trajectories": 192,
+  "test_queries_per_trajectory": 8,
+  "clean_channel_mse": {
+    "mean": 0.08278320396172181,
+    "sample_sd": 0.06069150773866633
+  },
+  "component_mse": {
+    "mean": [
+      0.16959605664305216,
+      0.05151716999197313,
+      0.027236385814688412
+    ],
+    "sample_sd": [
+      0.20519836895907237,
+      0.08917384966978308,
+      0.05371722840134418
+    ]
+  },
+  "component_correlation": {
+    "mean": [
+      0.6486541370128543,
+      0.7967491055372593,
+      0.8068512378142192
+    ],
+    "sample_sd": [
+      0.44722265397506217,
+      0.3910491683297004,
+      0.40260765007051386
+    ]
+  },
+  "last_observation": {
+    "clean_channel_mse": 0.4975825601671593,
+    "component_mse": [
+      0.6618750548412264,
+      0.5054877297021619,
+      0.3253848959380676
+    ],
+    "component_correlation": [
+      0.17145084617571643,
+      -0.10312459156723125,
+      -0.07478061860972823
+    ]
+  },
+  "zero_prediction_mse": 0.2461356371641159,
+  "improved_over_last_observation_seeds": 5,
+  "initial_frequency_mae": {
+    "mean": 0.9800072193145752,
+    "sample_sd": 0.5103192664264823
+  },
+  "trained_frequency_mae": {
+    "mean": 0.8694279352823895,
+    "sample_sd": 0.524507328114047
+  },
+  "initial_decay_mae": {
+    "mean": 0.5510910900433859,
+    "sample_sd": 0.2626637252105511
+  },
+  "trained_decay_mae": {
+    "mean": 0.4460350747592748,
+    "sample_sd": 0.3576703978865189
+  },
+  "decreased_frequency_mae_seeds": 4,
+  "decreased_decay_mae_seeds": 3,
+  "hashes": {
+    "models/DTAMI_C.py": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+    "loss_fns/MSE.py": "4bbb59a675774e7343901e929c7bf19a1e6e57bdbeefca810c3f216a0170fda9",
+    "experiments/signal_recovery/protocol.json": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+    "experiments/signal_recovery/run.py": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399"
+  },
+  "artifact_sha256": {
+    "first_test_trajectory.npz": "bb64ab99d0226e33540ddb53762a9967e0f50e4aa3af818aa612778baba56be4",
+    "seed_2024.json": "ef92082cd2c0fac5a267db0adabd879c40c3c1eba3f5a565d44e7589e6f74d6a",
+    "seed_2024.pt": "6fe257a9f233088b7e62e4c4f4597aa88da9b58f41b0eddb985ca27d54c148dc",
+    "seed_2024_predictions.npz": "7bd6a9f0f0dce765961d7d1cd3920a4f5830758c99675c8e581fd517b67c1cdf",
+    "seed_2025.json": "c213e1cde88d86bc543b2a6ddef15fc40efb5a91d86d785234426739677256ce",
+    "seed_2025.pt": "e2ffb96b105213533730c75e2d39464f9380f0ec4d53435a9978aacd00f1b3ce",
+    "seed_2025_predictions.npz": "80d002b5b3d297dd08a1aa5a83b1cb2b399c31c09f9b81cfa16ff40a8cd5043f",
+    "seed_2026.json": "98d74cafea652ead50345925749490b8579213e2b65ed4733d1ed943655296dc",
+    "seed_2026.pt": "71f28ade7a4fd254dac64be5fe526ec2ff9f6fdbc5ea559fd43bee928a6805dc",
+    "seed_2026_predictions.npz": "357606acc6ee431e748d6772630e652ae4239160d929f94392d30995b0912566",
+    "seed_2027.json": "6a7c925c56d273f559fa822d2be9e949b8144dd15d039fb2655c8aac3affbc45",
+    "seed_2027.pt": "8249c9868ca44c23d848e6ff52013a4280e1424fafee0eddc41948fee5f93950",
+    "seed_2027_predictions.npz": "ccf223f2ebf668aec8b6831e694f8de14f641ae6174b76632460eaf8b98d9d24",
+    "seed_2028.json": "5e753cf82c043a8e90792eff21e878458224b0e735063b0922493f8a305b3463",
+    "seed_2028.pt": "cdfddb4da2eca0cf1b45aa60a2d3b892a3ed29495acc6673c7f3899f6f756571",
+    "seed_2028_predictions.npz": "1b1cb6d6c607161a61932573da721752e4f78813f9413a286c32dd06178b583a"
+  },
+  "verified": "Fresh initial spectra and strict checkpoint reloads on all five seeds; regenerated fixed holdout data and exact test predictions."
+}

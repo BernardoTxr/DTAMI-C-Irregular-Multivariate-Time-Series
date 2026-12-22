@@ -1,0 +1,36 @@
+{
+  "notebook": "https://github.com/reml-lab/hetvae/blob/cb45e0996b47dbcb279e5afae497ff8744f78972/src/synthetic_data_interpolation.ipynb",
+  "notebook_sha256": "0e62e63373ffc2501af70379cb45907f998f48759e0dd30b8f3e5d11ec88a006",
+  "paper": "https://openreview.net/pdf?id=Az7opqbQE-3",
+  "model": "HeTVAE (notebook configuration)",
+  "model_seed": 0,
+  "epoch": 2000,
+  "mse_objective_weight": 0.0,
+  "test_latent_samples": 100,
+  "test_trajectories": 400,
+  "grid_points": 51,
+  "observed_points": 25,
+  "validation_log": {
+    "nll": -0.1496,
+    "mse": 0.05,
+    "mae": 0.167,
+    "mean_mse": 0.0499,
+    "mean_mae": 0.1669
+  },
+  "test_log": {
+    "nll": -0.1901,
+    "mse": 0.0446,
+    "mae": 0.1587,
+    "mean_mse": 0.0445,
+    "mean_mae": 0.1586
+  },
+  "point_prediction_metrics": [
+    "mean_mse",
+    "mean_mae"
+  ],
+  "qualitative_comparators": [
+    "STGP",
+    "HTVAE mTAN",
+    "HeTVAE"
+  ]
+}

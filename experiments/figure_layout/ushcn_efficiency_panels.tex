@@ -1,0 +1,18 @@
+\begingroup
+\def\forecaststudy{ushcn_efficiency}
+\pgfplotsset{forecast MSE axis/.style={ymin=.105, ymax=.64, ytick={.2,.3,.4,.5,.6},
+    yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=1}}}
+\def\forecastlabels{%
+  \node[efficiency/label,below=4pt] at (apn) {APN};
+  \node[efficiency/label,below=4pt,text=blue!45!black] at (dtami) {DTAMI-C};
+  \node[efficiency/label,below=7pt] at (warp) {Warpformer};
+  \node[efficiency/label,below=6.5pt] at (hyper) {HyperIMTS};
+  \draw[efficiency/link] ([xshift=-1pt,yshift=3pt]ode) -- ([xshift=-8pt,yshift=13pt]ode);
+  \node[efficiency/label,anchor=south] at ([xshift=-12pt,yshift=13pt]ode) {Latent ODE};
+  \draw[efficiency/link] ([xshift=1pt,yshift=3.5pt]grud) -- ([xshift=7pt,yshift=21pt]grud);
+  \node[efficiency/label,anchor=south] at ([xshift=7pt,yshift=21pt]grud) {GRU-D};
+  \draw[efficiency/link] ([xshift=2pt,yshift=6pt]tpatch) -- ([xshift=9pt,yshift=12pt]tpatch);
+  \node[efficiency/label,anchor=south] at ([xshift=12pt,yshift=12pt]tpatch) {t-PatchGNN};
+  \node[efficiency/label,anchor=east] at ([xshift=-11.8pt]mtan) {mTAN};}
+\input{\studyfigdir/forecast_efficiency_layout.tex}
+\endgroup

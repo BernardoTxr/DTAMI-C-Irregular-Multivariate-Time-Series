@@ -1,0 +1,58 @@
+{
+  "scope": "end-to-end deterministic test-set inference; untrained weights",
+  "cpu": "Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz",
+  "device": "cpu",
+  "torch_threads": 1,
+  "python": "3.12.3",
+  "torch": "2.14.0+cpu",
+  "warmup_passes": 5,
+  "measured_passes": 30,
+  "test_series_per_pass": 128,
+  "rows": [
+    {
+      "model": "last_observation",
+      "parameters": 0,
+      "median_ms_per_series": 0.5803544453328868,
+      "q1_ms_per_series": 0.578215316522801,
+      "q3_ms_per_series": 0.5893419589710902,
+      "min_ms_per_series": 0.5743810936564842,
+      "max_ms_per_series": 0.6616973983000207
+    },
+    {
+      "model": "dtami_c",
+      "parameters": 4545,
+      "median_ms_per_series": 4.189239394463584,
+      "q1_ms_per_series": 4.163674562562392,
+      "q3_ms_per_series": 4.293686726612123,
+      "min_ms_per_series": 4.134814398412345,
+      "max_ms_per_series": 4.578745038998022
+    },
+    {
+      "model": "gru",
+      "parameters": 3489,
+      "median_ms_per_series": 2.672301554753176,
+      "q1_ms_per_series": 2.6615476385813963,
+      "q3_ms_per_series": 2.688365956942107,
+      "min_ms_per_series": 2.6108459921942995,
+      "max_ms_per_series": 2.853329382787706
+    },
+    {
+      "model": "gru_time",
+      "parameters": 5025,
+      "median_ms_per_series": 2.7175310507345785,
+      "q1_ms_per_series": 2.665855476550405,
+      "q3_ms_per_series": 2.7932946719602114,
+      "min_ms_per_series": 2.6395961876914953,
+      "max_ms_per_series": 2.948587156197391
+    },
+    {
+      "model": "ode_rnn",
+      "parameters": 5601,
+      "median_ms_per_series": 6.978031550829655,
+      "q1_ms_per_series": 6.906827687544137,
+      "q3_ms_per_series": 7.1470125684527375,
+      "min_ms_per_series": 6.734509601528771,
+      "max_ms_per_series": 8.734682508020342
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "question": "Can the same three-pair interpolation model recover two independently drawn, well-separated shared spectra when it is trained from scratch in each corpus?",
+  "spectrum_draw": {
+    "algorithm": "NumPy default_rng (PCG64). Consume consecutive 3-element Uniform draws, sort each, reject when any adjacent gap is below the minimum, retain the first two accepted triplets without replacement or inspection.",
+    "seed": 726581,
+    "low": 0.6,
+    "high": 4.4,
+    "minimum_separation": 0.65
+  },
+  "split_seeds": {
+    "A": {
+      "train": 410011,
+      "validation": 410022,
+      "test": 410033
+    },
+    "B": {
+      "train": 520011,
+      "validation": 520022,
+      "test": 520033
+    }
+  },
+  "training_seeds": [
+    2024,
+    2025,
+    2026
+  ],
+  "candidate": "Two-sided current public DTAMI-C with one set of weights for both traversal directions and the original distance-weighted combination. Adam starts at 0.003 for every parameter, including angular rates. Fresh fits per corpus with paired initialization and batch-order seeds.",
+  "frozen_parent_data_and_training": "experiments/signal_recovery/protocol.json",
+  "frozen_parent_sha256": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+  "frozen_model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+  "fit_and_selection": "Use only noisy training and validation gap labels for fitting and selection. Check validation after each complete epoch. A cumulative relative validation-MSE improvement of at least 1% from the meaningful reference resets patience. After 8 consecutive checks without such improvement halve the common learning rate once. After a second streak of 8 checks without the required improvement stop. No fixed epoch limit. Retain the global minimum noisy validation MSE checkpoint, counting even subthreshold improvements. Use the validation_patience/engine.py shared trainer. No selection across corpora or fits.",
+  "frequency_metric": "Sort all three absolute modal frequencies in cycles per unit time and match one-to-one to all three ascending true frequencies. Record signed and absolute per-mode errors at initialization and at the selected checkpoint, MAE, and the number of fits for which all three absolute errors are at most the predeclared absolute tolerance. The tolerance is a reporting threshold, not a statistically calibrated resolution limit.",
+  "frequency_tolerance": 0.125,
+  "waveform_metric": "Clean gap MSE on all three observed channels, all eight missing times, and all 192 test trajectories, with paired linear interpolation on the identical visible endpoints. Report each initialization separately and the arithmetic mean across seeds within corpus.",
+  "secondary_metrics": "Damping errors for the frequency-matched modes; directional change of each sorted frequency from corpus A to B for paired initializations. Two corpora characterize two conditions, not a population-wide recovery rate.",
+  "amendment_before_any_fit": "At the authors' request the original planned 2*pi multiplier on theta and 100-epoch cap were removed before training. The initial spectrum draw and split/training seeds were kept unchanged."
+}

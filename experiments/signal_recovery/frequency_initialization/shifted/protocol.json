@@ -1,0 +1,23 @@
+{
+  "question": "Can the same training-data peak initialization learn three spectral modes when refit on two independently drawn frequency corpora?",
+  "corpora": ["A", "B"],
+  "training_seeds": [2024, 2025, 2026],
+  "observation_access": "Two-sided interpolation. The native guarded model shares weights across prefix and reversed-suffix passes. Training sees noisy observations from 384 training series; select using noisy gap MSE on 96 separate validation series and score clean targets on 192 held-out series.",
+  "center_input": "Read only the ordered f array of each corpus's previously fitted classical variable-projection model. Its inputs were visible noisy two-sided observations in its own training split. No simulator frequencies or damping rates enter the initialization factory.",
+  "center_sha256": {
+    "A":"9051696a5af87b668e26d076afb2ee37bb2b62b5542b53f813020a8edce5d99d",
+    "B":"dcd7e42dc9a4bbb6891ddad63f3ed50e070f80d2743b31191c6210cf067914f7"
+  },
+  "jitter_uniform_halfwidth_cycles": 0.5,
+  "jitter_generator": "NumPy default_rng(seed + 84171); identical three independent offsets from one draw for a paired seed across datasets. Store theta = 2*pi*(center+jitter) in the native parameter dtype. All parameters are free thereafter.",
+  "jitter_seed_offset":84171,
+  "tolerance_cycles":0.125,
+  "training_rule":"Unchanged frozen validation_patience/engine.py, one Adam group with initial LR .003, one global halving after eight checks without a cumulative 1% improvement, stop after a second plateau, earliest minimum noisy validation checkpoint, no fixed epoch ceiling.",
+  "acceptance":"Check the non-frequency initialization tensors and unmodified default state against the matched original native seed, and preserve the PyTorch RNG stream. Train independently per corpus and seed, complete all six before held-out evaluation. Strictly reload checkpoints and replay predictions plus target-independence controls. Record original mode order and sorted spectra as distinct fields.",
+  "source_sha256":{
+    "spectrum_shift/experiment.py":"e20c05e504dd4d3d2e3ba3b7937b67183266799eba0835227367ef21b1c4f1aa",
+    "spectrum_shift/protocol.json":"7044d32303aeefc7cb3b05d5f4b34ee3e0a78d9dac01d3358e181f7a7ed0cff4",
+    "frequency_initialization/run_initialization.py":"0db85c21403002ff8cb94ea415f2f87bdf903add205eafcf3383347a97195d00",
+    "validation_patience/engine.py":"97bd63dbccdd9b948526076e4bcc23b8c994a93ad91792d49fc63d9a399d2c11"
+  }
+}

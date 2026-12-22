@@ -1,0 +1,28 @@
+{
+  "study": "four-mass undamped spring-chain extrapolation",
+  "split": {"train": [241071, 384], "validation": [241072, 96], "test": [241073, 256]},
+  "physics": {
+    "masses": 4,
+    "springs": 5,
+    "boundaries": "Fixed walls, identical positive masses and equal positive spring constants, zero damping, no forcing, no process noise.",
+    "units": "One time unit is the period of the slowest normal mode.",
+    "prior": "Eight independent standard Gaussian modal quadratures at physical time zero; sine quadrature equals modal velocity divided by its angular frequency. Orthonormal discrete sine transform from modal displacements to the mass positions gives each clean sensor unit marginal variance."
+  },
+  "context": {
+    "start": -3,
+    "end": 0,
+    "points": 64,
+    "observed_masses_per_timestamp": 2,
+    "noise_sd": 0.1,
+    "sampling": "One independent uniform time per equal stratum; exactly two distinct uniformly selected masses per timestamp, independently of state and noise. Nonobserved input entries are zero with mask zero."
+  },
+  "forecast": {
+    "queries_per_period": 32,
+    "train_periods": 1,
+    "test_periods": 4,
+    "bands": [[0, 1], [1, 2], [2, 4]],
+    "scoring": "Mean squared error against the four clean positions, averaged over test trajectories, queries in each right-closed band and channels; no post-origin updates."
+  },
+  "oracle": "True dynamics, noise variance and latent Gaussian prior, but only the same noisy position prefix, physical timestamps and masks as the learners. Primary floor is the conditional expected clean MSE averaged over the actual test observation designs. Also report the oracle posterior mean's realized MSE against the independent clean targets.",
+  "simple_references": "Population mean zero and the last noisy observation for each mass. If a mass is never observed in a prefix, last observation defaults to the zero prior mean."
+}

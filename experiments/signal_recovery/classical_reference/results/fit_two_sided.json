@@ -1,0 +1,242 @@
+{
+  "model": {
+    "f": [
+      1.0001198950307932,
+      2.2499589663310218,
+      3.7499757717873914
+    ],
+    "decay": [
+      0.14683394109673564,
+      0.4483565319233929,
+      0.7450193651412238
+    ],
+    "train_mse": 0.002078455417156492,
+    "greedy_f": [
+      0.9856617647058823,
+      2.2501470588235293,
+      3.732647058823529
+    ],
+    "starts": [
+      {
+        "loss": 0.0020784554171568723,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 24
+      },
+      {
+        "loss": 0.002078455417156492,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 23
+      },
+      {
+        "loss": 0.002078455417156665,
+        "success": true,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+        "iterations": 23
+      }
+    ]
+  },
+  "training_subsets": [
+    {
+      "f": [
+        0.9995301862649403,
+        2.251224775545477,
+        3.7495890690636795
+      ],
+      "decay": [
+        0.14722191293352271,
+        0.4543940598108355,
+        0.739737650596444
+      ],
+      "train_mse": 0.002061578019242132,
+      "greedy_f": [
+        0.9856617647058823,
+        2.2501470588235293,
+        3.732647058823529
+      ],
+      "starts": [
+        {
+          "loss": 0.0020615780192424923,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 22
+        },
+        {
+          "loss": 0.002061578019242132,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 28
+        },
+        {
+          "loss": 0.0020615780192421358,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 30
+        }
+      ]
+    },
+    {
+      "f": [
+        1.0003292739467462,
+        2.249314776294781,
+        3.7501991349021857
+      ],
+      "decay": [
+        0.1504045397812817,
+        0.44792529925795094,
+        0.7480430774927798
+      ],
+      "train_mse": 0.002086583027539874,
+      "greedy_f": [
+        0.9856617647058823,
+        2.2501470588235293,
+        3.732647058823529
+      ],
+      "starts": [
+        {
+          "loss": 0.002086583027539937,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 23
+        },
+        {
+          "loss": 0.002086583027539874,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 25
+        },
+        {
+          "loss": 0.0020865830275407513,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 26
+        }
+      ]
+    },
+    {
+      "f": [
+        1.0002670366299096,
+        2.248926066127858,
+        3.7496402009029355
+      ],
+      "decay": [
+        0.14681917847409107,
+        0.4447879244084324,
+        0.7532286920287493
+      ],
+      "train_mse": 0.0020470116802306666,
+      "greedy_f": [
+        0.9856617647058823,
+        2.2501470588235293,
+        3.732647058823529
+      ],
+      "starts": [
+        {
+          "loss": 0.0020470116802306666,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 22
+        },
+        {
+          "loss": 0.00204701168023595,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 23
+        },
+        {
+          "loss": 0.0020470116802350532,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 26
+        }
+      ]
+    },
+    {
+      "f": [
+        1.0004739357351984,
+        2.250042763300097,
+        3.7493888146144534
+      ],
+      "decay": [
+        0.1431229513071273,
+        0.4497998476253706,
+        0.7390026952162205
+      ],
+      "train_mse": 0.0020707429163691377,
+      "greedy_f": [
+        0.9856617647058823,
+        2.2501470588235293,
+        3.732647058823529
+      ],
+      "starts": [
+        {
+          "loss": 0.002070742916369208,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 24
+        },
+        {
+          "loss": 0.0020707429163691563,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 22
+        },
+        {
+          "loss": 0.0020707429163691377,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 27
+        }
+      ]
+    },
+    {
+      "f": [
+        1.000048264210753,
+        2.2501685883538833,
+        3.751120902529803
+      ],
+      "decay": [
+        0.14674041167305985,
+        0.4444479515919179,
+        0.7450376352684887
+      ],
+      "train_mse": 0.0021189696344486096,
+      "greedy_f": [
+        0.9856617647058823,
+        2.2501470588235293,
+        3.732647058823529
+      ],
+      "starts": [
+        {
+          "loss": 0.0021189696344486096,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 25
+        },
+        {
+          "loss": 0.002118969634448917,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 24
+        },
+        {
+          "loss": 0.0021189696344486937,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "iterations": 25
+        }
+      ]
+    }
+  ],
+  "n_train": 384,
+  "visible_per_trajectory": 36,
+  "sources": {
+    "classical_reference/estimator.py": "540490a5b2816bfb4d915b2c69377955f6fbd2a03f18c91ff14364417c029bb0",
+    "classical_reference/run_reference.py": "df85a111b4c8f9ce29cf094cebe4e05d2ea5f3d8f5b3632d682c6a2dbd1ca271",
+    "classical_reference/protocol.json": "a7b0409ec9bad929f11a714aee40f648175663b1b25f99635c39bc04dc9e7810",
+    "run.py": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399",
+    "protocol.json": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+    "two_sided/fit.py": "301de5daac58fae98088c77599c468a44d86cebb716cb64de16b731ed004f53a"
+  }
+}

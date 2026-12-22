@@ -1,0 +1,15 @@
+{
+  "question": "Can the same current two-sided model recover the three frequencies with validation-driven optimization?",
+  "base_frequency_learning_rate": 0.003,
+  "optimization": "One Adam parameter group, initial LR 0.003 shared by every model parameter. First epoch defines the meaningful validation anchor. A noisy validation MSE at most 99% of that anchor replaces it and resets the wait counter. After eight consecutive misses halve the shared LR once, resetting the counter but retaining the anchor. Stop after the next eight consecutive misses. Check once after every complete epoch; no fixed epoch cap. Select earliest absolute minimum noisy validation MSE, irrespective of the one-percent threshold.",
+  "two_sided_fit_driver_sha256": "301de5daac58fae98088c77599c468a44d86cebb716cb64de16b731ed004f53a",
+  "two_sided_protocol_sha256": "65c033d7cd05d43b70149b697cd589384526cd34a6bbece3549f01087ff2d2b7",
+  "engine_sha256": "97bd63dbccdd9b948526076e4bcc23b8c994a93ad91792d49fc63d9a399d2c11",
+  "seeds": [2024, 2025, 2026, 2027, 2028],
+  "selection": "Same fixed noisy training and validation tracks, splits, architecture, generator, loss, batch ordering and initialization as the existing two-sided controls. No true frequencies, decay rates, clean test waveforms or independent holdout used for training or validation.",
+  "fresh_paired_holdout_seed": 44004,
+  "fresh_paired_holdout_trajectories": 192,
+  "absolute_frequency_tolerance_cycles_per_unit": 0.125,
+  "success_definition": "All three absolute fitted frequencies, sorted in simulator order, are each within 0.125 cycles per unit of truth; this equals a quarter-cycle phase error over two time units.",
+  "metrics": ["per-seed mean absolute frequency and decay errors", "all-three success count", "per-mode frequency errors", "clean gap MSE on identical new trajectories", "reduction epoch, selected epoch, stopped epoch, optimizer updates", "training CPU and wall seconds", "paired seed deltas (mean, sample SD)"]
+}

@@ -1,0 +1,256 @@
+{
+  "audit": {
+    "attempted_candidate_cells": 6,
+    "attempts": [
+      {
+        "attempt_id": "20261027T225141197926Z:Latent_ODE:HumanActivity:seed2024",
+        "attempted": true,
+        "best_validation_loss": 2211.4818987165177,
+        "category": "continuous_time",
+        "checkpoint_reload": {
+          "format": "pytorch_model.bin",
+          "missing_keys": [],
+          "required": true,
+          "source": "pytorch_model.bin",
+          "status": "succeeded",
+          "strict": true,
+          "succeeded": true,
+          "unexpected_keys": []
+        },
+        "dataset": "HumanActivity",
+        "failure_reason": null,
+        "model": "Latent_ODE",
+        "process_exit_code": 0,
+        "qualifies": true,
+        "run_metadata": {
+          "path": "storage/results/HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_fixed_panel_preflight_20261027T225141197926Z_seed2024/3000_300/2026_1027_2002/iter0/run_metadata.json",
+          "sha256": "1430025edb5c23a8de3809b25917b42ca40397a5b419d21440e4a5d7f741e44c"
+        },
+        "seed": 2024,
+        "source_evidence": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+        "source_launch_record": {
+          "path": "storage/asoc_launch_records/20261027T225141197926Z_fixed_panel_preflight.json",
+          "sha256": "fa6feb67be9f2535068d6a99d3d50ded5a5abf140367070ec7a61ba3c1fc082d"
+        },
+        "status": "completed"
+      },
+      {
+        "attempt_id": "20261027T225141197926Z:Latent_ODE:P12:seed2024",
+        "attempted": true,
+        "best_validation_loss": 3717.4075353285843,
+        "category": "continuous_time",
+        "checkpoint_reload": {
+          "format": "pytorch_model.bin",
+          "missing_keys": [],
+          "required": true,
+          "source": "pytorch_model.bin",
+          "status": "succeeded",
+          "strict": true,
+          "succeeded": true,
+          "unexpected_keys": []
+        },
+        "dataset": "P12",
+        "failure_reason": null,
+        "model": "Latent_ODE",
+        "process_exit_code": 0,
+        "qualifies": true,
+        "run_metadata": {
+          "path": "storage/results/P12/P12/Latent_ODE/Latent_ODE_asoc_fixed_panel_preflight_20261027T225141197926Z_seed2024/36_3/2026_1027_1958/iter0/run_metadata.json",
+          "sha256": "b1bed8a0118c145888eb8ac158775e36b915007a69cb21e635248c6ac9402ceb"
+        },
+        "seed": 2024,
+        "source_evidence": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+        "source_launch_record": {
+          "path": "storage/asoc_launch_records/20261027T225141197926Z_fixed_panel_preflight.json",
+          "sha256": "fa6feb67be9f2535068d6a99d3d50ded5a5abf140367070ec7a61ba3c1fc082d"
+        },
+        "status": "completed"
+      },
+      {
+        "attempt_id": "20261027T225141197926Z:Latent_ODE:USHCN:seed2024",
+        "attempted": true,
+        "best_validation_loss": 1330.2608904157366,
+        "category": "continuous_time",
+        "checkpoint_reload": {
+          "format": "pytorch_model.bin",
+          "missing_keys": [],
+          "required": true,
+          "source": "pytorch_model.bin",
+          "status": "succeeded",
+          "strict": true,
+          "succeeded": true,
+          "unexpected_keys": []
+        },
+        "dataset": "USHCN",
+        "failure_reason": null,
+        "model": "Latent_ODE",
+        "process_exit_code": 0,
+        "qualifies": true,
+        "run_metadata": {
+          "path": "storage/results/USHCN/USHCN/Latent_ODE/Latent_ODE_asoc_fixed_panel_preflight_20261027T225141197926Z_seed2024/150_3/2026_1027_2002/iter0/run_metadata.json",
+          "sha256": "d27a4c56089e8eb4e614f7ff2477d82e30a890399d31b33a7c6960bfc074dc71"
+        },
+        "seed": 2024,
+        "source_evidence": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+        "source_launch_record": {
+          "path": "storage/asoc_launch_records/20261027T225141197926Z_fixed_panel_preflight.json",
+          "sha256": "fa6feb67be9f2535068d6a99d3d50ded5a5abf140367070ec7a61ba3c1fc082d"
+        },
+        "status": "completed"
+      },
+      {
+        "attempt_id": "20261027T225141197926Z:tPatchGNN:HumanActivity:seed2024",
+        "attempted": true,
+        "best_validation_loss": 0.16257037009511674,
+        "category": "graph_or_patch",
+        "checkpoint_reload": {
+          "format": "pytorch_model.bin",
+          "missing_keys": [],
+          "required": true,
+          "source": "pytorch_model.bin",
+          "status": "succeeded",
+          "strict": true,
+          "succeeded": true,
+          "unexpected_keys": []
+        },
+        "dataset": "HumanActivity",
+        "failure_reason": null,
+        "model": "tPatchGNN",
+        "process_exit_code": 0,
+        "qualifies": true,
+        "run_metadata": {
+          "path": "storage/results/HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_fixed_panel_preflight_20261027T225141197926Z_seed2024/3000_300/2026_1027_1958/iter0/run_metadata.json",
+          "sha256": "b068be51b4f9934bf1323c0d19c293e970d6b05cd5c84b59ec2a2cc65b99c4c2"
+        },
+        "seed": 2024,
+        "source_evidence": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+        "source_launch_record": {
+          "path": "storage/asoc_launch_records/20261027T225141197926Z_fixed_panel_preflight.json",
+          "sha256": "fa6feb67be9f2535068d6a99d3d50ded5a5abf140367070ec7a61ba3c1fc082d"
+        },
+        "status": "completed"
+      },
+      {
+        "attempt_id": "20261027T225141197926Z:tPatchGNN:P12:seed2024",
+        "attempted": true,
+        "best_validation_loss": 0.3225292164613219,
+        "category": "graph_or_patch",
+        "checkpoint_reload": {
+          "format": "pytorch_model.bin",
+          "missing_keys": [],
+          "required": true,
+          "source": "pytorch_model.bin",
+          "status": "succeeded",
+          "strict": true,
+          "succeeded": true,
+          "unexpected_keys": []
+        },
+        "dataset": "P12",
+        "failure_reason": null,
+        "model": "tPatchGNN",
+        "process_exit_code": 0,
+        "qualifies": true,
+        "run_metadata": {
+          "path": "storage/results/P12/P12/tPatchGNN/tPatchGNN_asoc_fixed_panel_preflight_20261027T225141197926Z_seed2024/36_3/2026_1027_1957/iter0/run_metadata.json",
+          "sha256": "13e429c07680dea440ea61cf9186b892bac6278819decce5fcd017daa0f2229f"
+        },
+        "seed": 2024,
+        "source_evidence": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+        "source_launch_record": {
+          "path": "storage/asoc_launch_records/20261027T225141197926Z_fixed_panel_preflight.json",
+          "sha256": "fa6feb67be9f2535068d6a99d3d50ded5a5abf140367070ec7a61ba3c1fc082d"
+        },
+        "status": "completed"
+      },
+      {
+        "attempt_id": "20261027T225141197926Z:tPatchGNN:USHCN:seed2024",
+        "attempted": true,
+        "best_validation_loss": 0.22638281115463801,
+        "category": "graph_or_patch",
+        "checkpoint_reload": {
+          "format": "pytorch_model.bin",
+          "missing_keys": [],
+          "required": true,
+          "source": "pytorch_model.bin",
+          "status": "succeeded",
+          "strict": true,
+          "succeeded": true,
+          "unexpected_keys": []
+        },
+        "dataset": "USHCN",
+        "failure_reason": null,
+        "model": "tPatchGNN",
+        "process_exit_code": 0,
+        "qualifies": true,
+        "run_metadata": {
+          "path": "storage/results/USHCN/USHCN/tPatchGNN/tPatchGNN_asoc_fixed_panel_preflight_20261027T225141197926Z_seed2024/150_3/2026_1027_1958/iter0/run_metadata.json",
+          "sha256": "8749cbd0d7c6729d1193f7da17e85688315fa0616877f552e696e1215df6a263"
+        },
+        "seed": 2024,
+        "source_evidence": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+        "source_launch_record": {
+          "path": "storage/asoc_launch_records/20261027T225141197926Z_fixed_panel_preflight.json",
+          "sha256": "fa6feb67be9f2535068d6a99d3d50ded5a5abf140367070ec7a61ba3c1fc082d"
+        },
+        "status": "completed"
+      }
+    ],
+    "attempts_retained": 6,
+    "expected_candidate_cells": 6,
+    "selected_qualifying_attempt_ids": [
+      "20261027T225141197926Z:Latent_ODE:HumanActivity:seed2024",
+      "20261027T225141197926Z:Latent_ODE:P12:seed2024",
+      "20261027T225141197926Z:Latent_ODE:USHCN:seed2024",
+      "20261027T225141197926Z:tPatchGNN:HumanActivity:seed2024",
+      "20261027T225141197926Z:tPatchGNN:P12:seed2024",
+      "20261027T225141197926Z:tPatchGNN:USHCN:seed2024"
+    ]
+  },
+  "evidence_files": [
+    {
+      "path": "storage/asoc_selection_evidence/20261027T225141197926Z_fixed_panel_preflight_selection_evidence.json",
+      "sha256": "8b7be832f03bdd8a4b4fe9f4fa28d58057de2af643c66c729e546418433312e1"
+    }
+  ],
+  "frozen_at_utc": "2026-10-27T23:10:57.509662+00:00",
+  "integrity": {
+    "canonicalization": "UTF-8 JSON, sorted keys, compact separators",
+    "payload_sha256": "d7128ed987c31e46883bad21668bed2cc10301b4d77596ab9259fc814ff812c7"
+  },
+  "kind": "asoc-candidate-selection",
+  "policy": {
+    "expected_candidate_cells": 6,
+    "metric_direction": "not-applicable",
+    "required_datasets": [
+      "P12",
+      "HumanActivity",
+      "USHCN"
+    ],
+    "selection_metric": "feasibility-only: finite best_validation_loss and strict checkpoint reload",
+    "selection_split": "not-applicable-model-identities-fixed-a-priori",
+    "test_results_permitted": false
+  },
+  "rationale": {
+    "source": {
+      "path": "asoc/fixed_panel_rationale.md",
+      "sha256": "21203326d370e66e8b9ce5ef2e83c5960478ba53238ae944c93be60eb0af6091"
+    },
+    "text": "# Fixed ASOC comparator panel\n\nThe comparator identities are frozen before any new preflight or final test\nresult is inspected. The panel spans deterministic persistence, missingness-aware\nrecurrence, irregular-time attention, multiscale attention, transformable patch\ngraphs, hypergraphs, numerical continuous-time dynamics, and DTAMI-C's analytic\ncomplex-spectral transition.\n\nPreflights are feasibility checks only. They may establish that a fixed model can\nload data, train with finite validation loss, and reload its checkpoint strictly;\nthey must not rank models or replace a model because another obtains a better\nvalidation or test score. A failed fixed comparator is retained in the audit trail\nand requires an explicit protocol decision before any campaign can proceed.\n\nThe frozen nine-model panel is LastObservation, GRU_D, mTAN, Warpformer,\ntPatchGNN, HyperIMTS, Latent_ODE, APN, and DTAMI_C. tPatchGNN (ICML 2024),\nHyperIMTS (ICML 2025), and APN (AAAI 2026 Oral) are included as recent,\nrecognizable irregular-forecasting methods evaluated on the same P12, Human\nActivity, and USHCN benchmark family. APN adds a modern adaptive-patching\naccuracy/efficiency comparator without expanding the repository into another\nlarge dependency family.\n\nThe retained APN implementation is trained through PyOmniTS's common\n`Exp_Main` path: one Adam optimizer updates all trainable parameters, including\nthe adaptive patch parameters. Dataset-specific architecture, batch, dropout,\nand learning-rate settings follow the retained PyOmniTS APN scripts. This is a\npredeclared runner-level comparability choice, not a claim of exact parity with\nevery component of APN's separate standalone training stack."
+  },
+  "schema_version": 1,
+  "selection": {
+    "continuous_time": "Latent_ODE",
+    "graph_or_patch": "tPatchGNN"
+  },
+  "source_configs": {
+    "campaign": {
+      "path": "asoc/real_data_campaign.json",
+      "sha256": "f6ef0905f01884fad086ced833e62286eb83985dcc32924c690b72a9c83d2e94"
+    },
+    "matrix": {
+      "path": "asoc/experiment_matrix.json",
+      "sha256": "70ed398c224c54aa6d6109cfffda891ee5057ebbc50db4ca58c01ac4eaf8b625"
+    }
+  },
+  "status": "frozen"
+}

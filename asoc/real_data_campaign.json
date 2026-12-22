@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "campaign": "asoc-real-data-baselines",
+  "status": "fixed-panel-preflight-required",
+  "scope": "Audited DTAMI-C and fixed-comparator runs for the three ASOC real-data forecasting tasks.",
+  "seeds": [2024, 2025, 2026, 2027, 2028],
+  "defaults": {
+    "iterations": 5,
+    "train_epochs": 300,
+    "preflight_iterations": 1,
+    "preflight_train_epochs": 2,
+    "patience": 10,
+    "validation_interval": 1,
+    "missing_rate": 0.0,
+    "features": "M",
+    "use_multi_gpu": 0
+  },
+  "datasets": {
+    "P12": {
+      "dataset_root_path": "storage/datasets/P12",
+      "context_length": 36,
+      "prediction_length": 3,
+      "variables": 36,
+      "batch_size": 32,
+      "collate_fn": "collate_fn",
+      "provenance": {
+        "loader_module": "data/data_provider/datasets/P12.py",
+        "preprocessing_source_files": [
+          "data/data_provider/datasets/P12.py",
+          "data/data_provider/tsdm_storage.py",
+          "data/dependencies/tsdm/PyOmniTS/tsdmDataset.py",
+          "data/dependencies/tsdm/tasks/P12.py",
+          "data/dependencies/tsdm/datasets/physionet2012.py"
+        ],
+        "split_strategy": "Two sequential sklearn train_test_split calls: 10% test, then 10% of the remainder validation, with shuffle disabled.",
+        "split_identity": "Integer position in the 11981-sample processed task dataset.",
+        "expected_split_counts": {
+          "train": 9703,
+          "validation": 1079,
+          "test": 1199
+        }
+      }
+    },
+    "HumanActivity": {
+      "dataset_root_path": "storage/datasets/HumanActivity",
+      "context_length": 3000,
+      "prediction_length": 300,
+      "variables": 12,
+      "batch_size": 32,
+      "collate_fn": "collate_fn",
+      "provenance": {
+        "loader_module": "data/data_provider/datasets/HumanActivity.py",
+        "preprocessing_source_files": [
+          "data/data_provider/datasets/HumanActivity.py",
+          "data/dependencies/tsdm/PyOmniTS/tsdmDataset.py",
+          "data/dependencies/HumanActivity/HumanActivity.py"
+        ],
+        "processed_records_file": "data.pt",
+        "split_strategy": "Sequential 90/10 record split, sequential 90/10 train/validation split, then Activity_time_chunk with the frozen context and prediction windows.",
+        "split_identity": "Pair of source record ID and 4000-ms chunk start after the exact loader record split.",
+        "expected_split_counts": {
+          "train": 949,
+          "validation": 193,
+          "test": 218
+        }
+      }
+    },
+    "USHCN": {
+      "dataset_root_path": "storage/datasets/USHCN",
+      "context_length": 150,
+      "prediction_length": 3,
+      "variables": 5,
+      "batch_size": 16,
+      "collate_fn": "collate_fn",
+      "provenance": {
+        "loader_module": "data/data_provider/datasets/USHCN.py",
+        "preprocessing_source_files": [
+          "data/data_provider/datasets/USHCN.py",
+          "data/data_provider/tsdm_storage.py",
+          "data/dependencies/tsdm/PyOmniTS/tsdmDataset.py",
+          "data/dependencies/tsdm/tasks/ushcn_debrouwer2019.py",
+          "data/dependencies/tsdm/datasets/ushcn_debrouwer2019.py"
+        ],
+        "split_strategy": "Two sklearn train_test_split calls with random_state=1: 10% test, then 10% of the remainder validation.",
+        "split_identity": "Integer position in the 1114-sample processed task dataset.",
+        "expected_split_counts": {
+          "train": 901,
+          "validation": 101,
+          "test": 112
+        }
+      }
+    }
+  },
+  "model_groups": {
+    "proposed": [
+      "DTAMI_C"
+    ],
+    "mandatory": [
+      "LastObservation",
+      "GRU_D",
+      "mTAN",
+      "Warpformer",
+      "HyperIMTS",
+      "APN"
+    ],
+    "candidates": {
+      "selection_status": "fixed-a-priori-pending-feasibility-preflights",
+      "graph_or_patch": [
+        "tPatchGNN"
+      ],
+      "continuous_time": [
+        "Latent_ODE"
+      ]
+    }
+  },
+  "candidate_selection_policy": {
+    "identity_basis": "The comparator identities were fixed a priori from scientific coverage, publication status, benchmark relevance, implementation auditability, and expected reviewer recognizability before any new preflight or final result was inspected.",
+    "freeze_only_after": "All six fixed-pair dataset preflight cells have been attempted and each finishes with finite validation loss and successful strict checkpoint reload.",
+    "failed_preflights": "Retain every attempted cell and exit code in the launch record; never replace a fixed comparator automatically.",
+    "test_set_selection": "Preflights are feasibility checks only. Validation and test performance must not change the fixed model identities.",
+    "selection_record": "asoc/selection_record.json",
+    "selection_evidence_directory": "storage/asoc_selection_evidence",
+    "selection_evidence_schema_version": 1,
+    "current_selection": {
+      "graph_or_patch": "tPatchGNN",
+      "continuous_time": "Latent_ODE"
+    },
+    "current_selection_format": {
+      "graph_or_patch": "Exactly one name from model_groups.candidates.graph_or_patch.",
+      "continuous_time": "Exactly one name from model_groups.candidates.continuous_time."
+    }
+  },
+  "reliability_policy": {
+    "human_activity_beta_trigger_record": "asoc/human_activity_beta_trigger.json",
+    "HumanActivity": "A DTAMI-C beta/reliability launch requires a reproducibly evaluated trigger with outcome run.",
+    "USHCN": "The predeclared USHCN beta sweep is unconditional and has no trigger requirement."
+  },
+  "final_execution": {
+    "prerequisite": "Verify all fixed-panel preflights and freeze asoc/selection_record.json as a feasibility attestation for the a-priori tPatchGNN and Latent_ODE pair.",
+    "require_cuda": true,
+    "environment_gate": "asoc/environment_gate.py",
+    "dependency_lock": "requirements.lock",
+    "canonical_command": "scripts/asoc/run_complete_campaign.sh",
+    "commands": [
+      "scripts/asoc/run_final_comparators.sh",
+      "scripts/asoc/run_main.sh",
+      "scripts/asoc/beta_sweep.sh USHCN"
+    ],
+    "expected_cells": {
+      "comparators": 108,
+      "dtami_c_main": 15,
+      "main_total": 123,
+      "required_ushcn_reliability": 20,
+      "minimum_publication_total": 143
+    },
+    "scope": "The canonical command pins five seeds and 300 epochs, validates the fixed-panel feasibility record and CUDA environment, runs 108 fixed-comparator cells, 15 DTAMI-C main cells, and the mandatory 20-cell USHCN beta sweep, and stops on the first failed step."
+  },
+  "models": {
+    "DTAMI_C": {
+      "train": true,
+      "role": "proposed",
+      "common_args": {
+        "loss": "MSE",
+        "d_model": 64,
+        "dtami_c_beta": 0.5,
+        "dtami_c_frequency_min": 0.0,
+        "dtami_c_frequency_max": 6.0,
+        "dtami_c_radius_min": 0.05,
+        "dtami_c_radius_max": 1.0,
+        "dtami_c_state_path": "causal",
+        "learning_rate": 0.001
+      },
+      "dataset_args": {}
+    },
+    "LastObservation": {
+      "train": false,
+      "role": "mandatory-deterministic",
+      "common_args": {
+        "loss": "MSE",
+        "learning_rate": 0.001
+      },
+      "dataset_args": {}
+    },
+    "GRU_D": {
+      "train": true,
+      "role": "mandatory-learned",
+      "common_args": {
+        "loss": "MSE",
+        "learning_rate": 0.001
+      },
+      "dataset_args": {
+        "P12": {"d_model": 100},
+        "HumanActivity": {"d_model": 100},
+        "USHCN": {"d_model": 128}
+      }
+    },
+    "mTAN": {
+      "train": true,
+      "role": "mandatory-learned",
+      "common_args": {
+        "loss": "ModelProvidedLoss",
+        "learning_rate": 0.001
+      },
+      "dataset_args": {
+        "P12": {"d_model": 64},
+        "HumanActivity": {"d_model": 64},
+        "USHCN": {
+          "d_model": 256,
+          "mtan_alpha": 5.0,
+          "mtan_num_ref_points": 128,
+          "n_heads": 1
+        }
+      }
+    },
+    "tPatchGNN": {
+      "train": true,
+      "role": "fixed-modern-patch-graph-comparator",
+      "common_args": {
+        "loss": "MSE",
+        "collate_fn": "collate_fn_patch",
+        "node_dim": 10,
+        "learning_rate": 0.001
+      },
+      "dataset_args": {
+        "P12": {
+          "d_model": 64,
+          "n_layers": 4,
+          "dropout": 0.0,
+          "patch_len": 6,
+          "n_heads": 1
+        },
+        "HumanActivity": {
+          "d_model": 64,
+          "n_layers": 4,
+          "dropout": 0.0,
+          "patch_len": 300,
+          "n_heads": 1
+        },
+        "USHCN": {
+          "d_model": 32,
+          "n_layers": 3,
+          "dropout": 0.5,
+          "patch_len": 10,
+          "n_heads": 4
+        }
+      }
+    },
+    "HyperIMTS": {
+      "train": true,
+      "role": "fixed-modern-hypergraph-comparator",
+      "common_args": {
+        "loss": "MSE",
+        "learning_rate": 0.001
+      },
+      "dataset_args": {
+        "P12": {"d_model": 256, "n_layers": 1, "n_heads": 8},
+        "HumanActivity": {"d_model": 128, "n_layers": 3, "n_heads": 1},
+        "USHCN": {"d_model": 256, "n_layers": 1, "n_heads": 1}
+      }
+    },
+    "Warpformer": {
+      "train": true,
+      "role": "fixed-multiscale-irregular-attention-comparator",
+      "common_args": {
+        "loss": "MSE",
+        "d_model": 64,
+        "n_heads": 1,
+        "dropout": 0.0,
+        "learning_rate": 0.001
+      },
+      "dataset_args": {
+        "P12": {"n_layers": 1},
+        "HumanActivity": {"n_layers": 3},
+        "USHCN": {"n_layers": 1}
+      }
+    },
+    "Latent_ODE": {
+      "train": true,
+      "role": "fixed-numerical-continuous-time-comparator",
+      "common_args": {
+        "loss": "ModelProvidedLoss",
+        "latent_ode_gru_units": 50,
+        "learning_rate": 0.01
+      },
+      "dataset_args": {
+        "P12": {
+          "d_model": 20,
+          "latent_ode_rec_dims": 40,
+          "latent_ode_rec_layers": 3,
+          "latent_ode_gen_layers": 3,
+          "latent_ode_units": 50
+        },
+        "HumanActivity": {
+          "d_model": 15,
+          "latent_ode_rec_dims": 100,
+          "latent_ode_rec_layers": 4,
+          "latent_ode_gen_layers": 2,
+          "latent_ode_units": 500
+        },
+        "USHCN": {
+          "d_model": 20,
+          "latent_ode_rec_dims": 40,
+          "latent_ode_rec_layers": 3,
+          "latent_ode_gen_layers": 3,
+          "latent_ode_units": 50
+        }
+      }
+    },
+    "APN": {
+      "train": true,
+      "role": "fixed-modern-adaptive-patching-comparator",
+      "common_args": {
+        "loss": "MSE",
+        "n_layers": 2,
+        "n_heads": 8
+      },
+      "dataset_args": {
+        "P12": {
+          "d_model": 24,
+          "dropout": 0.1,
+          "n_patches_list": [20],
+          "tpatchgnn_te_dim": 8,
+          "learning_rate": 0.03
+        },
+        "HumanActivity": {
+          "d_model": 56,
+          "dropout": 0.05,
+          "n_patches_list": [300],
+          "tpatchgnn_te_dim": 8,
+          "learning_rate": 0.01
+        },
+        "USHCN": {
+          "d_model": 6,
+          "dropout": 0.1,
+          "n_patches_list": [100],
+          "tpatchgnn_te_dim": 32,
+          "learning_rate": 0.01
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "blocking_count": 0,
+  "counts_by_code": {
+    "missing_metric": 7
+  },
+  "issue_count": 7,
+  "issues": [
+    {
+      "blocking": false,
+      "campaign": "preflight",
+      "code": "missing_metric",
+      "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/3000_300/2026_1027_1931/iter0/configs.yaml",
+      "dataset": "HumanActivity",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2024
+    },
+    {
+      "blocking": false,
+      "campaign": "preflight",
+      "code": "missing_metric",
+      "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/3000_300/2026_1027_1929/iter0/configs.yaml",
+      "dataset": "HumanActivity",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "Latent_ODE",
+      "model_id": "Latent_ODE_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2024
+    },
+    {
+      "blocking": false,
+      "campaign": "preflight",
+      "code": "missing_metric",
+      "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/3000_300/2026_1027_1922/iter0/configs.yaml",
+      "dataset": "HumanActivity",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "Warpformer",
+      "model_id": "Warpformer_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2024
+    },
+    {
+      "blocking": false,
+      "campaign": "preflight",
+      "code": "missing_metric",
+      "config_path": "P12/P12/DTAMI_C/DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/36_3/2026_1027_1931/iter0/configs.yaml",
+      "dataset": "P12",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2024
+    },
+    {
+      "blocking": false,
+      "campaign": "superseded",
+      "code": "missing_metric",
+      "config_path": "P12/P12/Latent_ODE/Latent_ODE_asoc_final_20261028T063208915882Z_seed2024/36_3/2026_1028_0742/iter0/configs.yaml",
+      "dataset": "P12",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "Latent_ODE",
+      "model_id": "Latent_ODE_asoc_final_20261028T063208915882Z_seed2024",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2024
+    },
+    {
+      "blocking": false,
+      "campaign": "preflight",
+      "code": "missing_metric",
+      "config_path": "USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/150_3/2026_1027_1931/iter0/configs.yaml",
+      "dataset": "USHCN",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2024
+    },
+    {
+      "blocking": false,
+      "campaign": "superseded",
+      "code": "missing_metric",
+      "config_path": "USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0_20261029T045719885204Z_seed2025/150_3/2026_1029_0202/iter0/configs.yaml",
+      "dataset": "USHCN",
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_final_reliability_beta_0_20261029T045719885204Z_seed2025",
+      "run_status": "failed",
+      "scope": "run",
+      "seed": 2025
+    }
+  ],
+  "ready_for_publication": true,
+  "schema_version": 1,
+  "source_file": "failure_inventory.json",
+  "source_sha256": "b43f79199256e9ed781ec51d44f08b23c4425e19a5768ce24ce802c9630802fb"
+}

@@ -1,0 +1,72 @@
+{
+  "model": "Warpformer",
+  "seed": 2026,
+  "archival_run": {
+    "seed": 2026,
+    "campaign": "final",
+    "run_kind": "final",
+    "launch_record_id": "20261028T063208915882Z",
+    "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+    "config_sha256": "d6b962a5aa41e8421cab09cdf34e6e76465d35c59ded32dcddf8bd7b09bf091f",
+    "checkpoint_sha256": "7d2e3b68da0de13a6246d38484c8edb0ea05c0bef425655a2b239f814c87c5e2",
+    "metric_sha256": "186b98f21325ba438b602ebee9c38dc50c8f2c7a9fc16000b16c32239edff6a5"
+  },
+  "native_model_sha256": "1f7475f8deeb7d6a1a59a91dee632a5329c14ce9c38d1e5f5d949b99c7a63e7a",
+  "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+  "raw_checkpoint_sha256": "263c0e9fea1c1b4282d76cbaf7700c9f389208b6683cbfe163cdd8d18d3a88d8",
+  "checkpoint_path": "USHCN/USHCN/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/150_3/2026_1028_0554/iter0/pytorch_model.bin",
+  "config_path": "USHCN/USHCN/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/150_3/2026_1028_0554/iter0/configs.yaml",
+  "metric_path": "USHCN/USHCN/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/150_3/2026_1028_0554/iter0/eval_2026_1028_0556/metric.json",
+  "original_H3": {
+    "MAE": 0.27475705742836,
+    "MSE": 0.18519848585128784
+  },
+  "native_H3": {
+    "mse": 0.1851984816955423,
+    "mae": 0.2747570558282014,
+    "n_observed": 369
+  },
+  "replay_difference": {
+    "mse": -4.1557455532359455e-09,
+    "mae": -1.6001585612102076e-09
+  },
+  "common_minus_native_H3": {
+    "mse": 0.0,
+    "mae": 0.0,
+    "n_observed": 0
+  },
+  "prefix_max_abs_differences": {},
+  "placeholder_value_and_mask_invariant": true,
+  "cumulative": {
+    "3": {
+      "mse": 0.1851984816955423,
+      "mae": 0.2747570558282014,
+      "n_observed": 369
+    }
+  },
+  "disjoint": {
+    "3": {
+      "mse": 0.1851984816955423,
+      "mae": 0.2747570558282014,
+      "n_observed": 369
+    }
+  },
+  "rank": [
+    {
+      "mse": 0.15724133900547838,
+      "mae": 0.25439719681734924,
+      "n_observed": 122
+    },
+    {
+      "mse": 0.16774446299128803,
+      "mae": 0.24828719946108466,
+      "n_observed": 127
+    },
+    {
+      "mse": 0.23209374655910958,
+      "mae": 0.32347017714443305,
+      "n_observed": 120
+    }
+  ],
+  "predictions_sha256": "83f029ca956f26e39fa39167308e4f2f67218a548d539e4da43e06dcca26e4db"
+}

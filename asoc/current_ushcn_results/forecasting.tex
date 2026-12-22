@@ -1,0 +1,24 @@
+\begin{table}[pos=!htbp]
+\centering
+\scriptsize
+\caption{USHCN forecasting. MSE and MAE are means $\pm$ sample SD over five seeds for learned models. Resource columns give trainable parameter counts, mean peak allocated GPU memory (MiB), training time (ms per iteration), and inference time (ms per series). Persistence was evaluated once. Bold and underlined values indicate first and second place, respectively.}
+\label{tab:ushcn-current}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & & & & \multicolumn{2}{c}{Peak memory (MiB)} & \multicolumn{2}{c}{Time (ms)} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Model & Parameters & MSE & MAE & Train & Inference & Train/iter. & Infer./series \\
+\midrule
+Last observation & 0 & 0.7364 & 0.3951 & --- & 0.97 & --- & 1.17 \\
+GRU-D & 104,613 & 0.2695 $\pm$ 0.0396 & 0.2954 $\pm$ 0.0096 & 60.39 & 24.04 & 247.81 & 6.62 \\
+mTAN & 1,988,707 & 0.5674 $\pm$ 0.0759 & 0.4952 $\pm$ 0.0231 & 785.74 & 398.11 & 57.32 & 3.60 \\
+Warpformer & 103,592 & \textbf{0.1817} $\pm$ 0.0048 & \underline{0.2744} $\pm$ 0.0071 & 361.88 & 120.11 & 41.01 & 3.26 \\
+t-PatchGNN & 451,274 & 0.2490 $\pm$ 0.0540 & 0.2898 $\pm$ 0.0151 & 298.70 & 288.73 & 22.51 & \underline{2.18} \\
+HyperIMTS & 1,711,362 & 0.1939 $\pm$ 0.0498 & \textbf{0.2667} $\pm$ 0.0126 & 227.53 & 135.53 & \underline{21.45} & 2.31 \\
+Latent ODE & 65,430 & 0.2661 $\pm$ 0.0446 & 0.3363 $\pm$ 0.0253 & \underline{39.03} & \underline{20.21} & 926.16 & 24.65 \\
+APN & \textbf{1,970} & 0.1954 $\pm$ 0.0371 & 0.2761 $\pm$ 0.0120 & 102.89 & 51.37 & \textbf{10.61} & \textbf{1.90} \\
+DTAMI-C & \underline{19,077} & \underline{0.1872} $\pm$ 0.0046 & 0.2984 $\pm$ 0.0027 & \textbf{38.13} & \textbf{18.56} & 458.67 & 10.40 \\
+\bottomrule
+\end{tabular}
+\end{table}

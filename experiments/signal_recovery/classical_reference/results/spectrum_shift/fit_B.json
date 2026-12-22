@@ -1,0 +1,38 @@
+{
+  "f": [
+    0.7483647877749631,
+    1.5111524790405055,
+    3.9204523751400773
+  ],
+  "decay": [
+    0.14682635067298522,
+    0.4514615242274377,
+    0.7522848893407184
+  ],
+  "train_mse": 0.002073991701650102,
+  "greedy_f": [
+    0.7676470588235293,
+    1.5088970588235295,
+    3.9070588235294115
+  ],
+  "starts": [
+    {
+      "loss": 0.002073991701650102,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 30
+    },
+    {
+      "loss": 0.0020739917016525267,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 24
+    },
+    {
+      "loss": 0.0020739917016501853,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "iterations": 25
+    }
+  ]
+}

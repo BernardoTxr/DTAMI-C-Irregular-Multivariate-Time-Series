@@ -1,0 +1,55 @@
+{
+  "method": "APN",
+  "seed": 2025,
+  "config": {
+    "enc_in": 4,
+    "d_model": 24,
+    "n_patches_list": [
+      8
+    ],
+    "tpatchgnn_te_dim": 16,
+    "n_heads": 2,
+    "n_layers": 1,
+    "dropout": 0,
+    "task_name": "long_term_forecast",
+    "features": "M",
+    "pred_len": 32
+  },
+  "initial_lr": 0.003,
+  "batch_size": 32,
+  "gradient_clip_norm": 1,
+  "validation_mse": [
+    0.9778227429848358,
+    0.9775141529497398,
+    0.9776114945001382,
+    0.9776178395954439,
+    0.9776233724460972,
+    0.9777221335311086,
+    0.9777829094283468,
+    0.977747021169432,
+    0.9777624693642358,
+    0.9777574786664236,
+    0.9777271730561636,
+    0.9777739129994394,
+    0.9778018400033928,
+    0.9778210413307172,
+    0.9778196390973524,
+    0.977824828057964,
+    0.9778969091599585
+  ],
+  "selected_epoch": 2,
+  "stopped_epoch": 17,
+  "lr_reduction_epoch": 9,
+  "parameters": 5117,
+  "device": "cuda",
+  "torch_version": "2.9.1+cu128",
+  "fit_seconds": 1.3070918710436672,
+  "sources": {
+    "experiments/extrapolation/spring_chain/train_apn.py": "eae321b5cdd83d4de852d261e1b94e836b45eb6a618faca32d06aaf99e227e78",
+    "experiments/extrapolation/spring_chain/data.py": "cd75e0fe6a568d299bd364901c20825aaafdf092be5d6243b8daf943a4e79fca",
+    "experiments/extrapolation/spring_chain/protocol.json": "ca04428a85116be997583f64c5cf789d1c0e2c663052968a9134cf6d0c27d6d8",
+    "experiments/extrapolation/spring_chain/apn_protocol.json": "841462d8dc38229fe3ff8287491d4d430cbf0ccb68633d77156aaee6e94b3c3a",
+    "models/APN.py": "9ac62ea3d5614c9d194d99f6ca972054bbe703b10d7ab028e563e2acf616a5f5"
+  },
+  "checkpoint_sha256": "9f4ffad2db284e91f2e1bfb8f668f28c595218017be53c9a22a894ffbea9e37b"
+}

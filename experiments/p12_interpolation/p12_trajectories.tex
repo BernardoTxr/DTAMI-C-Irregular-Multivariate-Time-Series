@@ -1,0 +1,74 @@
+% The three axes use identical scales in hours and bpm.
+\begingroup
+\centering
+\definecolor{pTwelveBlue}{HTML}{205885}
+\definecolor{pTwelveOrange}{HTML}{AF4D22}
+\definecolor{pTwelveGreen}{HTML}{287969}
+\pgfplotsset{
+  p12 axis/.style={
+    scale only axis, height=2.8cm, xmin=-2.5,
+    ymin=80, ymax=120, ytick distance=10, scaled ticks=false,
+    axis lines=left, axis line style={-,black!65,thin}, axis on top,
+    tick align=outside, major tick length=2pt, tick style={black!65,thin},
+    ymajorgrids, grid style={black!13,thin},
+    tick label style={font=\sffamily\fontsize{7.5}{9}\selectfont},
+    label style={font=\sffamily\fontsize{8}{9}\selectfont},
+    unbounded coords=jump, filter discard warning=false},
+  p12 visible/.style={only marks,black!85,mark=*,mark size=1.6pt},
+  p12 withheld/.style={only marks,black,mark=o,mark size=2.15pt,line width=.65pt},
+  p12 linear/.style={black!70,dashed,line width=.75pt,no marks},
+  p12 mtan/.style={pTwelveOrange,dashdotted,line width=.7pt,mark=triangle,
+    mark size=1.45pt,mark options={solid}},
+  p12 grafiti/.style={pTwelveGreen,densely dotted,line width=.95pt,mark=square,
+    mark size=1.25pt,mark options={solid}},
+  p12 dtami/.style={pTwelveBlue,line width=.85pt,mark=diamond*,mark size=1.45pt}}
+\def\pTwelveTraces#1{%
+  \def\pTwelveData{\studyfigdir/trajectory_#1h.dat}%
+  \path[fill=black!7]
+    (rel axis cs:{2/(#1+4)},0) rectangle (rel axis cs:{(#1+2)/(#1+4)},1);
+  \addplot[black!60,thin,no marks,forget plot] table[x=time,y=context] {\pTwelveData};
+  \addplot[p12 linear,forget plot] table[x=time,
+    y expr={(\thisrow{time} == -1 || \thisrow{time} == #1) ? \thisrow{context} : \thisrow{linear}}]
+    {\pTwelveData};
+  \addplot[p12 mtan,forget plot] table[x=time,y=mtan] {\pTwelveData};
+  \addplot[p12 grafiti,forget plot] table[x=time,y=grafiti] {\pTwelveData};
+  \addplot[p12 dtami,forget plot] table[x=time,y=dtami] {\pTwelveData};
+  \addplot[p12 visible,forget plot] table[x=time,y=context] {\pTwelveData};
+  \addplot[p12 withheld,forget plot] table[x=time,y=truth] {\pTwelveData};}
+\def\pTwelveCaption#1#2#3{%
+  \node[anchor=north,inner sep=0pt] at ([yshift=-12pt]#1.south)
+    {\begin{minipage}{.19\linewidth}\studypanelcaption{#2}{#3-hour gap}\end{minipage}};}
+\begin{tikzpicture}
+  \begin{axis}[p12 axis,name=ptwo,width=.18\linewidth,xmax=3.5,
+    xtick={-2,0,2},ylabel={Heart rate (bpm)},
+    legend to name=pTwelveTrajectoryLegend,legend columns=6,legend cell align=left,
+    legend style={draw=none,fill=none,font=\sffamily\fontsize{8}{9}\selectfont,
+      column sep=3pt,inner sep=0pt,nodes={inner xsep=1.7pt}},
+    legend image post style={xscale=.73}]
+    \pTwelveTraces{2}
+    \addlegendimage{p12 visible}\addlegendentry{Visible}
+    \addlegendimage{p12 withheld}\addlegendentry{Withheld}
+    \addlegendimage{p12 linear}\addlegendentry{Linear}
+    \addlegendimage{p12 mtan}\addlegendentry{mTAN}
+    \addlegendimage{p12 grafiti}\addlegendentry{GraFITi}
+    \addlegendimage{p12 dtami}\addlegendentry{DTAMI-C}
+  \end{axis}
+  \begin{axis}[p12 axis,name=pfour,width=.24\linewidth,xmax=5.5,
+    at={(ptwo.south east)},anchor=south west,xshift=13pt,
+    xtick={-2,0,2,4},yticklabels=\empty]
+    \pTwelveTraces{4}
+  \end{axis}
+  \begin{axis}[p12 axis,name=peight,width=.36\linewidth,xmax=9.5,
+    at={(pfour.south east)},anchor=south west,xshift=13pt,
+    xtick={-2,0,2,4,6,8},yticklabels=\empty]
+    \pTwelveTraces{8}
+  \end{axis}
+  \pTwelveCaption{ptwo}{a}{2}
+  \pTwelveCaption{pfour}{b}{4}
+  \pTwelveCaption{peight}{c}{8}
+\end{tikzpicture}\par
+\vspace{2pt}
+{\sffamily\fontsize{8}{9}\selectfont Hours from first withheld hour\par}
+\vspace{4pt}
+\ref{pTwelveTrajectoryLegend}\par
+\endgroup

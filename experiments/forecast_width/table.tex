@@ -1,0 +1,24 @@
+\begin{table}[pos=!htbp]
+\centering
+\small
+\caption{Forecasting performance as a function of latent width \(H\). Parameter counts follow Eq.~\eqref{eq:parameter-count}. MSE is the mean \(\pm\) sample standard deviation over five fits. Resource columns give five-fit means on the RTX 2080 SUPER, with batch sizes 16 (USHCN) and 32 (Human Activity). The \(H=64\) rows use the fits reported in the main text. Bold and underlined values give the lowest and second-lowest parameter counts, errors and memory peaks within each complete comparison. Dashes denote measurements awaiting all five fits.}
+\label{tab:appendix-width}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & & & & \multicolumn{2}{c}{Peak memory (MiB)} & Train time \\
+\cmidrule(lr){5-6}
+Dataset & \(H\) & Parameters & MSE & Train & Inference & (ms/iter.) \\
+\midrule
+USHCN & 16 & \textbf{1,701} & --- & --- & --- & --- \\
+ & 32 & \underline{5,445} & --- & --- & --- & --- \\
+ & 64 & 19,077 & 0.1872 \(\pm\) 0.0046 & 38.13 & 18.56 & 458.67 \\
+ & 128 & 70,917 & --- & --- & --- & --- \\
+\midrule
+Human Activity & 16 & \textbf{2,492} & --- & --- & --- & --- \\
+ & 32 & \underline{7,020} & --- & --- & --- & --- \\
+ & 64 & 22,220 & 0.1341 \(\pm\) 0.0083 & 33.66 & 20.01 & 177.68 \\
+ & 128 & 77,196 & --- & --- & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}

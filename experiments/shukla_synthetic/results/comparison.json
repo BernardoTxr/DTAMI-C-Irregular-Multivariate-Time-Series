@@ -1,0 +1,160 @@
+{
+  "dtami_c": {
+    "paper": {
+      "completed_seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "required_seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "parameters": 17281,
+      "scored_values": 17329,
+      "per_seed": [
+        {
+          "seed": 2024,
+          "selected_epoch": 278,
+          "mse": 0.22097658246539822,
+          "mae": 0.3443851619248119
+        },
+        {
+          "seed": 2025,
+          "selected_epoch": 204,
+          "mse": 0.22283738059267816,
+          "mae": 0.34652483378791693
+        },
+        {
+          "seed": 2026,
+          "selected_epoch": 254,
+          "mse": 0.2226170879535922,
+          "mae": 0.3461390628094456
+        },
+        {
+          "seed": 2027,
+          "selected_epoch": 205,
+          "mse": 0.22447429270508432,
+          "mae": 0.3483365238493835
+        },
+        {
+          "seed": 2028,
+          "selected_epoch": 261,
+          "mse": 0.2209140354387505,
+          "mae": 0.3449490458863317
+        }
+      ],
+      "test_mask_sha256": "865b3cedabc0b0970d322a4791adce587a94e08ce733d4925cf0d69e5d4cfe63",
+      "protocol_sha256": "55fdd13570019995667afeb9c5087549caf81c84cecd8ff5a059e979596704a3",
+      "mse": {
+        "mean": 0.22236387583110068,
+        "sd": 0.0014806081998641866
+      },
+      "mae": {
+        "mean": 0.34606692565157793,
+        "sd": 0.0015365500327491827
+      }
+    },
+    "upstream": {
+      "completed_seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "required_seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "parameters": 17281,
+      "scored_values": 10400,
+      "per_seed": [
+        {
+          "seed": 2024,
+          "selected_epoch": 166,
+          "mse": 0.03642178513268726,
+          "mae": 0.14840486980576176
+        },
+        {
+          "seed": 2025,
+          "selected_epoch": 58,
+          "mse": 0.20880639470139253,
+          "mae": 0.35345416832240656
+        },
+        {
+          "seed": 2026,
+          "selected_epoch": 174,
+          "mse": 0.03649172672245055,
+          "mae": 0.14859844844582348
+        },
+        {
+          "seed": 2027,
+          "selected_epoch": 168,
+          "mse": 0.03684446992780308,
+          "mae": 0.1494501914367608
+        },
+        {
+          "seed": 2028,
+          "selected_epoch": 165,
+          "mse": 0.03650024123186528,
+          "mae": 0.14895903160426174
+        }
+      ],
+      "test_mask_sha256": "bc6619dab3511c2e9f93079e3207b7d5da184b7f3c054b9d8e8a0bf4f55d3ef4",
+      "protocol_sha256": "52cd07e9db5b0484766bec7cc2bd72371040660271d163558630c0c6ee75b111",
+      "mse": {
+        "mean": 0.07101292354323974,
+        "sd": 0.07702906763535187
+      },
+      "mae": {
+        "mean": 0.18977334192300288,
+        "sd": 0.0915012290366834
+      }
+    }
+  },
+  "reported_hetvae": {
+    "notebook": "https://github.com/reml-lab/hetvae/blob/cb45e0996b47dbcb279e5afae497ff8744f78972/src/synthetic_data_interpolation.ipynb",
+    "notebook_sha256": "0e62e63373ffc2501af70379cb45907f998f48759e0dd30b8f3e5d11ec88a006",
+    "paper": "https://openreview.net/pdf?id=Az7opqbQE-3",
+    "model": "HeTVAE (notebook configuration)",
+    "model_seed": 0,
+    "epoch": 2000,
+    "mse_objective_weight": 0.0,
+    "test_latent_samples": 100,
+    "test_trajectories": 400,
+    "grid_points": 51,
+    "observed_points": 25,
+    "validation_log": {
+      "nll": -0.1496,
+      "mse": 0.05,
+      "mae": 0.167,
+      "mean_mse": 0.0499,
+      "mean_mae": 0.1669
+    },
+    "test_log": {
+      "nll": -0.1901,
+      "mse": 0.0446,
+      "mae": 0.1587,
+      "mean_mse": 0.0445,
+      "mean_mae": 0.1586
+    },
+    "point_prediction_metrics": [
+      "mean_mse",
+      "mean_mae"
+    ],
+    "qualitative_comparators": [
+      "STGP",
+      "HTVAE mTAN",
+      "HeTVAE"
+    ]
+  }
+}

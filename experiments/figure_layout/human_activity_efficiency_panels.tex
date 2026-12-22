@@ -1,0 +1,17 @@
+\begingroup
+\def\forecaststudy{human_activity_efficiency}
+\pgfplotsset{forecast MSE axis/.style={ymin=-.012, ymax=.312, ytick={0,.05,.1,.15,.2,.25,.3},
+    yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2}}}
+\def\forecastlabels{%
+  \node[efficiency/label,below=9.5pt] at (apn) {APN};
+  \node[efficiency/label,anchor=east,text=blue!45!black] at ([xshift=-4.5pt]dtami) {DTAMI-C};
+  \node[efficiency/label,anchor=east] at ([xshift=-4.7pt]grud) {GRU-D};
+  \node[efficiency/label,below=12pt] at (warp) {Warpformer};
+  \node[efficiency/label,anchor=south] at ([xshift=-.5pt,yshift=9pt]mtan) {mTAN};
+  \node[efficiency/label,anchor=east] at ([xshift=-5.3pt]ode) {Latent ODE};
+  \draw[efficiency/link] (hypersouth) -- ([xshift=8pt,yshift=-12pt]hyper);
+  \node[efficiency/label,anchor=north] at ([xshift=10pt,yshift=-12pt]hyper) {HyperIMTS};
+  \draw[efficiency/link] (tpatchnorth) -- ([xshift=10pt,yshift=17pt]tpatch);
+  \node[efficiency/label,anchor=south] at ([xshift=8pt,yshift=17pt]tpatch) {t-PatchGNN};}
+\input{\studyfigdir/forecast_efficiency_layout.tex}
+\endgroup

@@ -1,0 +1,409 @@
+{
+  "dataset": "USHCN",
+  "context_cutoff": 149.5,
+  "model_time_divisor": 200.0,
+  "units": "rounded benchmark time units from the processed USHCN release",
+  "channels": [
+    "Value_0",
+    "Value_1",
+    "Value_2",
+    "Value_3",
+    "Value_4"
+  ],
+  "ordered_station_ids": [
+    6,
+    27,
+    34,
+    41,
+    47,
+    49,
+    60,
+    65,
+    78,
+    80,
+    81,
+    90,
+    94,
+    99,
+    101,
+    108,
+    111,
+    119,
+    120,
+    126,
+    133,
+    135,
+    148,
+    154,
+    156,
+    181,
+    191,
+    200,
+    204,
+    216,
+    226,
+    228,
+    244,
+    248,
+    259,
+    283,
+    298,
+    301,
+    306,
+    309,
+    321,
+    336,
+    347,
+    370,
+    385,
+    395,
+    405,
+    420,
+    423,
+    447,
+    453,
+    456,
+    458,
+    472,
+    488,
+    494,
+    495,
+    496,
+    531,
+    533,
+    549,
+    556,
+    570,
+    579,
+    580,
+    582,
+    585,
+    588,
+    598,
+    616,
+    623,
+    654,
+    659,
+    664,
+    677,
+    678,
+    681,
+    689,
+    695,
+    702,
+    709,
+    734,
+    739,
+    746,
+    766,
+    769,
+    778,
+    780,
+    786,
+    799,
+    818,
+    846,
+    873,
+    889,
+    892,
+    893,
+    894,
+    899,
+    902,
+    925,
+    947,
+    949,
+    988,
+    1006,
+    1014,
+    1018,
+    1024,
+    1032,
+    1045,
+    1053,
+    1055,
+    1108
+  ],
+  "split_counts": {
+    "test": 112,
+    "train": 901,
+    "validation": 101
+  },
+  "stations_with_empty_context": [
+    298
+  ],
+  "post_cutoff_event_distribution": {
+    "min": 39.0,
+    "p25": 76.0,
+    "median": 82.0,
+    "p75": 87.0,
+    "max": 102.0
+  },
+  "cumulative": {
+    "3": {
+      "stations": 112,
+      "query_timestamps": 336,
+      "observed_entries": 369,
+      "observed_entries_by_channel": [
+        84,
+        76,
+        69,
+        67,
+        73
+      ],
+      "elapsed_from_cutoff": {
+        "min": 0.2,
+        "p25": 0.60001,
+        "median": 1.0,
+        "p75": 1.8,
+        "max": 11.39999
+      },
+      "elapsed_at_last_rank": {
+        "min": 0.39999,
+        "p25": 1.10001,
+        "median": 1.7,
+        "p75": 2.60001,
+        "max": 11.39999
+      }
+    },
+    "6": {
+      "stations": 112,
+      "query_timestamps": 672,
+      "observed_entries": 743,
+      "observed_entries_by_channel": [
+        157,
+        150,
+        146,
+        137,
+        153
+      ],
+      "elapsed_from_cutoff": {
+        "min": 0.2,
+        "p25": 1.0,
+        "median": 2.10001,
+        "p75": 3.3,
+        "max": 14.0
+      },
+      "elapsed_at_last_rank": {
+        "min": 1.39999,
+        "p25": 2.84999,
+        "median": 3.8,
+        "p75": 4.7,
+        "max": 14.0
+      }
+    },
+    "12": {
+      "stations": 112,
+      "query_timestamps": 1344,
+      "observed_entries": 1477,
+      "observed_entries_by_channel": [
+        298,
+        315,
+        273,
+        298,
+        293
+      ],
+      "elapsed_from_cutoff": {
+        "min": 0.2,
+        "p25": 1.89999,
+        "median": 3.89999,
+        "p75": 5.8,
+        "max": 17.3
+      },
+      "elapsed_at_last_rank": {
+        "min": 4.2,
+        "p25": 6.05,
+        "median": 7.10001,
+        "p75": 8.575,
+        "max": 17.3
+      }
+    },
+    "24": {
+      "stations": 112,
+      "query_timestamps": 2688,
+      "observed_entries": 2955,
+      "observed_entries_by_channel": [
+        592,
+        613,
+        562,
+        599,
+        589
+      ],
+      "elapsed_from_cutoff": {
+        "min": 0.2,
+        "p25": 3.89999,
+        "median": 7.7,
+        "p75": 11.39999,
+        "max": 27.89999
+      },
+      "elapsed_at_last_rank": {
+        "min": 9.2,
+        "p25": 12.775,
+        "median": 14.39999,
+        "p75": 16.325,
+        "max": 27.89999
+      }
+    }
+  },
+  "bands": {
+    "1-3": {
+      "stations": 112,
+      "query_timestamps": 336,
+      "observed_entries": 369,
+      "observed_entries_by_channel": [
+        84,
+        76,
+        69,
+        67,
+        73
+      ],
+      "elapsed_from_cutoff": {
+        "min": 0.2,
+        "p25": 0.60001,
+        "median": 1.0,
+        "p75": 1.8,
+        "max": 11.39999
+      },
+      "elapsed_at_last_rank": {
+        "min": 0.39999,
+        "p25": 1.10001,
+        "median": 1.7,
+        "p75": 2.60001,
+        "max": 11.39999
+      }
+    },
+    "4-6": {
+      "stations": 112,
+      "query_timestamps": 336,
+      "observed_entries": 374,
+      "observed_entries_by_channel": [
+        73,
+        74,
+        77,
+        70,
+        80
+      ],
+      "elapsed_from_cutoff": {
+        "min": 0.60001,
+        "p25": 2.2,
+        "median": 3.10001,
+        "p75": 4.2,
+        "max": 14.0
+      },
+      "elapsed_at_last_rank": {
+        "min": 1.39999,
+        "p25": 2.84999,
+        "median": 3.8,
+        "p75": 4.7,
+        "max": 14.0
+      }
+    },
+    "7-12": {
+      "stations": 112,
+      "query_timestamps": 672,
+      "observed_entries": 734,
+      "observed_entries_by_channel": [
+        141,
+        165,
+        127,
+        161,
+        140
+      ],
+      "elapsed_from_cutoff": {
+        "min": 1.5,
+        "p25": 4.60001,
+        "median": 5.7,
+        "p75": 7.10001,
+        "max": 17.3
+      },
+      "elapsed_at_last_rank": {
+        "min": 4.2,
+        "p25": 6.05,
+        "median": 7.10001,
+        "p75": 8.575,
+        "max": 17.3
+      }
+    },
+    "13-24": {
+      "stations": 112,
+      "query_timestamps": 1344,
+      "observed_entries": 1478,
+      "observed_entries_by_channel": [
+        294,
+        298,
+        289,
+        301,
+        296
+      ],
+      "elapsed_from_cutoff": {
+        "min": 4.60001,
+        "p25": 9.0,
+        "median": 11.3,
+        "p75": 13.60001,
+        "max": 27.89999
+      },
+      "elapsed_at_last_rank": {
+        "min": 9.2,
+        "p25": 12.775,
+        "median": 14.39999,
+        "p75": 16.325,
+        "max": 27.89999
+      }
+    }
+  },
+  "verification": {
+    "collate_fn": {
+      "exact_context_and_native_target_rows": true,
+      "native_scalar_entries": 369,
+      "common_grid_h3_events_omitted_by_native_collator": [],
+      "native_held_out_rows": 112,
+      "native_context_slots": 287,
+      "native_target_slots_including_padding": 3,
+      "reference_config": "configs/DTAMI_C/DTAMI_C_asoc_final_20261029T023924459538Z_seed2024/USHCN.yaml",
+      "config_sha256": "670718a607f7a5a92487ff843bd557283c92933262c7ccaa93dd720b6bbc8daa"
+    },
+    "collate_fn_patch": {
+      "exact_context_and_native_target_rows": true,
+      "native_scalar_entries": 367,
+      "common_grid_h3_events_omitted_by_native_collator": [
+        {
+          "station_id": 298,
+          "rank": 2,
+          "time": 160.8,
+          "observed_entries": 1
+        },
+        {
+          "station_id": 298,
+          "rank": 3,
+          "time": 160.9,
+          "observed_entries": 1
+        }
+      ],
+      "native_held_out_rows": 112,
+      "native_context_slots": 495,
+      "native_target_slots_including_padding": 33,
+      "reference_config": "configs/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2024/USHCN.yaml",
+      "config_sha256": "efd238f7bdc0a5063c8e91665d0f84e3c1003c32d1940cea2bb2728dd5da7570"
+    }
+  },
+  "source": {
+    "frozen_manifest": "storage/asoc_dataset_manifests/USHCN.json",
+    "manifest_sha256": "09b3a52d4bd3868cb354cd6d8c19c9f851828ee1910931da9a123938cf4ee245",
+    "split_sha256": "6fb60f9374543e3bdc8d9ac2af2a0f7c14f674638298c6dc1bb105d67e88306a",
+    "raw": [
+      {
+        "path": "small_chunked_sporadic.csv",
+        "sha256": "671eb8d121522e98891c84197742a6c9e9bb5015e42b328a93ebdf2cfd393ecf",
+        "size_bytes": 27912979
+      }
+    ],
+    "processed": [
+      {
+        "path": "USHCN_DeBrouwer2019.parquet",
+        "sha256": "94186eaea101fc861717e5b9299b99901aa73a310ab29b3654f6a827c361af29",
+        "size_bytes": 1007062
+      }
+    ],
+    "target_archive_sha256": "91a948430ab2ccecc3e472fbbdbf162b84ad31175b0ec3b6c1e99d14292a1d12"
+  }
+}

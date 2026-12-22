@@ -1,0 +1,12 @@
+{
+  "study": "guarded-dtami-c-harmonic-extrapolation-v1",
+  "seeds": [2024, 2025, 2026, 2027, 2028],
+  "split": {"train": [241071, 384], "validation": [241072, 96], "test": [241073, 256]},
+  "signal": {"cycles_per_time": 0.8, "decay_per_time": 0.08, "amplitude_uniform": [0.6, 1.4], "phase_uniform_radians": [0, 6.283185307179586], "noise_sd": 0.04},
+  "context": {"start": -1.0, "end": 0.0, "points": 12, "interior_jitter_fraction_of_spacing": 0.25, "missing_probability_per_coordinate": 0.2, "ensure_one_coordinate_per_timestamp": true, "last_both_observed": true},
+  "query": {"step": 0.125, "train_val_max": 1.0, "test_max": 4.0, "lead_bands": [[0, 1], [1, 2], [2, 4]]},
+  "methods": ["DTAMI-C", "Time-aware GRU", "ODE-RNN", "Persistence", "Zero"],
+  "training": {"width": 24, "epochs": 90, "batch_size": 64, "learning_rate": 0.003, "beta": 0.5, "clip_grad_norm": 1.0, "loss": "mean squared error against clean future coordinates; native DTAMI-C training regularization and post_step included", "validation": "smallest unregularized validation MSE over (0,1], earliest exact tie", "optimizer": "Adam", "device": "CPU, float32, one PyTorch thread per worker"},
+  "endpoints": [1.0, 2.0, 4.0], "subdivisions": [2, 4, 8],
+  "analysis": {"mse": "Mean squared error over time and the two coordinates within each lead band, then average trajectories", "nmse": "For each trajectory and lead band divide its MSE by mean squared clean target (zero-reference energy), then average trajectories", "pairing": "Mean and sample SD of five seed-level test scores on the same held-out trajectories. Differences use matched seed and series; two-sided Student-t interval with 4 df across paired seed-level differences, conditional on the fixed test set.", "composition": "From each test prefix's fixed final state, compare native G(T)h against k iterations of G(T/k). Report pooled relative Frobenius state discrepancy and decoded RMS disagreement scaled by RMS clean endpoint, by T and k. No ingestion between substeps."}
+}

@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "protocol": "publication",
+  "settings": {
+    "mask_seed": 2026,
+    "batch_size": 16,
+    "max_epochs": 300,
+    "patience": 10,
+    "learning_rate": 0.001,
+    "hidden_size": null,
+    "max_windows": null
+  },
+  "source": {
+    "source": {
+      "series_feather_sha256": {
+        "Physionet2012-set-A-sparse.tar": "733e0a97688661c6f75a483186c1b69c70d8ab9e4186271587327a08a90f15c8",
+        "Physionet2012-set-B-sparse.tar": "6f797937d54c1778d39cee514a01318c13f094c5d1ac0631df26a156c1a4ff81",
+        "Physionet2012-set-C-sparse.tar": "c45a49b73d1d5ff57e114da990294ea1982e1eea964637fef2b413878b0ea470"
+      }
+    },
+    "stay_hours": 526841,
+    "stays": 11981,
+    "observed_context_entries": 3706417,
+    "negative_entries_removed": 157,
+    "observed_target_entries": {
+      "HR": 401318,
+      "MAP": 303948,
+      "RespRate": 135334,
+      "Temp": 209393,
+      "SaO2": 22773
+    },
+    "features": [
+      "pH",
+      "PaCO2",
+      "PaO2",
+      "FiO2",
+      "DiasABP",
+      "HR",
+      "MAP",
+      "SysABP",
+      "Temp",
+      "GCS",
+      "Urine",
+      "Weight",
+      "HCT",
+      "BUN",
+      "Creatinine",
+      "Glucose",
+      "HCO3",
+      "Mg",
+      "Platelets",
+      "K",
+      "Na",
+      "WBC",
+      "NIDiasABP",
+      "NIMAP",
+      "NISysABP",
+      "RespRate",
+      "ALP",
+      "ALT",
+      "AST",
+      "Bilirubin",
+      "SaO2",
+      "Lactate",
+      "Albumin",
+      "TroponinT",
+      "Cholesterol",
+      "TroponinI"
+    ],
+    "target_channels": [
+      "HR",
+      "MAP",
+      "RespRate",
+      "Temp",
+      "SaO2"
+    ],
+    "normalization": "population mean/SD over observed training stay-hours; no clipping",
+    "scaling": {
+      "pH": {
+        "n": 35634,
+        "mean": 7.42347970144154,
+        "scale": 5.52794619543181
+      },
+      "PaCO2": {
+        "n": 53294,
+        "mean": 40.37650110710225,
+        "scale": 9.085469143817726
+      },
+      "PaO2": {
+        "n": 53211,
+        "mean": 148.0580522834082,
+        "scale": 85.91610537965843
+      },
+      "FiO2": {
+        "n": 56293,
+        "mean": 0.5461296056404258,
+        "scale": 0.18790173494113874
+      },
+      "DiasABP": {
+        "n": 88775,
+        "mean": 58.98445789941161,
+        "scale": 12.934718508765144
+      },
+      "HR": {
+        "n": 324942,
+        "mean": 86.98266783620386,
+        "scale": 17.71724850347962
+      },
+      "MAP": {
+        "n": 245620,
+        "mean": 80.26410172245575,
+        "scale": 16.064077920196247
+      },
+      "SysABP": {
+        "n": 246990,
+        "mean": 119.83287525761392,
+        "scale": 23.573872678941477
+      },
+      "Temp": {
+        "n": 168552,
+        "mean": 37.083228425849285,
+        "scale": 1.1291298836502441
+      },
+      "GCS": {
+        "n": 105687,
+        "mean": 10.5276342722799,
+        "scale": 4.114009850505264
+      },
+      "Urine": {
+        "n": 312945,
+        "mean": 116.13841537516844,
+        "scale": 156.32748096283868
+      },
+      "Weight": {
+        "n": 233580,
+        "mean": 83.50647934298522,
+        "scale": 24.85884233402047
+      },
+      "HCT": {
+        "n": 38502,
+        "mean": 30.88533668947569,
+        "scale": 5.073896960333519
+      },
+      "BUN": {
+        "n": 22545,
+        "mean": 27.557280993551498,
+        "scale": 22.84528433866928
+      },
+      "Creatinine": {
+        "n": 33278,
+        "mean": 1.4768495711200358,
+        "scale": 1.561045462092069
+      },
+      "Glucose": {
+        "n": 30892,
+        "mean": 141.27656027450473,
+        "scale": 64.92176612356471
+      },
+      "HCO3": {
+        "n": 32464,
+        "mean": 23.141113233131513,
+        "scale": 4.715579994237567
+      },
+      "Mg": {
+        "n": 31966,
+        "mean": 2.0206757083209816,
+        "scale": 0.4524314163062979
+      },
+      "Platelets": {
+        "n": 33566,
+        "mean": 190.7832315437332,
+        "scale": 107.52778632852728
+      },
+      "K": {
+        "n": 34383,
+        "mean": 4.13173806441273,
+        "scale": 0.6827331037344465
+      },
+      "Na": {
+        "n": 32370,
+        "mean": 139.135125115848,
+        "scale": 5.1166542020899985
+      },
+      "WBC": {
+        "n": 30958,
+        "mean": 13.084968445688183,
+        "scale": 36.860040086704664
+      },
+      "NIDiasABP": {
+        "n": 191889,
+        "mean": 58.561685152239065,
+        "scale": 14.941047200551248
+      },
+      "NIMAP": {
+        "n": 189687,
+        "mean": 77.53365158044288,
+        "scale": 14.89095304374633
+      },
+      "NISysABP": {
+        "n": 192462,
+        "mean": 119.83958176520211,
+        "scale": 22.256056339872945
+      },
+      "RespRate": {
+        "n": 109389,
+        "mean": 19.571127460687475,
+        "scale": 5.429543578852985
+      },
+      "ALP": {
+        "n": 6162,
+        "mean": 118.6966082440766,
+        "scale": 162.1776967789965
+      },
+      "ALT": {
+        "n": 7609,
+        "mean": 345.9062031804693,
+        "scale": 1069.603787696959
+      },
+      "AST": {
+        "n": 7713,
+        "mean": 468.7992350576948,
+        "scale": 1419.785743330408
+      },
+      "Bilirubin": {
+        "n": 7620,
+        "mean": 2.818274281116256,
+        "scale": 5.541519946232481
+      },
+      "SaO2": {
+        "n": 18247,
+        "mean": 96.662811420882,
+        "scale": 3.5393784928356884
+      },
+      "Lactate": {
+        "n": 15298,
+        "mean": 3.0346603026743386,
+        "scale": 2.6421719473673204
+      },
+      "Albumin": {
+        "n": 3465,
+        "mean": 2.880144295754371,
+        "scale": 0.6578615360073219
+      },
+      "TroponinT": {
+        "n": 4737,
+        "mean": 1.156235381289656,
+        "scale": 2.715747376558577
+      },
+      "Cholesterol": {
+        "n": 777,
+        "mean": 155.5810810810811,
+        "scale": 44.09339701239319
+      },
+      "TroponinI": {
+        "n": 917,
+        "mean": 8.04787352616973,
+        "scale": 10.806160111711254
+      }
+    },
+    "mask_seed": 2026,
+    "gap_hours": [
+      2,
+      4,
+      8
+    ],
+    "gap_sampling": "PCG64([mask_seed,RecordID,hours]), uniform among starts with a bracketed target",
+    "time_scale_hours": 47,
+    "splits": {
+      "train": {
+        "stays": 9703,
+        "by_gap_hours": {
+          "2": {
+            "eligible_stays": 9571,
+            "ineligible_stays": 132,
+            "scored_observations": 38548,
+            "scored_by_channel": {
+              "HR": 14812,
+              "MAP": 10889,
+              "RespRate": 4858,
+              "Temp": 7448,
+              "SaO2": 541
+            }
+          },
+          "4": {
+            "eligible_stays": 9570,
+            "ineligible_stays": 133,
+            "scored_observations": 74573,
+            "scored_by_channel": {
+              "HR": 28503,
+              "MAP": 21342,
+              "RespRate": 9584,
+              "Temp": 14212,
+              "SaO2": 932
+            }
+          },
+          "8": {
+            "eligible_stays": 9566,
+            "ineligible_stays": 137,
+            "scored_observations": 147255,
+            "scored_by_channel": {
+              "HR": 56610,
+              "MAP": 41510,
+              "RespRate": 19046,
+              "Temp": 28393,
+              "SaO2": 1696
+            }
+          }
+        },
+        "gap_sha256": "43b1f2fde57a7f22178498f6621f680b8ca5c192ab7c3f29ef7410dfce9c2344",
+        "record_order_sha256": "5bfc524c0e6a24d52945fc1517f089a64747f583da4a899c6a6e43852277ea79"
+      },
+      "validation": {
+        "stays": 1079,
+        "by_gap_hours": {
+          "2": {
+            "eligible_stays": 1064,
+            "ineligible_stays": 15,
+            "scored_observations": 4361,
+            "scored_by_channel": {
+              "HR": 1650,
+              "MAP": 1228,
+              "RespRate": 552,
+              "Temp": 865,
+              "SaO2": 66
+            }
+          },
+          "4": {
+            "eligible_stays": 1064,
+            "ineligible_stays": 15,
+            "scored_observations": 8430,
+            "scored_by_channel": {
+              "HR": 3180,
+              "MAP": 2429,
+              "RespRate": 1085,
+              "Temp": 1635,
+              "SaO2": 101
+            }
+          },
+          "8": {
+            "eligible_stays": 1064,
+            "ineligible_stays": 15,
+            "scored_observations": 16653,
+            "scored_by_channel": {
+              "HR": 6339,
+              "MAP": 4684,
+              "RespRate": 2178,
+              "Temp": 3267,
+              "SaO2": 185
+            }
+          }
+        },
+        "gap_sha256": "a8ec7e0580f2ed459941121c666a8a5b3b47800bae2c7198f93a737524ad9ade",
+        "record_order_sha256": "ccf61ef2346508fb74108669f9bea4dad101de311307ce072a27080a8b8bd1c8"
+      },
+      "test": {
+        "stays": 1199,
+        "by_gap_hours": {
+          "2": {
+            "eligible_stays": 1183,
+            "ineligible_stays": 16,
+            "scored_observations": 4745,
+            "scored_by_channel": {
+              "HR": 1824,
+              "MAP": 1320,
+              "RespRate": 597,
+              "Temp": 943,
+              "SaO2": 61
+            }
+          },
+          "4": {
+            "eligible_stays": 1183,
+            "ineligible_stays": 16,
+            "scored_observations": 9430,
+            "scored_by_channel": {
+              "HR": 3579,
+              "MAP": 2718,
+              "RespRate": 1161,
+              "Temp": 1856,
+              "SaO2": 116
+            }
+          },
+          "8": {
+            "eligible_stays": 1183,
+            "ineligible_stays": 16,
+            "scored_observations": 18410,
+            "scored_by_channel": {
+              "HR": 7007,
+              "MAP": 5215,
+              "RespRate": 2335,
+              "Temp": 3590,
+              "SaO2": 263
+            }
+          }
+        },
+        "gap_sha256": "ea1788df448262b99634f32531a20318d4307a2d858f3540b0af1e1bae31cebc",
+        "record_order_sha256": "b842f6d0ea0b78628feab16589dc8b49053566074ab0fe9285ea6ebd87d7a718"
+      }
+    }
+  },
+  "split_windows": {
+    "train": 28707,
+    "validation": 3192,
+    "test": 3549
+  },
+  "code_sha256": {
+    "experiments/p12_interpolation/methods.py": "7f0fea6299efd82c1a616687c97790ea875885a32535c037fba9628306129f5a",
+    "experiments/p12_interpolation/data.py": "e281409e18f8c8ecec6a86109cab52c138ccf3ed577d02c810f4a36d77a6cb53",
+    "experiments/p12_interpolation/_grafiti.py": "e74fda7d6f11b31d7cfca722c46341e50f2f2a303727f999c8a06ade82619cb7",
+    "experiments/p12_interpolation/run.py": "608d75e2d55c59f32d257c9803fe5301053342711f4d1d11055aa071d50eadfe",
+    "models/DTAMI_C.py": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+    "models/mTAN.py": "e33223de81ebc059e3934705bb3b4f6b671b8244a187c85a76b499e16f34d91a",
+    "models/DTAMI_C_Interpolation.py": "0e595d71768aca3a32668dd7b82cd96dd9e74719c7450d2491bd18b82f3ae58d",
+    "layers/mTAN/models.py": "c99e5463c443f56413659240b5b5e304a68d6b0bbbd2a9bedc81bc9d74d4471b"
+  },
+  "grafiti_upstream": {
+    "commit": "47d8a2ff774ee12ccae451b3f11c5e778dca3902",
+    "sha256": {
+      "layers/GraFITi/GraFITi_layers.py": "28639149b9b9bcde8b647953640b6803640a12cd7422b6cd51c23cc1de93b894",
+      "models/GraFITi.py": "7b246cde0298234f6fc3de052b075f55ad2b9749ccb126b20a06003cab1f2176"
+    }
+  },
+  "default_widths": {
+    "linear": 0,
+    "dtami_c": 64,
+    "mtan": 64,
+    "grafiti": 128
+  },
+  "fit_seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "hardware": {
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 2080 SUPER",
+    "gpu_memory_mib": 7788.0,
+    "host": "sigma",
+    "cpu_threads": 4,
+    "python": "3.12.16",
+    "torch": "2.9.1+cu128",
+    "cuda": "12.8",
+    "cudnn": 91002
+  },
+  "validation": "Pooled squared error per observed target; minimum over epochs.",
+  "timing": "Synchronized model prediction only; one discarded warm-up batch.",
+  "gpu_memory": "Maximum allocated PyTorch tensor memory in MiB (training or inference).",
+  "methods": [
+    {
+      "name": "linear",
+      "seeds": [],
+      "complete": true,
+      "trainable_parameters": 0,
+      "resources": {
+        "peak_training_mib": {
+          "n": 0,
+          "mean": null,
+          "sd": null
+        },
+        "peak_inference_mib": {
+          "n": 1,
+          "mean": 1.42919921875,
+          "sd": null
+        },
+        "inference_ms_per_window": {
+          "n": 1,
+          "mean": 0.02485144966449636,
+          "sd": null
+        }
+      },
+      "by_gap": {
+        "2": {
+          "eligible_stays": 1183,
+          "observed_targets": 4745,
+          "mse": {
+            "n": 1,
+            "mean": 0.2911066907550103,
+            "sd": null
+          },
+          "mae": {
+            "n": 1,
+            "mean": 0.32883866866886763,
+            "sd": null
+          }
+        },
+        "4": {
+          "eligible_stays": 1183,
+          "observed_targets": 9430,
+          "mse": {
+            "n": 1,
+            "mean": 0.3140873715689295,
+            "sd": null
+          },
+          "mae": {
+            "n": 1,
+            "mean": 0.3537087090153935,
+            "sd": null
+          }
+        },
+        "8": {
+          "eligible_stays": 1183,
+          "observed_targets": 18410,
+          "mse": {
+            "n": 1,
+            "mean": 0.5116573785687377,
+            "sd": null
+          },
+          "mae": {
+            "n": 1,
+            "mean": 0.40092201583399634,
+            "sd": null
+          }
+        }
+      }
+    },
+    {
+      "name": "dtami_c",
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "complete": true,
+      "trainable_parameters": 32996,
+      "resources": {
+        "peak_training_mib": {
+          "n": 5,
+          "mean": 25.433984375,
+          "sd": 0.04025789332737981
+        },
+        "peak_inference_mib": {
+          "n": 5,
+          "mean": 18.625,
+          "sd": 0.0
+        },
+        "inference_ms_per_window": {
+          "n": 5,
+          "mean": 1.4037587154167501,
+          "sd": 0.01731645603036301
+        }
+      },
+      "by_gap": {
+        "2": {
+          "eligible_stays": 1183,
+          "observed_targets": 4745,
+          "mse": {
+            "n": 5,
+            "mean": 0.2857226775496339,
+            "sd": 0.007400426128436083
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.3382198155168699,
+            "sd": 0.00517896352403404
+          }
+        },
+        "4": {
+          "eligible_stays": 1183,
+          "observed_targets": 9430,
+          "mse": {
+            "n": 5,
+            "mean": 0.26126254979155866,
+            "sd": 0.003920689042840808
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.3525438160414774,
+            "sd": 0.004648501818484787
+          }
+        },
+        "8": {
+          "eligible_stays": 1183,
+          "observed_targets": 18410,
+          "mse": {
+            "n": 5,
+            "mean": 0.4339998074374966,
+            "sd": 0.004487882698139126
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.40291302030540266,
+            "sd": 0.003036036642929367
+          }
+        }
+      }
+    },
+    {
+      "name": "mtan",
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "complete": true,
+      "trainable_parameters": 355792,
+      "resources": {
+        "peak_training_mib": {
+          "n": 5,
+          "mean": 1013.35546875,
+          "sd": 0.0
+        },
+        "peak_inference_mib": {
+          "n": 5,
+          "mean": 629.93359375,
+          "sd": 0.0
+        },
+        "inference_ms_per_window": {
+          "n": 5,
+          "mean": 0.35726793070876683,
+          "sd": 0.0008230898171719905
+        }
+      },
+      "by_gap": {
+        "2": {
+          "eligible_stays": 1183,
+          "observed_targets": 4745,
+          "mse": {
+            "n": 5,
+            "mean": 0.5057633131672549,
+            "sd": 0.02780511027230418
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.5103843856894228,
+            "sd": 0.02027594744690407
+          }
+        },
+        "4": {
+          "eligible_stays": 1183,
+          "observed_targets": 9430,
+          "mse": {
+            "n": 5,
+            "mean": 0.4684767438113147,
+            "sd": 0.03399970987151946
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.5123324218005596,
+            "sd": 0.020864075335613734
+          }
+        },
+        "8": {
+          "eligible_stays": 1183,
+          "observed_targets": 18410,
+          "mse": {
+            "n": 5,
+            "mean": 0.6113372233177858,
+            "sd": 0.03254689980183463
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.5296608217195529,
+            "sd": 0.02045227932210152
+          }
+        }
+      }
+    },
+    {
+      "name": "grafiti",
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "complete": true,
+      "trainable_parameters": 993409,
+      "resources": {
+        "peak_training_mib": {
+          "n": 5,
+          "mean": 451.9654296875,
+          "sd": 9.512047772679784
+        },
+        "peak_inference_mib": {
+          "n": 5,
+          "mean": 77.9087890625,
+          "sd": 6.231770541718079
+        },
+        "inference_ms_per_window": {
+          "n": 5,
+          "mean": 0.4194760847499263,
+          "sd": 0.002031696334182067
+        }
+      },
+      "by_gap": {
+        "2": {
+          "eligible_stays": 1183,
+          "observed_targets": 4745,
+          "mse": {
+            "n": 5,
+            "mean": 0.3119490586937158,
+            "sd": 0.010845949647786686
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.3540189486441278,
+            "sd": 0.01629534800619765
+          }
+        },
+        "4": {
+          "eligible_stays": 1183,
+          "observed_targets": 9430,
+          "mse": {
+            "n": 5,
+            "mean": 0.2693767260942724,
+            "sd": 0.012603621322819327
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.3597839192484016,
+            "sd": 0.011848723421016035
+          }
+        },
+        "8": {
+          "eligible_stays": 1183,
+          "observed_targets": 18410,
+          "mse": {
+            "n": 5,
+            "mean": 0.43782622551567435,
+            "sd": 0.007404048537217938
+          },
+          "mae": {
+            "n": 5,
+            "mean": 0.400574764321662,
+            "sd": 0.006857047678202377
+          }
+        }
+      }
+    }
+  ],
+  "pending": {}
+}

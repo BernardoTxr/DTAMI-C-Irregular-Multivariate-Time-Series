@@ -1,0 +1,29 @@
+\centering
+\begin{tikzpicture}
+\begin{semilogyaxis}[
+  width=.94\linewidth, height=5.6cm,
+  xmin=0, xmax=4, enlarge x limits=false, xtick={0,1,2,3,4},
+  xlabel={Forecast lead (slowest-mode periods)}, ylabel={Clean position MSE},
+  ymin=0.0004, ymax=30, ytick={0.001,0.01,0.1,1,10},
+  axis lines=left, axis line style={-,black!65,thin}, tick align=outside,
+  ymajorgrids, grid style={black!12},
+  tick label style={font=\footnotesize}, label style={font=\small},
+  legend style={at={(.5,-.29)},anchor=north,draw=none,legend columns=6,
+    font=\footnotesize,column sep=2pt,cells={anchor=west}},
+  legend cell align=left, legend image post style={xscale=.75}, clip mode=individual]
+  \draw[black!50,densely dotted,thin] (rel axis cs:.25,0) -- (rel axis cs:.25,1);
+  \addplot[blue!50!black,semithick] table[x=lead,y=dtami]{\studyfigdir/spring_chain_leads.dat};
+  \addlegendentry{DTAMI-C}
+  \addplot[orange!75!black,dashed,semithick] table[x=lead,y=gru]{\studyfigdir/spring_chain_leads.dat};
+  \addlegendentry{Time-aware GRU}
+  \addplot[teal!85!black,dashdotted,semithick] table[x=lead,y=ode]{\studyfigdir/spring_chain_leads.dat};
+  \addlegendentry{ODE-RNN}
+  \addplot[violet!75!black,densely dotted,thick] table[x=lead,y=tpatchgnn]{\studyfigdir/spring_chain_leads.dat};
+  \addlegendentry{t-PatchGNN}
+  \addplot[red!65!black,semithick,mark=triangle,mark repeat=12,mark size=1.5pt]
+    table[x=lead,y=apn]{\studyfigdir/spring_chain_leads.dat};
+  \addlegendentry{APN}
+  \addplot[black,dashed,thick] table[x=lead,y=oracle_floor]{\studyfigdir/spring_chain_leads.dat};
+  \addlegendentry{Oracle floor}
+\end{semilogyaxis}
+\end{tikzpicture}%

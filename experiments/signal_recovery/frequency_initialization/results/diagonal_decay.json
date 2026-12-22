@@ -1,0 +1,689 @@
+{
+  "decay_convention": "Amplitude exp(-decay * elapsed_time). For positive elapsed time in a model pass, selected_decay = -log_radius. The same parameter acts in the forward and reversed clocks.",
+  "units": {
+    "frequency": "cycles per simulation time unit",
+    "decay": "per simulation time unit"
+  },
+  "pairing": "Rank absolute selected frequencies in ascending order, carrying each native mode's rates with it.",
+  "frequency_tolerance": 0.125,
+  "summaries": [
+    {
+      "access": "two_sided",
+      "mixture": "original",
+      "fits": 5,
+      "modes": 15,
+      "growing_modes": 14,
+      "decaying_modes": 1,
+      "neutral_modes": 0,
+      "mean_selected_decay_by_target_frequency": [
+        -0.2708464059047401,
+        -0.3684022560715675,
+        -0.5792027018964291
+      ],
+      "initial_decay_mae": 0.4900419076283773,
+      "selected_decay_mae": 0.8561504546242455,
+      "all_frequencies_within_tolerance_seeds": [
+        2025
+      ],
+      "selected_decay_mae_in_frequency_successes": 0.6640839037795861
+    },
+    {
+      "access": "two_sided",
+      "mixture": "A",
+      "fits": 3,
+      "modes": 9,
+      "growing_modes": 8,
+      "decaying_modes": 1,
+      "neutral_modes": 0,
+      "mean_selected_decay_by_target_frequency": [
+        -0.17737491180499396,
+        -0.30379457275072735,
+        -0.9677519450585047
+      ],
+      "initial_decay_mae": 0.559376184311178,
+      "selected_decay_mae": 0.9329738098714088,
+      "all_frequencies_within_tolerance_seeds": [
+        2025
+      ],
+      "selected_decay_mae_in_frequency_successes": 0.8099448104699453
+    },
+    {
+      "access": "two_sided",
+      "mixture": "B",
+      "fits": 3,
+      "modes": 9,
+      "growing_modes": 9,
+      "decaying_modes": 0,
+      "neutral_modes": 0,
+      "mean_selected_decay_by_target_frequency": [
+        -0.5871115997433662,
+        -0.46840767065684,
+        -0.5425527195135752
+      ],
+      "initial_decay_mae": 0.559376184311178,
+      "selected_decay_mae": 0.9826906633045939,
+      "all_frequencies_within_tolerance_seeds": [
+        2025
+      ],
+      "selected_decay_mae_in_frequency_successes": 0.751123042901357
+    },
+    {
+      "access": "past_only",
+      "mixture": "original",
+      "fits": 5,
+      "modes": 15,
+      "growing_modes": 2,
+      "decaying_modes": 13,
+      "neutral_modes": 0,
+      "mean_selected_decay_by_target_frequency": [
+        0.05500668920576572,
+        0.3590785801410675,
+        0.6109003305435181
+      ],
+      "initial_decay_mae": 0.4900419076283773,
+      "selected_decay_mae": 0.10968856679896512,
+      "all_frequencies_within_tolerance_seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "selected_decay_mae_in_frequency_successes": 0.10968856679896512
+    }
+  ],
+  "fits": [
+    {
+      "access": "two_sided",
+      "mixture": "original",
+      "seed": 2024,
+      "selected_epoch": 166,
+      "checkpoint": "results/seed_2024.pt",
+      "sha256": "540f9f1abb3c87a54729fc9e3197688c6709ae15a635329af23d140f10aae4b4",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 1.059463730632657,
+          "target_decay": 0.15,
+          "initial_decay": 0.1831955760717392,
+          "selected_log_radius": 0.5304621458053589,
+          "selected_decay": -0.5304621458053589
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.222642365992142,
+          "target_decay": 0.45,
+          "initial_decay": 1.2448740005493164,
+          "selected_log_radius": 0.08933133631944656,
+          "selected_decay": -0.08933133631944656
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.5366142750796112,
+          "target_decay": 0.75,
+          "initial_decay": 0.08156678825616837,
+          "selected_log_radius": 0.9795411229133606,
+          "selected_decay": -0.9795411229133606
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "original",
+      "seed": 2025,
+      "selected_epoch": 196,
+      "checkpoint": "results/seed_2025.pt",
+      "sha256": "aecf189bda129ddf9aab02f0eafeeac5e65fc18404a0001832b2092253a3d083",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 1.029717042541399,
+          "target_decay": 0.15,
+          "initial_decay": 0.8016319870948792,
+          "selected_log_radius": 0.12813398241996765,
+          "selected_decay": -0.12813398241996765
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.278398262660827,
+          "target_decay": 0.45,
+          "initial_decay": 0.10007676482200623,
+          "selected_log_radius": 0.4731905460357666,
+          "selected_decay": -0.4731905460357666
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.7858211642646227,
+          "target_decay": 0.75,
+          "initial_decay": 1.9310355186462402,
+          "selected_log_radius": 0.040927182883024216,
+          "selected_decay": -0.040927182883024216
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "original",
+      "seed": 2026,
+      "selected_epoch": 174,
+      "checkpoint": "results/seed_2026.pt",
+      "sha256": "b352c1b51590c65ca3d5b880abae9a5266fa6606075bcea7cf038c4d556a8d75",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 1.0795875169842655,
+          "target_decay": 0.15,
+          "initial_decay": 1.308998703956604,
+          "selected_log_radius": -0.004503591451793909,
+          "selected_decay": 0.004503591451793909
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.470473199732368,
+          "target_decay": 0.45,
+          "initial_decay": 0.2539523243904114,
+          "selected_log_radius": 0.45040664076805115,
+          "selected_decay": -0.45040664076805115
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.7047990318182267,
+          "target_decay": 0.75,
+          "initial_decay": 0.7502457499504089,
+          "selected_log_radius": 0.5180945992469788,
+          "selected_decay": -0.5180945992469788
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "original",
+      "seed": 2027,
+      "selected_epoch": 185,
+      "checkpoint": "results/seed_2027.pt",
+      "sha256": "85fdf6c9a40182da7acf2efa76058a107bcb3c0002abc60e8bdfa34404187cbb",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 0.8855915512631628,
+          "target_decay": 0.15,
+          "initial_decay": 0.11506608873605728,
+          "selected_log_radius": 0.4843447804450989,
+          "selected_decay": -0.4843447804450989
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.0841247635864493,
+          "target_decay": 0.45,
+          "initial_decay": 0.3078688681125641,
+          "selected_log_radius": 0.5312206745147705,
+          "selected_decay": -0.5312206745147705
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.6085880764775378,
+          "target_decay": 0.75,
+          "initial_decay": 0.3248865008354187,
+          "selected_log_radius": 0.7170166969299316,
+          "selected_decay": -0.7170166969299316
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "original",
+      "seed": 2028,
+      "selected_epoch": 194,
+      "checkpoint": "results/seed_2028.pt",
+      "sha256": "36e768f21b672f4ebdf4aeb85e1fedae5c25a2f5752d652f02a581dd29699eb9",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 0.9027143042754493,
+          "target_decay": 0.15,
+          "initial_decay": 0.8267820477485657,
+          "selected_log_radius": 0.21579471230506897,
+          "selected_decay": -0.21579471230506897
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.1795038018862307,
+          "target_decay": 0.45,
+          "initial_decay": 1.1711294651031494,
+          "selected_log_radius": 0.29786208271980286,
+          "selected_decay": -0.29786208271980286
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.971092322230942,
+          "target_decay": 0.75,
+          "initial_decay": 0.4338470995426178,
+          "selected_log_radius": 0.6404339075088501,
+          "selected_decay": -0.6404339075088501
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "A",
+      "seed": 2024,
+      "selected_epoch": 206,
+      "checkpoint": "shifted/results/A/seed_2024.pt",
+      "sha256": "f6fe35c079877b4c36c5d1893bf2708faf242e0277602adde738ca9584ad77c1",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.721123114760203,
+          "selected_frequency": 1.7236295041409182,
+          "target_decay": 0.15,
+          "initial_decay": 0.1831955760717392,
+          "selected_log_radius": 0.3394864499568939,
+          "selected_decay": -0.3394864499568939
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.6837472530721653,
+          "selected_frequency": 2.6322419803286365,
+          "target_decay": 0.45,
+          "initial_decay": 1.2448740005493164,
+          "selected_log_radius": -0.4068441092967987,
+          "selected_decay": 0.4068441092967987
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.6632057720956026,
+          "selected_frequency": 3.2126089218199194,
+          "target_decay": 0.75,
+          "initial_decay": 0.08156678825616837,
+          "selected_log_radius": 2.0341238975524902,
+          "selected_decay": -2.0341238975524902
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "A",
+      "seed": 2025,
+      "selected_epoch": 200,
+      "checkpoint": "shifted/results/A/seed_2025.pt",
+      "sha256": "ff7f449f1a5a1cd9daeba52b8c26862a54969192f4bc909478efdccc1e65d025",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.721123114760203,
+          "selected_frequency": 1.7716376895610855,
+          "target_decay": 0.15,
+          "initial_decay": 0.8016319870948792,
+          "selected_log_radius": 0.13797207176685333,
+          "selected_decay": -0.13797207176685333
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.6837472530721653,
+          "selected_frequency": 2.766821902786826,
+          "target_decay": 0.45,
+          "initial_decay": 0.10007676482200623,
+          "selected_log_radius": 0.6952505111694336,
+          "selected_decay": -0.6952505111694336
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.6632057720956026,
+          "selected_frequency": 3.7271319290203895,
+          "target_decay": 0.75,
+          "initial_decay": 1.9310355186462402,
+          "selected_log_radius": 0.2466118484735489,
+          "selected_decay": -0.2466118484735489
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "A",
+      "seed": 2026,
+      "selected_epoch": 200,
+      "checkpoint": "shifted/results/A/seed_2026.pt",
+      "sha256": "f7db63d99b8f642cc134b9072ea275eb81e1cb2ea1d3ba1c3999c326376bccdf",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.721123114760203,
+          "selected_frequency": 1.7833229289751247,
+          "target_decay": 0.15,
+          "initial_decay": 1.308998703956604,
+          "selected_log_radius": 0.05466621369123459,
+          "selected_decay": -0.05466621369123459
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.6837472530721653,
+          "selected_frequency": 2.870828987828149,
+          "target_decay": 0.45,
+          "initial_decay": 0.2539523243904114,
+          "selected_log_radius": 0.6229773163795471,
+          "selected_decay": -0.6229773163795471
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.6632057720956026,
+          "selected_frequency": 3.6168176955174953,
+          "target_decay": 0.75,
+          "initial_decay": 0.7502457499504089,
+          "selected_log_radius": 0.6225200891494751,
+          "selected_decay": -0.6225200891494751
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "B",
+      "seed": 2024,
+      "selected_epoch": 207,
+      "checkpoint": "shifted/results/B/seed_2024.pt",
+      "sha256": "189dae70edf2aec9562d878638fe3017895c3a7844181bb12acda1d92710b70d",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 0.7482292131316368,
+          "selected_frequency": 0.4637771301789805,
+          "target_decay": 0.15,
+          "initial_decay": 0.1831955760717392,
+          "selected_log_radius": 1.4927849769592285,
+          "selected_decay": -1.4927849769592285
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 1.5115296675315602,
+          "selected_frequency": 1.4459328334539128,
+          "target_decay": 0.45,
+          "initial_decay": 1.2448740005493164,
+          "selected_log_radius": 0.4484321177005768,
+          "selected_decay": -0.4484321177005768
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.92027630740767,
+          "selected_frequency": 3.781804102340766,
+          "target_decay": 0.75,
+          "initial_decay": 0.08156678825616837,
+          "selected_log_radius": 0.9336472153663635,
+          "selected_decay": -0.9336472153663635
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "B",
+      "seed": 2025,
+      "selected_epoch": 185,
+      "checkpoint": "shifted/results/B/seed_2025.pt",
+      "sha256": "a579cb7af7e7e0f006e230c49869a182ef132a5696b18fb9b696b02c30a3a5ed",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 0.7482292131316368,
+          "selected_frequency": 0.6896330445205431,
+          "target_decay": 0.15,
+          "initial_decay": 0.8016319870948792,
+          "selected_log_radius": 0.15956047177314758,
+          "selected_decay": -0.15956047177314758
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 1.5115296675315602,
+          "selected_frequency": 1.5953081599102021,
+          "target_decay": 0.45,
+          "initial_decay": 0.10007676482200623,
+          "selected_log_radius": 0.49665212631225586,
+          "selected_decay": -0.49665212631225586
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.92027630740767,
+          "selected_frequency": 3.9176128517216315,
+          "target_decay": 0.75,
+          "initial_decay": 1.9310355186462402,
+          "selected_log_radius": 0.2471565306186676,
+          "selected_decay": -0.2471565306186676
+        }
+      ]
+    },
+    {
+      "access": "two_sided",
+      "mixture": "B",
+      "seed": 2026,
+      "selected_epoch": 165,
+      "checkpoint": "shifted/results/B/seed_2026.pt",
+      "sha256": "6333716066c03f8b544e75c26e283f8e193caeda572707429d92db355f07032b",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 0.7482292131316368,
+          "selected_frequency": 0.8181852491452055,
+          "target_decay": 0.15,
+          "initial_decay": 1.308998703956604,
+          "selected_log_radius": 0.10898935049772263,
+          "selected_decay": -0.10898935049772263
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 1.5115296675315602,
+          "selected_frequency": 1.7226807149742127,
+          "target_decay": 0.45,
+          "initial_decay": 0.2539523243904114,
+          "selected_log_radius": 0.4601387679576874,
+          "selected_decay": -0.4601387679576874
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.92027630740767,
+          "selected_frequency": 3.894098483575038,
+          "target_decay": 0.75,
+          "initial_decay": 0.7502457499504089,
+          "selected_log_radius": 0.4468544125556946,
+          "selected_decay": -0.4468544125556946
+        }
+      ]
+    },
+    {
+      "access": "past_only",
+      "mixture": "original",
+      "seed": 2024,
+      "selected_epoch": 193,
+      "checkpoint": "past_only/results/seed_2024.pt",
+      "sha256": "f33a412799208e0771cacdb5003fc9bcc7c9e351cc75af5dec150b2a202f440b",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 1.0001750324522691,
+          "target_decay": 0.15,
+          "initial_decay": 0.1831955760717392,
+          "selected_log_radius": 0.01165915559977293,
+          "selected_decay": -0.01165915559977293
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.243890022026181,
+          "target_decay": 0.45,
+          "initial_decay": 1.2448740005493164,
+          "selected_log_radius": -0.3686304986476898,
+          "selected_decay": 0.3686304986476898
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.7228386238901012,
+          "target_decay": 0.75,
+          "initial_decay": 0.08156678825616837,
+          "selected_log_radius": -0.5192264914512634,
+          "selected_decay": 0.5192264914512634
+        }
+      ]
+    },
+    {
+      "access": "past_only",
+      "mixture": "original",
+      "seed": 2025,
+      "selected_epoch": 179,
+      "checkpoint": "past_only/results/seed_2025.pt",
+      "sha256": "f60c00df830e8374a9058929ab28a1d73b05e86a3334a9db0fd5009bfa80dbc3",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 0.9966220439370193,
+          "target_decay": 0.15,
+          "initial_decay": 0.8016319870948792,
+          "selected_log_radius": -0.10220906138420105,
+          "selected_decay": 0.10220906138420105
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.25007695915836,
+          "target_decay": 0.45,
+          "initial_decay": 0.10007676482200623,
+          "selected_log_radius": -0.29855597019195557,
+          "selected_decay": 0.29855597019195557
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.76234200953775,
+          "target_decay": 0.75,
+          "initial_decay": 1.9310355186462402,
+          "selected_log_radius": -0.6582099795341492,
+          "selected_decay": 0.6582099795341492
+        }
+      ]
+    },
+    {
+      "access": "past_only",
+      "mixture": "original",
+      "seed": 2026,
+      "selected_epoch": 215,
+      "checkpoint": "past_only/results/seed_2026.pt",
+      "sha256": "83e5cec34ce84ffebf1624f382fcb1660b7393e1677d8fbc8cfc532095610423",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 1.0127426564160833,
+          "target_decay": 0.15,
+          "initial_decay": 1.308998703956604,
+          "selected_log_radius": -0.16012825071811676,
+          "selected_decay": 0.16012825071811676
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.2904986257944215,
+          "target_decay": 0.45,
+          "initial_decay": 0.2539523243904114,
+          "selected_log_radius": -0.355732262134552,
+          "selected_decay": 0.355732262134552
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.757495307302709,
+          "target_decay": 0.75,
+          "initial_decay": 0.7502457499504089,
+          "selected_log_radius": -0.5928837656974792,
+          "selected_decay": 0.5928837656974792
+        }
+      ]
+    },
+    {
+      "access": "past_only",
+      "mixture": "original",
+      "seed": 2027,
+      "selected_epoch": 254,
+      "checkpoint": "past_only/results/seed_2027.pt",
+      "sha256": "63b17d40e9e71ca85f6a1cf32586fb522a07dfdf891a6d06158a1c673f2f79fd",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 0.9391513903317071,
+          "target_decay": 0.15,
+          "initial_decay": 0.11506608873605728,
+          "selected_log_radius": 0.008074129931628704,
+          "selected_decay": -0.008074129931628704
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.2446850560455704,
+          "target_decay": 0.45,
+          "initial_decay": 0.3078688681125641,
+          "selected_log_radius": -0.35213106870651245,
+          "selected_decay": 0.35213106870651245
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.7479233284178717,
+          "target_decay": 0.75,
+          "initial_decay": 0.3248865008354187,
+          "selected_log_radius": -0.6645168662071228,
+          "selected_decay": 0.6645168662071228
+        }
+      ]
+    },
+    {
+      "access": "past_only",
+      "mixture": "original",
+      "seed": 2028,
+      "selected_epoch": 220,
+      "checkpoint": "past_only/results/seed_2028.pt",
+      "sha256": "ab93a63d52f113a46780fcb82822850c043988ffff7c1c7754e66e931d37e628",
+      "modes": [
+        {
+          "native_mode_zero_based": 0,
+          "target_frequency": 1.0,
+          "selected_frequency": 0.9738984599143314,
+          "target_decay": 0.15,
+          "initial_decay": 0.8267820477485657,
+          "selected_log_radius": -0.032429419457912445,
+          "selected_decay": 0.032429419457912445
+        },
+        {
+          "native_mode_zero_based": 1,
+          "target_frequency": 2.25,
+          "selected_frequency": 2.245817956755903,
+          "target_decay": 0.45,
+          "initial_decay": 1.1711294651031494,
+          "selected_log_radius": -0.4203431010246277,
+          "selected_decay": 0.4203431010246277
+        },
+        {
+          "native_mode_zero_based": 2,
+          "target_frequency": 3.75,
+          "selected_frequency": 3.7816668914294396,
+          "target_decay": 0.75,
+          "initial_decay": 0.4338470995426178,
+          "selected_log_radius": -0.6196645498275757,
+          "selected_decay": 0.6196645498275757
+        }
+      ]
+    }
+  ]
+}

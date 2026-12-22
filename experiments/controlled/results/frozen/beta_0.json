@@ -1,0 +1,255 @@
+{
+  "scope": "in-distribution irregular damped sinusoids",
+  "device": "cpu",
+  "cpu": "Intel(R) Core(TM) i7-8665U CPU @ 1.90GHz",
+  "torch_threads": 4,
+  "python": "3.12.3",
+  "torch": "2.14.0+cpu",
+  "quick": false,
+  "settings": {
+    "seeds": [
+      2024,
+      2025,
+      2026
+    ],
+    "models": [
+      "dtami_c"
+    ],
+    "epochs": 150,
+    "patience": 20,
+    "min_delta": 1e-06,
+    "learning_rate": 0.001,
+    "beta": 0.0,
+    "hidden_units": 32,
+    "frequency_max": 6.0,
+    "batch_size": 64,
+    "n_series": 640,
+    "total_points": 80,
+    "context_fraction": 0.5,
+    "noise_std": 0.05,
+    "threads": 4,
+    "quick": false
+  },
+  "runs": [
+    {
+      "mse": 0.012152007641270756,
+      "mae": 0.07521630227565765,
+      "n_targets": 5120,
+      "n_test_series": 128,
+      "inference_ms_per_series": 9.190576179662457,
+      "model": "dtami_c",
+      "seed": 2024,
+      "best_epoch": 73,
+      "validation_mse": 0.010237883031368255,
+      "train_seconds": 294.0706323829945,
+      "parameters": 4545,
+      "orthogonality_error": 0.7441343069076538,
+      "spectral_recovery": {
+        "true_frequencies": [
+          2.0,
+          3.0,
+          5.0
+        ],
+        "matched_frequencies": [
+          2.161378860473633,
+          2.8228511810302734,
+          4.605053424835205
+        ],
+        "frequency_mae": 0.2444914182027181,
+        "true_decay_rates": [
+          1.0,
+          2.0,
+          1.5
+        ],
+        "matched_decay_rates": [
+          0.5897470712661743,
+          1.2765049934387207,
+          -0.019142786040902138
+        ],
+        "decay_rate_mae": 0.8842969071120024
+      },
+      "initial_spectral_recovery": {
+        "true_frequencies": [
+          2.0,
+          3.0,
+          5.0
+        ],
+        "matched_frequencies": [
+          2.1512560844421387,
+          2.8259196281433105,
+          4.5589189529418945
+        ],
+        "frequency_mae": 0.25547250111897785,
+        "true_decay_rates": [
+          1.0,
+          2.0,
+          1.5
+        ],
+        "matched_decay_rates": [
+          0.5978705286979675,
+          1.3356844186782837,
+          0.021687213331460953
+        ],
+        "decay_rate_mae": 0.8482526130974293
+      }
+    },
+    {
+      "mse": 0.011826436291448772,
+      "mae": 0.07413604818284511,
+      "n_targets": 5120,
+      "n_test_series": 128,
+      "inference_ms_per_series": 13.345376328288694,
+      "model": "dtami_c",
+      "seed": 2025,
+      "best_epoch": 107,
+      "validation_mse": 0.010259331017732621,
+      "train_seconds": 203.3798228589876,
+      "parameters": 4545,
+      "orthogonality_error": 0.9594245553016663,
+      "spectral_recovery": {
+        "true_frequencies": [
+          2.0,
+          3.0,
+          5.0
+        ],
+        "matched_frequencies": [
+          2.405472993850708,
+          2.770407199859619,
+          4.9636945724487305
+        ],
+        "frequency_mae": 0.22379040718078613,
+        "true_decay_rates": [
+          1.0,
+          2.0,
+          1.5
+        ],
+        "matched_decay_rates": [
+          0.41174501180648804,
+          0.17892780900001526,
+          0.6617470383644104
+        ],
+        "decay_rate_mae": 1.0825267136096954
+      },
+      "initial_spectral_recovery": {
+        "true_frequencies": [
+          2.0,
+          3.0,
+          5.0
+        ],
+        "matched_frequencies": [
+          2.4180774688720703,
+          2.772523880004883,
+          4.977097988128662
+        ],
+        "frequency_mae": 0.22281853357950845,
+        "true_decay_rates": [
+          1.0,
+          2.0,
+          1.5
+        ],
+        "matched_decay_rates": [
+          0.5722178220748901,
+          0.13345219194889069,
+          0.6965004205703735
+        ],
+        "decay_rate_mae": 1.0326098551352818
+      }
+    },
+    {
+      "mse": 0.011676800507120787,
+      "mae": 0.07344300411641598,
+      "n_targets": 5120,
+      "n_test_series": 128,
+      "inference_ms_per_series": 4.515575976483888,
+      "model": "dtami_c",
+      "seed": 2026,
+      "best_epoch": 150,
+      "validation_mse": 0.010181225091218948,
+      "train_seconds": 177.81500517297536,
+      "parameters": 4545,
+      "orthogonality_error": 0.9093278050422668,
+      "spectral_recovery": {
+        "true_frequencies": [
+          2.0,
+          3.0,
+          5.0
+        ],
+        "matched_frequencies": [
+          1.9944980144500732,
+          2.7590837478637695,
+          4.522098541259766
+        ],
+        "frequency_mae": 0.2414398988087972,
+        "true_decay_rates": [
+          1.0,
+          2.0,
+          1.5
+        ],
+        "matched_decay_rates": [
+          0.10512088984251022,
+          0.9883384108543396,
+          0.08849227428436279
+        ],
+        "decay_rate_mae": 1.106016141672929
+      },
+      "initial_spectral_recovery": {
+        "true_frequencies": [
+          2.0,
+          3.0,
+          5.0
+        ],
+        "matched_frequencies": [
+          1.9840900897979736,
+          2.760375738143921,
+          4.505671977996826
+        ],
+        "frequency_mae": 0.2499540646870931,
+        "true_decay_rates": [
+          1.0,
+          2.0,
+          1.5
+        ],
+        "matched_decay_rates": [
+          0.17368115484714508,
+          1.0738013982772827,
+          0.3881765305995941
+        ],
+        "decay_rate_mae": 0.954780305425326
+      }
+    }
+  ],
+  "summary": [
+    {
+      "model": "dtami_c",
+      "runs": 3,
+      "mse_mean": 0.011885081479946774,
+      "mse_std": 0.00024297098322069465,
+      "mse_ci95": 0.0006035733822795842,
+      "mae_mean": 0.07426511819163957,
+      "mae_std": 0.0008936671028801079,
+      "mae_ci95": 0.002219992152015138,
+      "parameters_mean": 4545.0,
+      "parameters_std": 0.0,
+      "parameters_ci95": 0.0,
+      "train_seconds_mean": 225.08848680498582,
+      "train_seconds_std": 61.09248957309686,
+      "train_seconds_ci95": 151.76215725324374,
+      "inference_ms_per_series_mean": 9.017176161478346,
+      "inference_ms_per_series_std": 4.417453365674929,
+      "inference_ms_per_series_ci95": 10.97356249557151,
+      "orthogonality_error_mean": 0.8709622224171957,
+      "orthogonality_error_std": 0.1126561636618688,
+      "orthogonality_error_ci95": 0.27985342461356544,
+      "frequency_mae_mean": 0.2365739080641005,
+      "frequency_mae_std": 0.011175480471914526,
+      "frequency_mae_ci95": 0.027761432487212252,
+      "decay_rate_mae_mean": 1.024279920798209,
+      "decay_rate_mae_std": 0.1217964342589264,
+      "decay_rate_mae_ci95": 0.30255911549931896,
+      "initial_frequency_mae_mean": 0.24274836646185982,
+      "initial_frequency_mae_std": 0.01747890054328441,
+      "initial_decay_rate_mae_mean": 0.9452142578860124,
+      "initial_decay_rate_mae_std": 0.09255014922783292
+    }
+  ]
+}

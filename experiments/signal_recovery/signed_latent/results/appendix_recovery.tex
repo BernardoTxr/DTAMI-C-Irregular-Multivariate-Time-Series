@@ -1,0 +1,62 @@
+\section{Learned spectral modes and basis regularization}
+\label{app:recovery}
+Table~\ref{tab:app-modes} gives the mode parameters underlying Fig.~\ref{fig:current-signal}. The mode with generating rate $-0.150$ had fitted rates between $-0.356$ and $-0.170$ across the five seeds, all corresponding to faster decay than the generating signal.
+
+\begin{table}[pos=!htbp]
+\centering
+\small
+\caption{Generating, initial and fitted mode parameters for the signal in Section~\ref{sec:controlled_results}. Frequency is in cycles per unit time. The signed forward radial rate $\rho$ is in inverse time units. Modes are matched in order of increasing fitted frequency. Initial and fitted values on a row refer to the same learned block.}
+\label{tab:app-modes}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+ & & \multicolumn{3}{c}{Frequency $|\theta|/(2\pi)$} & \multicolumn{3}{c}{Radial rate $\rho$} \\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Seed & Mode & Generating & Initial & Fitted & Generating & Initial & Fitted \\
+\midrule
+2024 & 1 & $1.000$ & $1.006$ & $0.999$ & $-0.150$ & $-0.183$ & $-0.170$ \\
+ & 2 & $2.250$ & $2.340$ & $2.250$ & $-0.450$ & $-1.245$ & $-0.477$ \\
+ & 3 & $3.750$ & $3.267$ & $3.733$ & $-0.750$ & $-0.082$ & $-0.622$ \\
+\addlinespace[2pt]
+2025 & 1 & $1.000$ & $0.944$ & $0.995$ & $-0.150$ & $-0.802$ & $-0.266$ \\
+ & 2 & $2.250$ & $2.547$ & $2.259$ & $-0.450$ & $-0.100$ & $-0.495$ \\
+ & 3 & $3.750$ & $4.018$ & $3.761$ & $-0.750$ & $-1.931$ & $-0.739$ \\
+\addlinespace[2pt]
+2026 & 1 & $1.000$ & $1.223$ & $1.004$ & $-0.150$ & $-1.309$ & $-0.356$ \\
+ & 2 & $2.250$ & $2.715$ & $2.303$ & $-0.450$ & $-0.254$ & $-0.473$ \\
+ & 3 & $3.750$ & $3.599$ & $3.756$ & $-0.750$ & $-0.750$ & $-0.747$ \\
+\addlinespace[2pt]
+2027 & 1 & $1.000$ & $0.573$ & $0.960$ & $-0.150$ & $-0.115$ & $-0.182$ \\
+ & 2 & $2.250$ & $2.046$ & $2.254$ & $-0.450$ & $-0.308$ & $-0.451$ \\
+ & 3 & $3.750$ & $3.328$ & $3.749$ & $-0.750$ & $-0.325$ & $-0.699$ \\
+\addlinespace[2pt]
+2028 & 1 & $1.000$ & $0.730$ & $0.982$ & $-0.150$ & $-0.827$ & $-0.176$ \\
+ & 2 & $2.250$ & $2.018$ & $2.250$ & $-0.450$ & $-1.171$ & $-0.505$ \\
+ & 3 & $3.750$ & $4.240$ & $3.803$ & $-0.750$ & $-0.434$ & $-0.752$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:app-beta} separates the individual fits summarized in Table~\ref{tab:ushcn-current-beta}. At $\beta=0.5$, the relative composition error ranged from $4.71\times10^{-5}$ to $5.08\times10^{-5}$. At $\beta=0.1$ it ranged from $4.69\times10^{-5}$ to $2.18\times10^{-3}$, although this coefficient gave the lowest mean forecast MSE.
+
+\begin{table}[pos=!htbp]
+\centering
+\small
+\caption{USHCN test MSE and relative composition error for each training seed. Column headers within each metric give the Parseval coefficient $\beta$. The composition error uses $a=0.37$ and $b=0.61$ in Eq.~\eqref{eq:diagnostics}. Bold and underlined entries indicate the two lowest values of each metric within a seed.}
+\label{tab:app-beta}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Forecast MSE} & \multicolumn{4}{c}{$10^3 E_{\mathrm{comp}}$} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Seed & 0.0 & 0.1 & 0.5 & 1.0 & 0.0 & 0.1 & 0.5 & 1.0 \\
+\midrule
+2024 & $\underline{0.1816}$ & $\mathbf{0.1783}$ & $0.1832$ & $0.1843$ & $92.2$ & $0.474$ & $\mathbf{0.0471}$ & $\underline{0.14}$ \\
+2025 & $0.1887$ & $\underline{0.1819}$ & $0.1887$ & $\mathbf{0.1817}$ & $77$ & $\mathbf{0.0472}$ & $\underline{0.0508}$ & $0.262$ \\
+2026 & $\underline{0.1825}$ & $\mathbf{0.1778}$ & $0.1840$ & $0.1851$ & $86.5$ & $2.18$ & $\mathbf{0.0506}$ & $\underline{0.148}$ \\
+2027 & $\mathbf{0.1722}$ & $\underline{0.1828}$ & $0.1945$ & $0.1840$ & $78.9$ & $\mathbf{0.0469}$ & $\underline{0.0471}$ & $0.0947$ \\
+2028 & $\underline{0.1808}$ & $\mathbf{0.1772}$ & $0.1855$ & $0.1921$ & $73.6$ & $0.0711$ & $\underline{0.0481}$ & $\mathbf{0.0434}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier

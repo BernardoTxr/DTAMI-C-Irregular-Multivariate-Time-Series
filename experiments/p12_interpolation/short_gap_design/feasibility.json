@@ -1,0 +1,62 @@
+{
+  "gap_hours": 2,
+  "nearby_hours_per_side": 6,
+  "minimum_measured_hours_per_side": 4,
+  "immediate_endpoints_required": true,
+  "targets": [
+    "HR",
+    "Temp"
+  ],
+  "mask_seed": 2026,
+  "training": {
+    "stays": 9703,
+    "eligible_stays_by_target": {
+      "HR": 9528,
+      "MAP": 6372,
+      "RespRate": 2599,
+      "Temp": 2351,
+      "SaO2": 13
+    },
+    "joint_eligible_stays": 2349,
+    "joint_eligible_windows": 42814,
+    "temperature_in_selected_target_and_endpoint_bins_c": {
+      "n": 9396,
+      "min": 17.75,
+      "max": 41.5,
+      "number_below_25": 5
+    },
+    "median_windows_per_eligible_stay": 16.0,
+    "single_target_linear_mae_training_standardized": {
+      "HR": 0.24416778803729916,
+      "MAP": 0.41345442075603195,
+      "RespRate": 0.5259150229922706,
+      "Temp": 0.110817828827648,
+      "SaO2": 0.2024325846919088
+    }
+  },
+  "validation": {
+    "stays": 1079,
+    "eligible_stays_by_target": {
+      "HR": 1060,
+      "MAP": 721,
+      "RespRate": 301,
+      "Temp": 280,
+      "SaO2": 0
+    },
+    "joint_eligible_stays": 279,
+    "joint_eligible_windows": 5344,
+    "temperature_in_selected_target_and_endpoint_bins_c": {
+      "n": 1116,
+      "min": 33.0,
+      "max": 40.4,
+      "number_below_25": 0
+    },
+    "median_windows_per_eligible_stay": 16.0,
+    "scored_values_per_target": 558,
+    "linear_mae_in_native_units": {
+      "HR": 3.5814957046139835,
+      "Temp": 0.10909697331740352
+    },
+    "linear_mse_training_standardized": 0.05920782892975945
+  }
+}

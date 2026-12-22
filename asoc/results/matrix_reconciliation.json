@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "publication_campaign": "final",
+  "ready_for_publication": true,
+  "expected_models": [
+    "LastObservation",
+    "GRU_D",
+    "mTAN",
+    "Warpformer",
+    "HyperIMTS",
+    "APN",
+    "DTAMI_C",
+    "tPatchGNN",
+    "Latent_ODE"
+  ],
+  "expected_run_count": 123,
+  "observed_final_run_count": 123,
+  "eligible_expected_run_count": 123,
+  "selection_gate": {
+    "verified": true,
+    "path": "asoc/selection_record.json",
+    "sha256": "f5f69d66c4b9b8e3547b7864fda19cca7e8cf9891af740da9240c0a32e829497",
+    "payload_sha256": "d7128ed987c31e46883bad21668bed2cc10301b4d77596ab9259fc814ff812c7",
+    "selection": {
+      "continuous_time": "Latent_ODE",
+      "graph_or_patch": "tPatchGNN"
+    }
+  },
+  "source_transition_gate": {
+    "verified": true,
+    "transition_id": "dtami-c-beta-stability-recovery-v1",
+    "record_path": "storage/asoc_beta_recovery_record.json",
+    "record_sha256": "b37fb0d25af5a4e07344e41bd32e726f7fbf211593d9b6925ac24a7c75bd1cfa",
+    "payload_sha256": "af6afb2d81b950c5f3e3043c046746b3ee44730697aa26d9270f95fef2130919",
+    "original_source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+    "from_source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+    "to_source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+    "pre_guard_model_sha256": "7e3179ad41cbc94b7f5a1c2be20cb1903b0388f5a2600dc3e6151d7a161e8bc0",
+    "corrected_model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+    "allowed_nonuniform_fields": [
+      "source_tree_sha256"
+    ],
+    "recovery_plan": {
+      "path": "asoc/beta_recovery_plan.json",
+      "sha256": "03cef322f257e464cc39b13629600c0425ba15f42b6714c3a324324b089a6fde"
+    },
+    "active_cohorts": [
+      {
+        "id": "retained-comparators",
+        "role": "retained",
+        "models": [
+          "LastObservation",
+          "GRU_D",
+          "mTAN",
+          "Warpformer",
+          "HyperIMTS",
+          "APN",
+          "tPatchGNN"
+        ],
+        "expected_run_count": 93,
+        "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+        "launch_records": [
+          {
+            "path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+            "sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+            "campaign_id": "20261028T063208915882Z",
+            "run_kind": "final",
+            "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+            "cells": 108
+          }
+        ]
+      },
+      {
+        "id": "latent-post-fix",
+        "role": "replacement",
+        "models": [
+          "Latent_ODE"
+        ],
+        "expected_run_count": 15,
+        "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+        "launch_records": [
+          {
+            "path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+            "sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+            "campaign_id": "20261028T220230802048Z",
+            "run_kind": "final",
+            "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+            "cells": 15
+          }
+        ]
+      },
+      {
+        "id": "dtami-main",
+        "role": "new",
+        "models": [
+          "DTAMI_C"
+        ],
+        "expected_run_count": 15,
+        "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+        "launch_records": [
+          {
+            "path": "storage/asoc_launch_records/20261029T023924459538Z_final.json",
+            "sha256": "20dc0b8de80f9153b24247e69a80d9513e37396f21b0522e735f1a9a480a471f",
+            "campaign_id": "20261029T023924459538Z",
+            "run_kind": "final",
+            "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+            "cells": 15
+          }
+        ]
+      }
+    ],
+    "superseded_cohorts": [
+      {
+        "id": "latent-pre-fix",
+        "models": [
+          "Latent_ODE"
+        ],
+        "expected_run_count": 15,
+        "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+        "launch_records": [
+          {
+            "path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+            "sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+            "campaign_id": "20261028T063208915882Z",
+            "run_kind": "final",
+            "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+            "cells": 108
+          }
+        ],
+        "replaced_by": "latent-post-fix"
+      },
+      {
+        "id": "ushcn-beta-pre-stability-fix",
+        "models": [
+          "DTAMI_C"
+        ],
+        "expected_run_count": 5,
+        "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+        "launch_records": [
+          {
+            "path": "storage/asoc_launch_records/20261029T045719885204Z_final_reliability_beta_0.json",
+            "sha256": "0b518ed4fb6136f05a310a4dfb996d05684eb49e1127f63db6f594d0c473d25d",
+            "campaign_id": "20261029T045719885204Z",
+            "run_kind": "final_reliability_beta_0",
+            "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+            "beta": 0.0,
+            "cells": 5,
+            "completed_seeds": [
+              2024,
+              2026,
+              2027,
+              2028
+            ],
+            "failed_seed": 2025,
+            "failure_metadata": {
+              "path": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0_20261029T045719885204Z_seed2025/150_3/2026_1029_0202/iter0/run_metadata.json",
+              "sha256": "37105323764ed7579b02f3b8b82b0408eb276092d19f79e6db79cd6ac2f154d6"
+            }
+          }
+        ],
+        "replaced_by": "ushcn-beta-stability-recovery"
+      }
+    ],
+    "reliability_launch_records": [
+      {
+        "path": "storage/asoc_launch_records/20261029T073844557979Z_final_reliability_beta_0.json",
+        "sha256": "62d15bfbfb47d517e2d18f16751c3c5c8aa7602991b892f4b27e64b94501f6a8",
+        "campaign_id": "20261029T073844557979Z",
+        "run_kind": "final_reliability_beta_0",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+        "cells": 5,
+        "beta": 0.0
+      },
+      {
+        "path": "storage/asoc_launch_records/20261029T082523681344Z_final_reliability_beta_0p1.json",
+        "sha256": "1c1652927f5504ed13b6d58918194792229a8e96ce713a8c64809befc6bef36c",
+        "campaign_id": "20261029T082523681344Z",
+        "run_kind": "final_reliability_beta_0p1",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+        "cells": 5,
+        "beta": 0.1
+      },
+      {
+        "path": "storage/asoc_launch_records/20261029T092919832612Z_final_reliability_beta_0p5.json",
+        "sha256": "343f6cfdc8133395161bc0816587a0d2edfb6c469d5bb06e2577a6b731625f7c",
+        "campaign_id": "20261029T092919832612Z",
+        "run_kind": "final_reliability_beta_0p5",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+        "cells": 5,
+        "beta": 0.5
+      },
+      {
+        "path": "storage/asoc_launch_records/20261029T104313145630Z_final_reliability_beta_1p0.json",
+        "sha256": "3595d0a599a8b0f7848358b6a80bd14821b1e594b2ab4d45f785219fc08d79be",
+        "campaign_id": "20261029T104313145630Z",
+        "run_kind": "final_reliability_beta_1p0",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+        "cells": 5,
+        "beta": 1.0
+      }
+    ],
+    "post_fix_source_manifest": {
+      "file_count": 255,
+      "path": "storage/source_snapshots/post_beta_stability_fix_4837de93f47f.json",
+      "sha256": "dadc48987ba51166ce2e92e041741397e32e9d7a25cdc5b97043f217bb3640f8",
+      "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+    },
+    "post_fix_source_snapshot": {
+      "file_count": 255,
+      "path": "storage/source_snapshots/post_beta_stability_fix_4837de93f47f.tar.gz",
+      "sha256": "d02c75bd94ee8c7e285eaed81370bffdab3004beb9332dd7f3cb423d29ab5cd8",
+      "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+    }
+  },
+  "reliability_gate": {
+    "schema_version": 1,
+    "ready": true,
+    "required_USHCN_sweep": {
+      "policy": "unconditional",
+      "dataset": "USHCN",
+      "model": "DTAMI_C",
+      "betas": [
+        0.0,
+        0.1,
+        0.5,
+        1.0
+      ],
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "trigger_required": false,
+      "expected_run_count": 20,
+      "observed_run_count": 20,
+      "complete": true
+    },
+    "HumanActivity_optional_sweep": {
+      "policy": "optional-only-after-evaluated-run-trigger",
+      "rows_present": false,
+      "observed_run_count": 0,
+      "all_freshly_verified": false,
+      "status": "absent",
+      "record_path": null,
+      "record_sha256": null,
+      "predeclaration_sha256": null,
+      "outcome": null
+    },
+    "issues": []
+  },
+  "final_environment_gate": {
+    "cuda_required": true,
+    "validated_run_count": 123,
+    "uniform": true,
+    "environment_sha256": "f684811e17d71a531f2f2f73f32727d27849023b94e9ac454988fdc7ad9500bf"
+  },
+  "issues": []
+}

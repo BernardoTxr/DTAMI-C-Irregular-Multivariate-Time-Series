@@ -1,0 +1,17 @@
+# PhysioNet Challenge 2012 v1.0.0 (Silva, Moody, Mark and Celi), ODC-By 1.0.
+# https://physionet.org/content/challenge-2012/1.0.0/
+# Test window index 2366, gap starts at ICU hour 15; predictions from fit seed 2024.
+# time = hours relative to gap start; all other columns = heart rate (beats/min).
+time context truth linear mtan grafiti dtami
+-2 114.000001 nan nan nan nan nan
+-1 107.000001 nan nan nan nan nan
+0 nan 103.000001 106.777778 96.351553 102.494313 104.317483
+1 nan 101.000001 106.555556 96.354520 103.398838 103.480584
+2 nan 100.000002 106.333335 96.356976 103.651948 102.614579
+3 nan 98.000002 106.111113 96.359009 104.861823 101.840099
+4 nan 100.000002 105.888890 96.360690 105.362831 101.276025
+5 nan 101.000001 105.666668 96.362084 106.332121 100.986458
+6 nan 102.000002 105.444447 96.363227 107.025458 100.935209
+7 nan 102.000002 105.222225 96.364172 107.417228 100.974254
+8 105.000002 nan nan nan nan nan
+9 115.000001 nan nan nan nan nan

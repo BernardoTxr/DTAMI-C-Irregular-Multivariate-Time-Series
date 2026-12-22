@@ -1,0 +1,44 @@
+\begingroup
+\input{\studyfigdir/waveform_labels.tex}%
+\definecolor{waveobserved}{HTML}{285277}%
+\definecolor{wavepredicted}{HTML}{994426}%
+\pgfplotsset{
+  waveform axis/.style={
+    scale only axis, width=\dimexpr\linewidth-34pt\relax, height=59pt,
+    xmin=0, xmax=2, ymin=-1, ymax=1.48, axis lines=left, axis on top,
+    axis line style={-}, xtick={0,.5,1,1.5,2}, ytick={-1,0,1},
+    xticklabels={$0$,$0.5$,$1$,$1.5$,$2$}, ylabel={Channel 1},
+    every axis title/.append style={at={(axis description cs:0,1)},anchor=south west,inner sep=0pt,yshift=2pt},
+    tick align=outside, major tick length=2pt,
+    tick label style={font=\fontsize{7.5}{8}\selectfont},
+    label style={font=\fontsize{8}{9}\selectfont}, ylabel style={yshift=-1pt},
+    title style={font=\fontsize{8}{9}\selectfont},
+    legend style={draw=none, fill=none, font=\fontsize{7.5}{8}\selectfont,
+      column sep=2pt, inner sep=0pt, nodes={inner xsep=1.6pt}},
+    legend image post style={xscale=0.63}, legend cell align=left},
+  waveform clean/.style={black!85, line width=0.6pt, no marks},
+  waveform observation/.style={only marks, mark=*, mark size=1.05pt, waveobserved},
+  waveform forecast/.style={only marks, mark=square, mark size=1.6pt, wavepredicted, line width=0.65pt}
+}%
+\begin{tikzpicture}
+  \begin{axis}[waveform axis,name=upperwave,
+    xticklabels=\empty,title={10th percentile\quad (RMSE \studyLowerRMSE)}]
+    \path[fill=black!8] (axis cs:\studyGapStart,-1) rectangle (axis cs:\studyGapEnd,1.48);
+    \node[anchor=north,font=\fontsize{7.5}{8}\selectfont,inner sep=1pt]
+      at (axis cs:{(\studyGapStart+\studyGapEnd)/2},1.47) {Gap};
+    \addplot[waveform clean] table[x=time,y=value] {\studyfigdir/waveform_p10_clean.dat};
+    \addplot[waveform observation] table[x=time,y=value] {\studyfigdir/waveform_p10_observed.dat};
+    \addplot[waveform forecast] table[x=time,y=value] {\studyfigdir/waveform_p10_predicted.dat};
+  \end{axis}
+  \begin{axis}[waveform axis,at={(upperwave.south west)},anchor=north west,yshift=-24pt,
+    title={90th percentile\quad (RMSE \studyUpperRMSE)},xlabel={Time},
+    legend columns=3,legend style={at={(axis description cs:0.5,0)},anchor=north,yshift=-29pt}]
+    \addplot[waveform clean] table[x=time,y=value] {\studyfigdir/waveform_p90_clean.dat};
+    \addlegendentry{Clean signal}
+    \addplot[waveform observation] table[x=time,y=value] {\studyfigdir/waveform_p90_observed.dat};
+    \addlegendentry{Observed}
+    \addplot[waveform forecast] table[x=time,y=value] {\studyfigdir/waveform_p90_predicted.dat};
+    \addlegendentry{DTAMI-C}
+  \end{axis}
+\end{tikzpicture}%
+\endgroup

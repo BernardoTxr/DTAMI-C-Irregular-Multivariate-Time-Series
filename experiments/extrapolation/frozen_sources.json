@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-12-20T16:13:36Z",
+  "sha256": {
+    "experiments/extrapolation/protocol.json": "059154e1b504d59d48e1f2f44df3df3b21543a47417641b8061ba6a5f4e37cba",
+    "experiments/extrapolation/run.py": "863fec8391f6af83ffd97469f88b3a053b46ba0f1ea4c2a03b5b0cb8efda3bc6",
+    "models/DTAMI_C.py": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0"
+  }
+}

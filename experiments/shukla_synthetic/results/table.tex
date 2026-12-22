@@ -1,0 +1,15 @@
+\begin{table}[pos=!htbp]
+\centering\small
+\caption{Point-prediction errors on 400 held-out synthetic trajectories. The \dtami{} entries give the mean and sample standard deviation over five initializations. The HeTVAE values come from the authors' executed notebook (one fit) \citep{shukla2022notebook}.}
+\label{tab:shukla-synthetic}
+\begin{tabular}{llrr}
+\toprule
+Test grid and context & Method & MSE & MAE \\
+\midrule
+50 points, 3--10 visible & \dtami{} & 0.2224 $\pm$ 0.0015 & 0.3461 $\pm$ 0.0015 \\
+\midrule
+51 points, 25 visible & HeTVAE & \textbf{0.0445} & \textbf{0.1586} \\
+ & \dtami{} & \underline{0.0710 $\pm$ 0.0770} & \underline{0.1898 $\pm$ 0.0915} \\
+\bottomrule
+\end{tabular}
+\end{table}

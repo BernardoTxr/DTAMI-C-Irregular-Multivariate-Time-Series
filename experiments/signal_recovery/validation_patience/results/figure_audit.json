@@ -1,0 +1,27 @@
+{
+  "training_seed": 2024,
+  "fresh_holdout_seed": 44004,
+  "trajectory_index": 0,
+  "linear_full_holdout": {
+    "clean_channel_mse": 0.2783775597044051,
+    "component_mse": [
+      0.17638069628309996,
+      0.4767425916238879,
+      0.1820093919765253
+    ],
+    "component_correlation": [
+      0.78446058326904,
+      -0.11291906088577508,
+      -0.072688994623681
+    ]
+  },
+  "identical_pre_reduction_validation_epochs": {
+    "2024": 100,
+    "2025": 100,
+    "2026": 100,
+    "2027": 100,
+    "2028": 100
+  },
+  "example_sha256": "b087a72999329f737549ee3cfe14d3d9aeb818787af1b5c1742d1840403bb056",
+  "summary_sha256": "bc2f94c5edeff0377fd97abaebd3a05adc035407ba8cd385bd4a3751ab009e03"
+}

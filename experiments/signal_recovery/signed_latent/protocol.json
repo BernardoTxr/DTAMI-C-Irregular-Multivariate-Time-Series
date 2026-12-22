@@ -1,0 +1,12 @@
+{
+  "question": "Can averaging the two endpoint latent states after signed transport recover the original mixture's frequencies and damping and predict its hidden gap?",
+  "model": "DTAMI_C_Interpolation.Model, signed time within both sweeps and at each boundary-to-query transport; arithmetic mean of transported states and one linear readout.",
+  "seeds": [2024, 2025, 2026, 2027, 2028],
+  "test_seed": 44004,
+  "n_test": 192,
+  "generator": "../protocol.json",
+  "peak_initialization": "../frequency_initialization/protocol.json",
+  "training": "Independent fresh fits; noisy training/validation gap values, 384/96 trajectories, guarded update, beta 0.5. Match parent peak-only initialization/dataset and CPU deterministic Adam/patience engine. Relative improvement threshold 1%, eight checks then one LR halving; stop at second plateau and restore earliest minimum validation MSE.",
+  "frequency_tolerance": 0.125,
+  "evaluation": "Freeze all five checkpoints before scoring the original held-out cohort. Score clean and noisy MSE over all queries/channels, paired past-only and linear interpolation; report starting and final modal frequencies and signed forward decay matched by ascending frequency. Verify both visible contexts affect predictions and query supervision never enters the predictor."
+}

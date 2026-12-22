@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "frozen",
+  "reason": "Replace all Latent-ODE final cells after correcting exact-zero posterior scales; retain unaffected completed comparator cells and run the remaining proposed-model stages.",
+  "prior_launch_record": {
+    "path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+    "sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+    "campaign_id": "20261028T063208915882Z",
+    "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35"
+  },
+  "prior_source_snapshot": {
+    "path": "storage/source_snapshots/pre_latent_scale_fix_540e0dc5.tar.gz",
+    "sha256": "b514a71a8307b04a7c02369e21d1ceab31e0ab21d19700a881a2f505c067b482"
+  },
+  "datasets": [
+    "P12",
+    "HumanActivity",
+    "USHCN"
+  ],
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "retained_models": [
+    "LastObservation",
+    "GRU_D",
+    "mTAN",
+    "Warpformer",
+    "HyperIMTS",
+    "APN",
+    "tPatchGNN"
+  ],
+  "superseded_model": "Latent_ODE",
+  "allowed_final_candidate_subset": [
+    "Latent_ODE"
+  ],
+  "counts": {
+    "prior_final_cells": 108,
+    "retained_final_cells": 93,
+    "superseded_final_cells": 15,
+    "new_latent_ode_cells": 15,
+    "new_dtami_c_cells": 15,
+    "new_ushcn_beta_cells": 20,
+    "new_cells": 50,
+    "effective_publication_cells": 143
+  }
+}

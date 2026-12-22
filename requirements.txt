@@ -1,0 +1,3 @@
+# Human-maintained direct dependencies; exact transitive pins are in requirements.lock.
+-r requirements.in
+

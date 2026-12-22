@@ -1,0 +1,2 @@
+# Install requirements.lock first.
+pytest==9.1.1

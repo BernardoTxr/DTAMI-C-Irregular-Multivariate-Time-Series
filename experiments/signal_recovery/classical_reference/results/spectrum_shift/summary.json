@@ -1,0 +1,114 @@
+{
+  "protocol": "Same fixed classical estimator as original cohort. Separate fresh shared-parameter fit for each corpus.",
+  "sources": {
+    "classical_reference/estimator.py": "540490a5b2816bfb4d915b2c69377955f6fbd2a03f18c91ff14364417c029bb0",
+    "classical_reference/run_reference.py": "df85a111b4c8f9ce29cf094cebe4e05d2ea5f3d8f5b3632d682c6a2dbd1ca271",
+    "classical_reference/protocol.json": "a7b0409ec9bad929f11a714aee40f648175663b1b25f99635c39bc04dc9e7810",
+    "run.py": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399",
+    "protocol.json": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+    "two_sided/fit.py": "301de5daac58fae98088c77599c468a44d86cebb716cb64de16b731ed004f53a"
+  },
+  "shifted_source": {
+    "experiments/signal_recovery/spectrum_shift/experiment.py": "e20c05e504dd4d3d2e3ba3b7937b67183266799eba0835227367ef21b1c4f1aa",
+    "experiments/signal_recovery/spectrum_shift/protocol.json": "7044d32303aeefc7cb3b05d5f4b34ee3e0a78d9dac01d3358e181f7a7ed0cff4",
+    "experiments/signal_recovery/run.py": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399",
+    "experiments/signal_recovery/protocol.json": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+    "experiments/signal_recovery/two_sided/fit.py": "301de5daac58fae98088c77599c468a44d86cebb716cb64de16b731ed004f53a",
+    "experiments/signal_recovery/two_sided/protocol.json": "65c033d7cd05d43b70149b697cd589384526cd34a6bbece3549f01087ff2d2b7",
+    "experiments/signal_recovery/validation_patience/engine.py": "97bd63dbccdd9b948526076e4bcc23b8c994a93ad91792d49fc63d9a399d2c11",
+    "models/DTAMI_C.py": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+    "loss_fns/MSE.py": "4bbb59a675774e7343901e929c7bf19a1e6e57bdbeefca810c3f216a0170fda9"
+  },
+  "script_sha256": "4b1d8b460138928f349538a6859521cb36cd44efcaf24d4f0d2adc3c25177170",
+  "cohorts": {
+    "A": {
+      "train": 384,
+      "test": 192,
+      "queries": 8,
+      "split_seeds": {
+        "train": 410011,
+        "validation": 410022,
+        "test": 410033
+      },
+      "true_frequency": [
+        1.721123114760203,
+        2.6837472530721653,
+        3.6632057720956026
+      ],
+      "fitted_frequency": [
+        1.7210622041832946,
+        2.6840586477435844,
+        3.6634182865765053
+      ],
+      "frequency_absolute_error": [
+        6.0910576908490555e-05,
+        0.00031139467141905186,
+        0.00021251448090264802
+      ],
+      "frequency_mae": 0.0001949399097433968,
+      "all_within_tolerance": true,
+      "fitted_damping": [
+        0.14893646764780732,
+        0.4511737157353053,
+        0.75109702309095
+      ],
+      "decay_mae": 0.0011114237261492983,
+      "clean_gap_mse": 0.0004744656576659066,
+      "clean_gap_mse_ci95": [
+        0.00043987791139369665,
+        0.0005108679070132954
+      ],
+      "linear_gap_mse": 0.41216866390563034,
+      "classical_minus_linear_ci95": [
+        -0.4394815088432261,
+        -0.3837781975480942
+      ],
+      "series_sha256": "98dce9b508895388bf35aa55d1ec2e405c77b174d5bfb90c82a1238c17d18ad0"
+    },
+    "B": {
+      "train": 384,
+      "test": 192,
+      "queries": 8,
+      "split_seeds": {
+        "train": 520011,
+        "validation": 520022,
+        "test": 520033
+      },
+      "true_frequency": [
+        0.7482292131316368,
+        1.5115296675315602,
+        3.92027630740767
+      ],
+      "fitted_frequency": [
+        0.7483647877749631,
+        1.5111524790405055,
+        3.9204523751400773
+      ],
+      "frequency_absolute_error": [
+        0.0001355746433262528,
+        0.00037718849105461416,
+        0.00017606773240741447
+      ],
+      "frequency_mae": 0.00022961028892942714,
+      "all_within_tolerance": true,
+      "fitted_damping": [
+        0.14682635067298522,
+        0.4514615242274377,
+        0.7522848893407184
+      ],
+      "decay_mae": 0.002306687631723601,
+      "clean_gap_mse": 0.0005267119521037392,
+      "clean_gap_mse_ci95": [
+        0.0004883405741097172,
+        0.0005691315451584897
+      ],
+      "linear_gap_mse": 0.18260347553815326,
+      "classical_minus_linear_ci95": [
+        -0.1945029799304231,
+        -0.17025354828194447
+      ],
+      "series_sha256": "e132aaee70eb748626b67fc68c39ece8ba16e52047b1f2de8efc42bdd29d0709"
+    }
+  },
+  "frequency_tolerance": 0.125
+}

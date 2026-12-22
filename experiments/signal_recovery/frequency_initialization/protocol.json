@@ -1,0 +1,18 @@
+{
+  "task": "Paired two-sided interpolation on the original three-mode synthetic corpus",
+  "intervention": "Create the original model from the matched torch seed. Change only its three angular-rate parameters at initialization to 2*pi*(center+jitter), in ascending center order. All frequencies can subsequently move without constraints under the unchanged optimizer.",
+  "centers": "../classical_reference/results/fit_two_sided.json",
+  "center_key": "model.f",
+  "center_sha256": "77fcae5f936fa12c0fa612cca6061ded0f2cfb2122a160be8ba7d3f58c1bdab7",
+  "jitter": "Independent uniform draws for the three frequencies from a separate NumPy PCG64 generator. One fresh fit per seed. The half-width equals 1/T for the full two-unit record span.",
+  "jitter_half_width_cycles_per_time": 0.5,
+  "jitter_seed_offset": 84171,
+  "seeds": [2024,2025,2026,2027,2028],
+  "blind_control": "../validation_patience/results",
+  "training": "Reuse identical visible data, noisy training/validation labels, paired initialization of all remaining weights and radii, minibatch randomization, Adam shared 0.003 LR, one validation-triggered halving and second plateau stop with no epoch ceiling. Select first minimum noisy validation MSE.",
+  "engine_sha256": "97bd63dbccdd9b948526076e4bcc23b8c994a93ad91792d49fc63d9a399d2c11",
+  "new_test_seed": 44004,
+  "new_test_series": 192,
+  "absolute_frequency_tolerance_cycles_per_time": 0.125,
+  "scores": "Calculate paired initial/final sorted three-mode frequency MAE and all-three pass counts, per-seed clean holdout MSE, damping MAE, validation epochs and source/weight hashes. Show train-only classical reference and the blind model trained under the identical stopping schedule. The improved initialization has access to a parametric spectral estimate from training observations."
+}

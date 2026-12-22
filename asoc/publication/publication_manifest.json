@@ -1,0 +1,189 @@
+{
+  "artifacts": {
+    "accuracy_cost.json": {
+      "bytes": 55955,
+      "sha256": "78d4202b3e98be3ed1d8219a50a7e7c7fed487ca1ce60e54b589c263cfc15be6"
+    },
+    "accuracy_cost.tex": {
+      "bytes": 4791,
+      "sha256": "ff18c1af7c477c6e31e65c7f8b58fe201666edecc5bdd86e2307c013787115f0"
+    },
+    "average_ranks.json": {
+      "bytes": 5197,
+      "sha256": "2d470beb8e2d3e0a2bca115d578e5fdad196b4d008129c4084eca7f77ef187cc"
+    },
+    "average_ranks.tex": {
+      "bytes": 659,
+      "sha256": "8f34016118f122b80b73e8ed1ee53d84c4dd66c3b4cc962bd2bdf71cb5ea5c2e"
+    },
+    "beta_sensitivity.json": {
+      "bytes": 7402,
+      "sha256": "1d3162f5d3faa1c7333f1ebedc4b77328bfd3e8f66a9d46a76128a3ea0b15a25"
+    },
+    "beta_sensitivity.tex": {
+      "bytes": 2178,
+      "sha256": "ca8e24ab457b377cdc9395d7bf79abf9c459be8768890eecf56fefde9541d5be"
+    },
+    "efficiency_tradeoff.pdf": {
+      "bytes": 34177,
+      "sha256": "0e5d28f408120db668daebcabf7439826b06d59148d46eea849a7381c4438a16"
+    },
+    "efficiency_tradeoff.png": {
+      "bytes": 246393,
+      "sha256": "911cb38c6d4bef669bb66ca9b677704e45fe83f8572f868d7e1e321fe7347c39"
+    },
+    "efficiency_tradeoff.svg": {
+      "bytes": 95356,
+      "sha256": "d14871c32b6abcfe2f1d7d7dd434779fc4e749764383112408d40ec2411950ea"
+    },
+    "failure_inventory.json": {
+      "bytes": 4153,
+      "sha256": "adf473009f9b8e24d0e229f43078494471205667aacf720e9e576845ceaeb748"
+    },
+    "failure_inventory.tex": {
+      "bytes": 345,
+      "sha256": "0d80f2cdf416ac3cceb615ccda855e1e805b4906b0e8b44dfba57997fdfc74f3"
+    },
+    "forecasting_metrics.json": {
+      "bytes": 18940,
+      "sha256": "0f1c3ba27669c9dbda1089b3fc7c7a72ede7e2ffb27edb57ee6599a4da71aa44"
+    },
+    "forecasting_metrics.tex": {
+      "bytes": 3279,
+      "sha256": "d06c666c6bf93c33f77ea0bac8ecf82e268be4248f15be96e00f3296133a08e6"
+    }
+  },
+  "generator": "asoc/generate_publication_artifacts.py",
+  "generator_sha256": "e2ad3c9d9ebc007c7786ee4c54eee7c464977c9d86d9fcfc7f5b9a70b1a9d2df",
+  "policies": {
+    "average_rank": {
+      "dataset_weighting": "equal weight per dataset",
+      "direction": "lower metric values receive better (smaller) ranks",
+      "metric_weighting": "overall rank is the equal-weight mean of MSE and MAE average ranks",
+      "missing_cells": "refuse generation; no imputation or available-case ranking",
+      "ties": "exactly equal full-precision means receive the midrank of occupied positions"
+    },
+    "expected_betas": [
+      0.0,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "model_provenance": {
+      "beta_sensitivity": {
+        "all_artifact_rows_verified": true,
+        "artifact_row_count": 20,
+        "betas": [
+          0.0,
+          0.1,
+          0.5,
+          1.0
+        ],
+        "canonical_model": "DTAMI_C",
+        "datasets": [
+          "USHCN"
+        ],
+        "display_label": "DTAMI-C",
+        "evidence_id": "ushcn-beta-stability-recovery",
+        "model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+        "run_count": 20,
+        "seeds": [
+          2024,
+          2025,
+          2026,
+          2027,
+          2028
+        ],
+        "source_role": "reliability_experiment_source",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+      },
+      "canonical_model": "DTAMI_C",
+      "display_label": "DTAMI-C",
+      "main_results": {
+        "canonical_model": "DTAMI_C",
+        "datasets": [
+          "HumanActivity",
+          "P12",
+          "USHCN"
+        ],
+        "display_label": "DTAMI-C",
+        "evidence_id": "dtami-main",
+        "model_sha256": "7e3179ad41cbc94b7f5a1c2be20cb1903b0388f5a2600dc3e6151d7a161e8bc0",
+        "run_count": 15,
+        "seeds": [
+          2024,
+          2025,
+          2026,
+          2027,
+          2028
+        ],
+        "source_role": "main_experiment_source",
+        "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e"
+      },
+      "transition_id": "dtami-c-beta-stability-recovery-v1",
+      "verified_by_strict_aggregation": true
+    },
+    "publication_campaign": "final",
+    "required_beta_datasets": [
+      "USHCN"
+    ],
+    "source_transition": {
+      "active_cohort_counts": {
+        "dtami-main": 15,
+        "latent-post-fix": 15,
+        "retained-comparators": 93
+      },
+      "allowed_nonuniform_fields": [
+        "source_tree_sha256"
+      ],
+      "corrected_model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+      "from_source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+      "original_source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+      "payload_sha256": "af6afb2d81b950c5f3e3043c046746b3ee44730697aa26d9270f95fef2130919",
+      "post_recovery_source_manifest": {
+        "file_count": 255,
+        "path": "storage/source_snapshots/post_beta_stability_fix_4837de93f47f.json",
+        "sha256": "dadc48987ba51166ce2e92e041741397e32e9d7a25cdc5b97043f217bb3640f8",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+      },
+      "post_recovery_source_snapshot": {
+        "file_count": 255,
+        "path": "storage/source_snapshots/post_beta_stability_fix_4837de93f47f.tar.gz",
+        "sha256": "d02c75bd94ee8c7e285eaed81370bffdab3004beb9332dd7f3cb423d29ab5cd8",
+        "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+      },
+      "pre_guard_model_sha256": "7e3179ad41cbc94b7f5a1c2be20cb1903b0388f5a2600dc3e6151d7a161e8bc0",
+      "record_path": "storage/asoc_beta_recovery_record.json",
+      "record_sha256": "b37fb0d25af5a4e07344e41bd32e726f7fbf211593d9b6925ac24a7c75bd1cfa",
+      "recovery_plan": {
+        "path": "asoc/beta_recovery_plan.json",
+        "sha256": "03cef322f257e464cc39b13629600c0425ba15f42b6714c3a324324b089a6fde"
+      },
+      "reliability_run_count": 20,
+      "superseded_cohort_counts": {
+        "latent-pre-fix": 15,
+        "ushcn-beta-pre-stability-fix": 5
+      },
+      "to_source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+      "transition_id": "dtami-c-beta-stability-recovery-v1",
+      "verified_by_strict_aggregation": true
+    }
+  },
+  "schema_version": 1,
+  "source_bundle": {
+    "required_files": [
+      "runs.csv",
+      "summary.csv",
+      "summary.json",
+      "matrix_reconciliation.json",
+      "failure_inventory.json"
+    ],
+    "sha256": {
+      "failure_inventory.json": "b43f79199256e9ed781ec51d44f08b23c4425e19a5768ce24ce802c9630802fb",
+      "matrix_reconciliation.json": "fd2e59d4163e652a5b90b48d3126ba9ce1e98cbd4252ee0b3083c43ef9a6db1f",
+      "runs.csv": "ae31fe416ff54c4bda80017eb69ca496c1bf1a1ae29fe1d0baf0da0b3119b045",
+      "summary.csv": "b110e287f69c7842a40f47349a862a5840ab549cdf69daff1dff9b97050a8f47",
+      "summary.json": "cf68ef8f9e73ee2c7a5e8c76510dcc0379e406898ede8ee4e725d84ea6abbe0e"
+    }
+  }
+}

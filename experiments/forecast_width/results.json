@@ -1,0 +1,369 @@
+{
+  "complete": false,
+  "training_time_unit": "ms per iteration",
+  "peak_memory_unit": "MiB; peak allocated by the PyTorch process",
+  "source_archive_sha256": "d02c75bd94ee8c7e285eaed81370bffdab3004beb9332dd7f3cb423d29ab5cd8",
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "groups": [
+    {
+      "dataset": "USHCN",
+      "width": 16,
+      "parameters": 1701,
+      "runs": [],
+      "estimates": {}
+    },
+    {
+      "dataset": "USHCN",
+      "width": 32,
+      "parameters": 5445,
+      "runs": [],
+      "estimates": {}
+    },
+    {
+      "dataset": "USHCN",
+      "width": 64,
+      "parameters": 19077,
+      "runs": [
+        {
+          "seed": 2024,
+          "measurements": {
+            "MSE": 0.1831510365009308,
+            "MAE": 0.2956846356391907,
+            "training_peak_allocated_memory": 38.134765625,
+            "inference_peak_allocated_memory": 18.56103515625,
+            "training_ms_per_iteration": 457.99054714253856,
+            "inference_ms_per_sample": 10.47216418789633
+          },
+          "parameters": 19077,
+          "best_epoch": 14,
+          "stopping_epoch": 24,
+          "run_dir": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0p5_20261029T092919832612Z_seed2024/150_3/2026_1029_0629/iter0",
+          "checkpoint_sha256": "4e5d781f3a74d76dc5684de496f96835d1d5e971ea9c85cbed3823ff1235e52e",
+          "metric_sha256": "709b17c5ad5c99a66358b0c3eb758cb00d683373309fbc7449f837b1a7a6c829",
+          "metadata_sha256": "19ff7d2b3851ea008333db0a1b7691548ce55ce41bf116ea5cd3a0d36ca28920",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2025,
+          "measurements": {
+            "MSE": 0.18865731358528137,
+            "MAE": 0.2980703115463257,
+            "training_peak_allocated_memory": 38.1611328125,
+            "inference_peak_allocated_memory": 18.56103515625,
+            "training_ms_per_iteration": 461.2322468850996,
+            "inference_ms_per_sample": 10.41390680360824
+          },
+          "parameters": 19077,
+          "best_epoch": 27,
+          "stopping_epoch": 37,
+          "run_dir": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0p5_20261029T092919832612Z_seed2025/150_3/2026_1029_0640/iter0",
+          "checkpoint_sha256": "cbac545d3d21a9b410ea1682f79a6db162bab526b6af7f064e9ce1d0e2c29a57",
+          "metric_sha256": "cd45ce2cd2a57d687118804eb931a294925e2b75975fe2485afc1ed118308807",
+          "metadata_sha256": "da1910d260d31af7979358d9c428aadada3781f4ec6c3042a114350c109ed43d",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2026,
+          "measurements": {
+            "MSE": 0.18404771387577057,
+            "MAE": 0.2977573871612549,
+            "training_peak_allocated_memory": 38.17919921875,
+            "inference_peak_allocated_memory": 18.56103515625,
+            "training_ms_per_iteration": 462.4170842741553,
+            "inference_ms_per_sample": 10.321167178647427
+          },
+          "parameters": 19077,
+          "best_epoch": 25,
+          "stopping_epoch": 35,
+          "run_dir": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0p5_20261029T092919832612Z_seed2026/150_3/2026_1029_0657/iter0",
+          "checkpoint_sha256": "ecb84e6037d471224e4002248b86c3fd294cccdf8ea628818bc604d2ab731ed1",
+          "metric_sha256": "791f13e71aab74313ef8afb22eb5bb3e674177d7e65a4ef7b1ec7291a0364fc2",
+          "metadata_sha256": "f3d3bfe58a39129e15f80dc41106608221e18dea67c5387cc485d451588e91d7",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2027,
+          "measurements": {
+            "MSE": 0.1945417821407318,
+            "MAE": 0.3029846251010895,
+            "training_peak_allocated_memory": 38.11767578125,
+            "inference_peak_allocated_memory": 18.56103515625,
+            "training_ms_per_iteration": 452.3354527517438,
+            "inference_ms_per_sample": 10.537793098462446
+          },
+          "parameters": 19077,
+          "best_epoch": 24,
+          "stopping_epoch": 34,
+          "run_dir": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0p5_20261029T092919832612Z_seed2027/150_3/2026_1029_0713/iter0",
+          "checkpoint_sha256": "2dd5009365ffdecf246316903ae8adeff42ce7708df03740937f391ba476fc44",
+          "metric_sha256": "03f91efff372b3ea743f7b042ef4f5c7c7f5873e102ee5e51921f93ea61e98b8",
+          "metadata_sha256": "3f762f9192f73a05b64e22fcb772698ca82c61b2c98e346e913e4def68cf6642",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2028,
+          "measurements": {
+            "MSE": 0.18551690876483917,
+            "MAE": 0.29749199748039246,
+            "training_peak_allocated_memory": 38.07080078125,
+            "inference_peak_allocated_memory": 18.56103515625,
+            "training_ms_per_iteration": 459.3922288579883,
+            "inference_ms_per_sample": 10.2518592585901
+          },
+          "parameters": 19077,
+          "best_epoch": 21,
+          "stopping_epoch": 31,
+          "run_dir": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0p5_20261029T092919832612Z_seed2028/150_3/2026_1029_0729/iter0",
+          "checkpoint_sha256": "15add8df99e580af9fa9c858f2d2293335f16f932beaf213352f055a49a46e13",
+          "metric_sha256": "21c598e4f2d754698bf373ae89676e9e2eced7250997085c80201468d6e1e3dc",
+          "metadata_sha256": "1ef38e3e0293805d8ed6dc998038602089e89dca945adde89d94f36bebc2aaa3",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        }
+      ],
+      "estimates": {
+        "MSE": {
+          "mean": 0.18718295097351073,
+          "sample_sd": 0.0046148641332376325
+        },
+        "MAE": {
+          "mean": 0.29839779138565065,
+          "sample_sd": 0.002726631660686234
+        },
+        "training_peak_allocated_memory": {
+          "mean": 38.13271484375,
+          "sample_sd": 0.04192883347675191
+        },
+        "inference_peak_allocated_memory": {
+          "mean": 18.56103515625,
+          "sample_sd": 0.0
+        },
+        "training_ms_per_iteration": {
+          "mean": 458.6735119823051,
+          "sample_sd": 3.927958997270076
+        },
+        "inference_ms_per_sample": {
+          "mean": 10.399378105440908,
+          "sample_sd": 0.11461497110858257
+        }
+      }
+    },
+    {
+      "dataset": "USHCN",
+      "width": 128,
+      "parameters": 70917,
+      "runs": [],
+      "estimates": {}
+    },
+    {
+      "dataset": "HumanActivity",
+      "width": 16,
+      "parameters": 2492,
+      "runs": [
+        {
+          "seed": 2024,
+          "measurements": {
+            "MSE": 0.34787142276763916,
+            "MAE": 0.43633371591567993,
+            "training_peak_allocated_memory": 22.19140625,
+            "inference_peak_allocated_memory": 19.056640625,
+            "training_ms_per_iteration": 397.543217390318,
+            "inference_ms_per_sample": 6.289997688118676
+          },
+          "parameters": 2492,
+          "best_epoch": 29,
+          "stopping_epoch": 39,
+          "run_dir": "storage/forecast_width/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_width16_seed2024/3000_300/2026_1222_0905/iter0",
+          "checkpoint_sha256": "931c83e75dad09493eda5572db0bd91ba4b83a3db0aed57cd931ead84592e0e6",
+          "metric_sha256": "a68511de511fe1fce67f2c6ec735635b337fc6983ed3469460525d73977d355c",
+          "metadata_sha256": "8893f607539bc2fa352873d650f5935fc3bda6a5d63c92036027bdc60af0928e",
+          "other_gpu_processes": [
+            416632
+          ],
+          "active_gpu_samples": 24
+        },
+        {
+          "seed": 2025,
+          "measurements": {
+            "MSE": 0.3154540956020355,
+            "MAE": 0.41757065057754517,
+            "training_peak_allocated_memory": 22.197265625,
+            "inference_peak_allocated_memory": 19.056640625,
+            "training_ms_per_iteration": 445.05226283168145,
+            "inference_ms_per_sample": 5.738000307497013
+          },
+          "parameters": 2492,
+          "best_epoch": 33,
+          "stopping_epoch": 43,
+          "run_dir": "storage/forecast_width/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_width16_seed2025/3000_300/2026_1222_0915/iter0",
+          "checkpoint_sha256": "8019cf71ba0fea46c75b52830f18ba04bcc542e281ddddf58cc9a3a5c0483956",
+          "metric_sha256": "e9826f0a8302a6c173e8b6d1a6bedaeca14bb7fe900465f523badaf52d705307",
+          "metadata_sha256": "5a2c6e735f157a8ee8022fb24389ed0c3cc7d29c00bceb5fd2b6b5f9583de364",
+          "other_gpu_processes": [
+            416632,
+            438953
+          ],
+          "active_gpu_samples": 43
+        }
+      ],
+      "estimates": {}
+    },
+    {
+      "dataset": "HumanActivity",
+      "width": 32,
+      "parameters": 7020,
+      "runs": [],
+      "estimates": {}
+    },
+    {
+      "dataset": "HumanActivity",
+      "width": 64,
+      "parameters": 22220,
+      "runs": [
+        {
+          "seed": 2024,
+          "measurements": {
+            "MSE": 0.12872430682182312,
+            "MAE": 0.27206671237945557,
+            "training_peak_allocated_memory": 33.6669921875,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 177.55056058480363,
+            "inference_ms_per_sample": 2.385201844185967
+          },
+          "parameters": 22220,
+          "best_epoch": 27,
+          "stopping_epoch": 37,
+          "run_dir": "storage/human_activity_forecasting/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2024/3000_300/2026_1220_1554/iter0",
+          "checkpoint_sha256": "6d04b398a62edfb07db97448f1334f33287d652954327188302de2b712402983",
+          "metric_sha256": "00c7516ff8af9644446f83d29e505eee16bf8e3b8bad3081ea24dd8ca133bf93",
+          "metadata_sha256": "0fe82b18c5899cf5884099005d07fe3def05332b5ee5f2719bda10bc1691837b",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2025,
+          "measurements": {
+            "MSE": 0.1290237158536911,
+            "MAE": 0.2756979167461395,
+            "training_peak_allocated_memory": 33.669921875,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 178.3921999866069,
+            "inference_ms_per_sample": 2.4743485915978702
+          },
+          "parameters": 22220,
+          "best_epoch": 32,
+          "stopping_epoch": 42,
+          "run_dir": "storage/human_activity_forecasting/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2025/3000_300/2026_1220_1558/iter0",
+          "checkpoint_sha256": "b7ec30705504c47f28e8baf74ae1dcd4ee058a9675bc08492d357f2e38d6de56",
+          "metric_sha256": "38f36b08260626b3edb72a1f5598adce9802394a11fe71c84a123eb1ed8e43e4",
+          "metadata_sha256": "747809b8c9ebeba153b0cf3ce1fe3988ecb140bb409b653f49bb5d34c9b160ad",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2026,
+          "measurements": {
+            "MSE": 0.14238101243972778,
+            "MAE": 0.2864922285079956,
+            "training_peak_allocated_memory": 33.6474609375,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 177.26109526808034,
+            "inference_ms_per_sample": 2.5504084678853802
+          },
+          "parameters": 22220,
+          "best_epoch": 12,
+          "stopping_epoch": 22,
+          "run_dir": "storage/human_activity_forecasting/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2026/3000_300/2026_1220_1602/iter0",
+          "checkpoint_sha256": "2e826cc13b7d86df56cb24707bd04086e304be7e567ef4ff10698ad8fe52749d",
+          "metric_sha256": "55ec936a54fb0fb8d7f0b85002f8254bcd8a16c4e88bd9788c8eee3c41717d61",
+          "metadata_sha256": "0df40752f69ebfa37d11e8a94d2e9155fc3c57e5da2131c40e68bda03ae8127b",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2027,
+          "measurements": {
+            "MSE": 0.14384807646274567,
+            "MAE": 0.29042837023735046,
+            "training_peak_allocated_memory": 33.6669921875,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 176.05205248899713,
+            "inference_ms_per_sample": 2.580900362013506
+          },
+          "parameters": 22220,
+          "best_epoch": 47,
+          "stopping_epoch": 57,
+          "run_dir": "storage/human_activity_forecasting/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2027/3000_300/2026_1220_1604/iter0",
+          "checkpoint_sha256": "231c1bdc9ed1c620ba4787ab347c49a691e6599d8119a3a143c103b3a0008a73",
+          "metric_sha256": "af0f9fba292b37f0ba1d6bacb5a016ef277314e08748f5018ed47decac35f773",
+          "metadata_sha256": "2644af60ae8be53a3867b54e9451dbb4b8826cfa375c5f5b2fb2074f6672f80b",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        },
+        {
+          "seed": 2028,
+          "measurements": {
+            "MSE": 0.12656855583190918,
+            "MAE": 0.2691338360309601,
+            "training_peak_allocated_memory": 33.64453125,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 179.14609668644246,
+            "inference_ms_per_sample": 2.5347675599473947
+          },
+          "parameters": 22220,
+          "best_epoch": 27,
+          "stopping_epoch": 37,
+          "run_dir": "storage/human_activity_forecasting/source/storage/results/HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2028/3000_300/2026_1220_1610/iter0",
+          "checkpoint_sha256": "5ffaa97ee938eb967f6818fffb66fc92693295be2f25c4836a9106730d37e9ea",
+          "metric_sha256": "5ee9b8d070a630203a8b5417ba8c7b243cf2c430da22b4e2e9c940288b1aef61",
+          "metadata_sha256": "f70596b12a56f6d41e9cd680e09d461513107b2a50519ff7651561c1543a2cd9",
+          "other_gpu_processes": [],
+          "active_gpu_samples": null
+        }
+      ],
+      "estimates": {
+        "MSE": {
+          "mean": 0.13410913348197936,
+          "sample_sd": 0.008291398159915956
+        },
+        "MAE": {
+          "mean": 0.27876381278038026,
+          "sample_sd": 0.00925712745392737
+        },
+        "training_peak_allocated_memory": {
+          "mean": 33.6591796875,
+          "sample_sd": 0.012138479389312552
+        },
+        "inference_peak_allocated_memory": {
+          "mean": 20.00732421875,
+          "sample_sd": 0.0
+        },
+        "training_ms_per_iteration": {
+          "mean": 177.6804010029861,
+          "sample_sd": 1.1725097383513434
+        },
+        "inference_ms_per_sample": {
+          "mean": 2.5051253651260237,
+          "sample_sd": 0.07745955384280241
+        }
+      }
+    },
+    {
+      "dataset": "HumanActivity",
+      "width": 128,
+      "parameters": 77196,
+      "runs": [],
+      "estimates": {}
+    }
+  ]
+}

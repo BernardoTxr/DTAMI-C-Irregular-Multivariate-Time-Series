@@ -1,0 +1,41 @@
+{
+  "name": "APN",
+  "source": "https://github.com/BernardoTxr/PyOmniTS",
+  "native_revision": "5af1811ac1e219020ee9b275e03d8ca2c71b95b8",
+  "model_source": "models/APN.py",
+  "model_sha256": "9ac62ea3d5614c9d194d99f6ca972054bbe703b10d7ab028e563e2acf616a5f5",
+  "architecture": {
+    "enc_in": 4,
+    "d_model": 24,
+    "n_patches_list": [
+      8
+    ],
+    "tpatchgnn_te_dim": 16,
+    "n_heads": 2,
+    "n_layers": 1,
+    "dropout": 0,
+    "task_name": "long_term_forecast",
+    "features": "M",
+    "pred_len": 32
+  },
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "lr": 0.003,
+  "gradient_clip_norm": 1,
+  "loss": "Clean position MSE over all four channels and the 32 short-horizon training queries.",
+  "time_shift": 3,
+  "time_divisor": 3,
+  "time_transform": "Map the observation window [-3,0] to the native model's [0,1] historical patch domain with (t+3)/3, identically for context and future query times. Never clip or re-normalize future times.",
+  "validation": "Mean clean position squared error, one check per epoch. Keep earliest absolute minimum. Halve LR once after eight checks without a cumulative relative 1% improvement. Stop after the second such plateau.",
+  "test": "Use same prefix and decode all 128 future queries directly in one call per trajectory. No future target values are supplied.",
+  "device": "CUDA if available, otherwise CPU.",
+  "upstream": "https://github.com/Ladbaby/PyOmniTS",
+  "upstream_revision_with_identical_APN": "50a8b59bf922ff931275e5594538a865d7e9cb42"
+}

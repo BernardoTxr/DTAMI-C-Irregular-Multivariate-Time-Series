@@ -1,0 +1,78 @@
+DTAMI-C reproducibility artifact — notices and retained source provenance
+
+This focused distribution incorporates and modifies PyOmniTS:
+
+  Project: PyOmniTS
+  Source: https://github.com/Ladbaby/PyOmniTS
+  Base revision: 47d8a2ff774ee12ccae451b3f11c5e778dca3902
+  Copyright: Copyright (c) 2025 Ladbaby
+  License: MIT
+
+The upstream MIT license and copyright notice are preserved in LICENSE.
+The DTAMI-C model, audited campaign launchers, aggregation utilities, dashboard,
+tests, and documentation are modifications built on that source revision under
+the same MIT terms. Unrelated PyOmniTS model families were removed; their
+source and license payloads are not distributed by this focused snapshot.
+
+The retained comparator adapters identify their upstream scientific sources in
+their module docstrings:
+
+  APN
+    Source: https://github.com/decisionintelligence/APN
+    The distributed adapter is the file from the MIT-licensed PyOmniTS revision above.
+  t-PatchGNN
+    Source: https://github.com/usail-hkust/t-PatchGNN
+    MIT copyright notice and permission: licenses/MIT-t-PatchGNN.txt
+  HyperIMTS
+    Source: https://github.com/Ladbaby/PyOmniTS
+  Warpformer
+    Source: https://github.com/imJiawen/Warpformer
+    MIT copyright notice and permission: licenses/MIT-Warpformer.txt
+  mTAN
+    Source: https://github.com/reml-lab/mTAN
+    MIT copyright notice and permission: licenses/MIT-mTAN.txt
+  GraFITi (external dependency of the archived PhysioNet gap experiments)
+    Source: https://github.com/yalavarthivk/GraFITi
+    Adapter and layer source: https://github.com/Ladbaby/PyOmniTS
+    PyOmniTS revision: 47d8a2ff774ee12ccae451b3f11c5e778dca3902
+    The experiment loads both files from the user's separate PyOmniTS clone.
+  Latent ODE
+    Source: https://github.com/YuliaRubanova/latent_ode
+    MIT copyright notice and permission: licenses/MIT-Latent-ODE.txt
+
+These adapters and supporting layers were received through the identified
+PyOmniTS snapshot. Their retained file notices and original project terms
+remain authoritative; this notice does not replace them.
+
+PyPOTS-derived GRU-D code
+
+  Component name: PyPOTS-derived GRU-D code
+  Path: models/GRU_D.py
+  Source: https://github.com/WenjieDu/PyPOTS
+  Source revision: not-recorded-by-upstream-snapshot
+  Copyright: Copyright (c) 2023-present, Wenjie Du
+  License: BSD 3-Clause
+  Full text: licenses/BSD-3-Clause-PyPOTS.txt
+
+The GRU-D adapter retains its BSD-3-Clause marker. ASOC_MANIFEST.json records
+the exact path scope and the fact that the historical revision was not recorded
+by the upstream snapshot.
+
+Data loaders and archived benchmark excerpts
+
+  TSDM loader and utilities under data/dependencies/tsdm
+    Source: https://github.com/randolf-scholz/tsdm
+    MIT copyright notice and permission: licenses/MIT-TSDM.txt
+  Human Activity loader under data/dependencies/HumanActivity
+    Adapted via PyOmniTS from Latent ODE (Yulia Rubanova and Ricky Chen).
+    Source: https://github.com/YuliaRubanova/latent_ode/blob/c0682d4f52b806fb88d965755892eadd9783f936/person_activity.py
+    MIT copyright notice and permission: licenses/MIT-Latent-ODE.txt
+  Archived USHCN horizon evaluation targets
+    NOAA USHCN observations, preprocessed by the GRU-ODE-Bayes project.
+    Source: https://github.com/edebrouwer/gru_ode_bayes/tree/ddd0b34e884dbee1c09b6a3927d1e9ab10443af8
+    Upstream repository notice: licenses/MIT-GRU-ODE-Bayes.txt
+    Target construction and provenance: experiments/ushcn_horizon/DATA.md
+  Archived PhysioNet Challenge 2012 plotted heart-rate measurements
+    Source: https://physionet.org/content/challenge-2012/1.0.0/
+    Data license: Open Data Commons Attribution License 1.0, https://opendatacommons.org/licenses/by/1-0/
+    The three trajectory_*.dat files in experiments/p12_interpolation/results/ include source attributions.

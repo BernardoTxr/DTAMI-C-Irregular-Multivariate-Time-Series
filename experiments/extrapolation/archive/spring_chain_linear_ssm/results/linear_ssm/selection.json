@@ -1,0 +1,64 @@
+{
+  "method": "Learned linear SSM",
+  "selection": "validation_clean_mse",
+  "selected_rank": 8,
+  "singular_values": [
+    207.9526750197375,
+    199.86612228940274,
+    177.42882123062554,
+    165.21688049041023,
+    123.77096098349142,
+    107.67975718805698,
+    87.42462454204053,
+    46.241877302468374,
+    2.760277677961069e-06,
+    2.745496153151794e-06,
+    2.72729626859916e-06,
+    2.685143252556997e-06,
+    2.655465338904827e-06,
+    2.650880280718973e-06,
+    2.6190801183326876e-06,
+    2.6042174123270873e-06
+  ],
+  "relative_singular_threshold": 1e-05,
+  "candidate_ranks": {
+    "2": {
+      "status": "fit",
+      "validation_clean_mse": 0.9770975165296857
+    },
+    "4": {
+      "status": "fit",
+      "validation_clean_mse": 0.9771858622845618
+    },
+    "6": {
+      "status": "fit",
+      "validation_clean_mse": 0.9683635078928058
+    },
+    "8": {
+      "status": "fit",
+      "validation_clean_mse": 0.0005983657257993352
+    },
+    "10": {
+      "status": "below_singular_value_threshold"
+    },
+    "12": {
+      "status": "below_singular_value_threshold"
+    },
+    "16": {
+      "status": "below_singular_value_threshold"
+    }
+  },
+  "delay_window": 4,
+  "validation_mse": 0.0005983657257993352,
+  "sources": {
+    "fit_linear_ssm.py": "592078667642f681158ea3cc48b556a3091e3d0bbd3690d63f374ea9ab1be77b",
+    "data.py": "cd75e0fe6a568d299bd364901c20825aaafdf092be5d6243b8daf943a4e79fca"
+  },
+  "checkpoint_sha256": "ebd058b7b6953d8f60078d5ada98bb41d746b84e7d76b534f287485a3e90fef4",
+  "sensor_noise_sd": [
+    0.1008933148222779,
+    0.09949657061242145,
+    0.10047763694943825,
+    0.09899824913606874
+  ]
+}

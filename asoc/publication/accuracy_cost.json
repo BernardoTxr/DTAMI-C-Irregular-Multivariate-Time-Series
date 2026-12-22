@@ -1,0 +1,2292 @@
+{
+  "campaign": "final",
+  "estimator": "arithmetic mean, sample standard deviation, and Student-t 95% CI (singleton CI unavailable)",
+  "model_provenance": {
+    "canonical_model": "DTAMI_C",
+    "datasets": [
+      "HumanActivity",
+      "P12",
+      "USHCN"
+    ],
+    "display_label": "DTAMI-C",
+    "evidence_id": "dtami-main",
+    "model_sha256": "7e3179ad41cbc94b7f5a1c2be20cb1903b0388f5a2600dc3e6151d7a161e8bc0",
+    "run_count": 15,
+    "seeds": [
+      2024,
+      2025,
+      2026,
+      2027,
+      2028
+    ],
+    "source_role": "main_experiment_source",
+    "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e"
+  },
+  "rows": [
+    {
+      "MAE": {
+        "ci95_half_width": 0.0027950947763426765,
+        "ci95_interval": [
+          0.12056083030681772,
+          0.12615101985950308
+        ],
+        "mean": 0.1233559250831604,
+        "n": 5,
+        "std": 0.0022514488196890476
+      },
+      "MSE": {
+        "ci95_half_width": 0.0007735967063394348,
+        "ci95_interval": [
+          0.04343009075289099,
+          0.044977284165569856
+        ],
+        "mean": 0.04420368745923042,
+        "n": 5,
+        "std": 0.00062313214068621
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.043540339133298966,
+        "ci95_interval": [
+          1.0489746039995274,
+          1.1360552822661252
+        ],
+        "mean": 1.0925149431328263,
+        "n": 5,
+        "std": 0.03507174281896642
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          256300032.0,
+          256300032.0
+        ],
+        "mean": 256300032.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "APN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          510003712.0,
+          510003712.0
+        ],
+        "mean": 510003712.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 28789,
+      "trainable_parameters": 28789,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.06701207625087094,
+        "ci95_interval": [
+          23.972509740184417,
+          24.106533892686162
+        ],
+        "mean": 24.03952181643529,
+        "n": 5,
+        "std": 0.053978226876926036
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          510003712.0,
+          510003712.0
+        ],
+        "mean": 510003712.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.01145392503695507,
+        "ci95_interval": [
+          0.26744873676342945,
+          0.2903565868373396
+        ],
+        "mean": 0.27890266180038453,
+        "n": 5,
+        "std": 0.009226136524430233
+      },
+      "MSE": {
+        "ci95_half_width": 0.010253733503740262,
+        "ci95_interval": [
+          0.12397012997873502,
+          0.14447759698621554
+        ],
+        "mean": 0.13422386348247528,
+        "n": 5,
+        "std": 0.008259382254153574
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.06237072796402703,
+        "ci95_interval": [
+          2.575459731647002,
+          2.700201187575056
+        ],
+        "mean": 2.637830459611029,
+        "n": 5,
+        "std": 0.05023962086949262
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          20979200.0,
+          20979200.0
+        ],
+        "mean": 20979200.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "DTAMI_C",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 15801.512467043094,
+        "ci95_interval": [
+          35278406.48753296,
+          35310009.51246704
+        ],
+        "mean": 35294208.0,
+        "n": 5,
+        "std": 12728.118164127798
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 22220,
+      "trainable_parameters": 22220,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 1.2703613610756137,
+        "ci95_interval": [
+          169.07853491128097,
+          171.61925763343217
+        ],
+        "mean": 170.34889627235657,
+        "n": 5,
+        "std": 1.023276066049794
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 15801.512467043094,
+        "ci95_interval": [
+          35278406.48753296,
+          35310009.51246704
+        ],
+        "mean": 35294208.0,
+        "n": 5,
+        "std": 12728.118164127798
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.04027168848263624,
+        "ci95_interval": [
+          0.2729900827194512,
+          0.35353345968472366
+        ],
+        "mean": 0.3132617712020874,
+        "n": 5,
+        "std": 0.03243884474635087
+      },
+      "MSE": {
+        "ci95_half_width": 0.048482076531710924,
+        "ci95_interval": [
+          0.12511904119842976,
+          0.22208319426185164
+        ],
+        "mean": 0.1736011177301407,
+        "n": 5,
+        "std": 0.039052312253333166
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.06098818273567325,
+        "ci95_interval": [
+          1.790542251185128,
+          1.9125186166564747
+        ],
+        "mean": 1.8515304339208014,
+        "n": 5,
+        "std": 0.04912598069925954
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          23690752.0,
+          23690752.0
+        ],
+        "mean": 23690752.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "GRU_D",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          45751296.0,
+          45751296.0
+        ],
+        "mean": 45751296.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 70670,
+      "trainable_parameters": 70670,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.7051085440282441,
+        "ci95_interval": [
+          99.72965232325689,
+          101.13986941131338
+        ],
+        "mean": 100.43476086728514,
+        "n": 5,
+        "std": 0.5679649264996603
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          45751296.0,
+          45751296.0
+        ],
+        "mean": 45751296.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.00023295559372311852,
+        "ci95_interval": [
+          0.11379646382842654,
+          0.11426237501587277
+        ],
+        "mean": 0.11402941942214966,
+        "n": 5,
+        "std": 0.0001876457288558056
+      },
+      "MSE": {
+        "ci95_half_width": 0.00031223958896173807,
+        "ci95_interval": [
+          0.04114155554605947,
+          0.04176603472398295
+        ],
+        "mean": 0.04145379513502121,
+        "n": 5,
+        "std": 0.00025150898637789603
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.04982603362512815,
+        "ci95_interval": [
+          1.2914407526678702,
+          1.3910928199181265
+        ],
+        "mean": 1.3412667862929983,
+        "n": 5,
+        "std": 0.04013486968118762
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 574099.8505649397,
+        "ci95_interval": [
+          164080184.94943509,
+          165228384.65056494
+        ],
+        "mean": 164654284.8,
+        "n": 5,
+        "std": 462437.4249768286
+      },
+      "model": "HyperIMTS",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 913196.0459562488,
+        "ci95_interval": [
+          508905274.3540437,
+          510731666.44595623
+        ],
+        "mean": 509818470.4,
+        "n": 5,
+        "std": 735579.4076160643
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1187586,
+      "trainable_parameters": 1187586,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.12465515180463738,
+        "ci95_interval": [
+          36.84810077254682,
+          37.0974110761561
+        ],
+        "mean": 36.97275592435146,
+        "n": 5,
+        "std": 0.10040972376827262
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 913196.0459562488,
+        "ci95_interval": [
+          508905274.3540437,
+          510731666.44595623
+        ],
+        "mean": 509818470.4,
+        "n": 5,
+        "std": 735579.4076160643
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.12251610308885574,
+        "n": 1,
+        "std": 0.0
+      },
+      "MSE": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.06050710007548332,
+        "n": 1,
+        "std": 0.0
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.6592938072505244,
+        "n": 1,
+        "std": 0.0
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1710080.0,
+        "n": 1,
+        "std": 0.0
+      },
+      "model": "LastObservation",
+      "n": 1,
+      "peak_allocated_memory": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1710080.0,
+        "n": 1,
+        "std": 0.0
+      },
+      "seeds": [
+        2024
+      ],
+      "total_parameters": 0,
+      "trainable_parameters": 0,
+      "training_ms_per_iteration": {
+        "applicable": false,
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": null,
+        "n": 0,
+        "reason": "deterministic model; no training phase",
+        "std": null
+      },
+      "training_peak_allocated_memory": {
+        "applicable": false,
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": null,
+        "n": 0,
+        "reason": "deterministic model; no training phase",
+        "std": null
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.09944591985389549,
+        "ci95_interval": [
+          0.2770813567812745,
+          0.4759731964890655
+        ],
+        "mean": 0.37652727663517,
+        "n": 5,
+        "std": 0.08010368763627748
+      },
+      "MSE": {
+        "ci95_half_width": 0.11795408195160074,
+        "ci95_interval": [
+          0.15409616762496786,
+          0.3900043315281693
+        ],
+        "mean": 0.2720502495765686,
+        "n": 5,
+        "std": 0.09501201205596556
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.08756202037585048,
+        "ci95_interval": [
+          6.92785910531808,
+          7.102983146069781
+        ],
+        "mean": 7.015421125693931,
+        "n": 5,
+        "std": 0.07053120670303435
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          47711232.0,
+          47711232.0
+        ],
+        "mean": 47711232.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "Latent_ODE",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 3647861.490293671,
+        "ci95_interval": [
+          121171287.30970633,
+          128467010.29029366
+        ],
+        "mean": 124819148.8,
+        "n": 5,
+        "std": 2938352.400864675
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1979144,
+      "trainable_parameters": 1979144,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 3.0898247161904897,
+        "ci95_interval": [
+          472.17097236278414,
+          478.3506217951651
+        ],
+        "mean": 475.26079707897463,
+        "n": 5,
+        "std": 2.4888537838475977
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 3647861.490293671,
+        "ci95_interval": [
+          121171287.30970633,
+          128467010.29029366
+        ],
+        "mean": 124819148.8,
+        "n": 5,
+        "std": 2938352.400864675
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.0019197248313683744,
+        "ci95_interval": [
+          0.12103115092775638,
+          0.12487060059049312
+        ],
+        "mean": 0.12295087575912475,
+        "n": 5,
+        "std": 0.001546338336107351
+      },
+      "MSE": {
+        "ci95_half_width": 0.0012215404663909848,
+        "ci95_interval": [
+          0.04362989376441346,
+          0.04607297469719542
+        ],
+        "mean": 0.04485143423080444,
+        "n": 5,
+        "std": 0.0009839508357770315
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.0924225407601517,
+        "ci95_interval": [
+          1.834409113384658,
+          2.0192541949049616
+        ],
+        "mean": 1.9268316541448098,
+        "n": 5,
+        "std": 0.0744463558331932
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          151042048.0,
+          151042048.0
+        ],
+        "mean": 151042048.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "Warpformer",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          994407936.0,
+          994407936.0
+        ],
+        "mean": 994407936.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 181495,
+      "trainable_parameters": 181495,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.24050559333022645,
+        "ci95_interval": [
+          71.10686174580866,
+          71.58787293246911
+        ],
+        "mean": 71.34736733913888,
+        "n": 5,
+        "std": 0.1937272534781363
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          994407936.0,
+          994407936.0
+        ],
+        "mean": 994407936.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.009782008922262568,
+        "ci95_interval": [
+          0.19814788242562256,
+          0.21771190027014772
+        ],
+        "mean": 0.20792989134788514,
+        "n": 5,
+        "std": 0.007879408107596743
+      },
+      "MSE": {
+        "ci95_half_width": 0.006388494316958212,
+        "ci95_interval": [
+          0.07895557736930964,
+          0.09173256600322607
+        ],
+        "mean": 0.08534407168626786,
+        "n": 5,
+        "std": 0.0051459321205294135
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.07737668044440589,
+        "ci95_interval": [
+          0.9687179709557997,
+          1.1234713318446115
+        ],
+        "mean": 1.0460946514002056,
+        "n": 5,
+        "std": 0.0623269154708106
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          317815296.0,
+          317815296.0
+        ],
+        "mean": 317815296.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "mTAN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          526799360.0,
+          526799360.0
+        ],
+        "mean": 526799360.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 329992,
+      "trainable_parameters": 329992,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.12966347991016072,
+        "ci95_interval": [
+          19.894995969683784,
+          20.154322929504104
+        ],
+        "mean": 20.024659449593944,
+        "n": 5,
+        "std": 0.10444393201667784
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          526799360.0,
+          526799360.0
+        ],
+        "mean": 526799360.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.009641313042891942,
+        "ci95_interval": [
+          0.11930242827867178,
+          0.13858505436445567
+        ],
+        "mean": 0.12894374132156372,
+        "n": 5,
+        "std": 0.007766077577904082
+      },
+      "MSE": {
+        "ci95_half_width": 0.003956407381018622,
+        "ci95_interval": [
+          0.041792409049550075,
+          0.04970522381158732
+        ],
+        "mean": 0.045748816430568696,
+        "n": 5,
+        "std": 0.003186886113342778
+      },
+      "dataset": "HumanActivity",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.11402626052045257,
+        "ci95_interval": [
+          1.1383367706467513,
+          1.3663892916876563
+        ],
+        "mean": 1.2523630311672038,
+        "n": 5,
+        "std": 0.09184815192501172
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          636495872.0,
+          636495872.0
+        ],
+        "mean": 636495872.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "tPatchGNN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          678777344.0,
+          678777344.0
+        ],
+        "mean": 678777344.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1262944,
+      "trainable_parameters": 1262944,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.1559227676195389,
+        "ci95_interval": [
+          35.017491788828735,
+          35.32933732406781
+        ],
+        "mean": 35.17341455644827,
+        "n": 5,
+        "std": 0.12559578805374355
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          678777344.0,
+          678777344.0
+        ],
+        "mean": 678777344.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.0013039394843861092,
+        "ci95_interval": [
+          0.3639814570915416,
+          0.36658933606031385
+        ],
+        "mean": 0.36528539657592773,
+        "n": 5,
+        "std": 0.0010503232441042385
+      },
+      "MSE": {
+        "ci95_half_width": 0.0006305776459721507,
+        "ci95_interval": [
+          0.3126145817416164,
+          0.31387573703356064
+        ],
+        "mean": 0.3132451593875885,
+        "n": 5,
+        "std": 0.0005079302887195697
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.0051169606799307795,
+        "ci95_interval": [
+          0.2852808995292992,
+          0.29551482088916076
+        ],
+        "mean": 0.29039786020923,
+        "n": 5,
+        "std": 0.004121711786209931
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          43208192.0,
+          43208192.0
+        ],
+        "mean": 43208192.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "APN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          63418368.0,
+          63418368.0
+        ],
+        "mean": 63418368.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 6701,
+      "trainable_parameters": 6701,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.05121981706388521,
+        "ci95_interval": [
+          8.357462187351867,
+          8.459901821479637
+        ],
+        "mean": 8.408682004415752,
+        "n": 5,
+        "std": 0.041257562229809454
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          63418368.0,
+          63418368.0
+        ],
+        "mean": 63418368.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.0014556206306398493,
+        "ci95_interval": [
+          0.4075934492507993,
+          0.41050469051207905
+        ],
+        "mean": 0.4090490698814392,
+        "n": 5,
+        "std": 0.0011725024061822107
+      },
+      "MSE": {
+        "ci95_half_width": 0.003045061482869944,
+        "ci95_interval": [
+          0.3562071171861059,
+          0.3622972401518458
+        ],
+        "mean": 0.35925217866897585,
+        "n": 5,
+        "std": 0.0024527969997707156
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.025443249865402084,
+        "ci95_interval": [
+          0.8300939516455343,
+          0.8809804513763386
+        ],
+        "mean": 0.8555372015109365,
+        "n": 5,
+        "std": 0.020494537560357146
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          19510784.0,
+          19510784.0
+        ],
+        "mean": 19510784.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "DTAMI_C",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 10044.16160757678,
+        "ci95_interval": [
+          24300330.23839242,
+          24320418.561607577
+        ],
+        "mean": 24310374.4,
+        "n": 5,
+        "std": 8090.572093492524
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 32996,
+      "trainable_parameters": 32996,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.41219310786157964,
+        "ci95_interval": [
+          62.36557474402249,
+          63.189960959745655
+        ],
+        "mean": 62.77776785188407,
+        "n": 5,
+        "std": 0.3320215450415689
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 10044.16160757678,
+        "ci95_interval": [
+          24300330.23839242,
+          24320418.561607577
+        ],
+        "mean": 24310374.4,
+        "n": 5,
+        "std": 8090.572093492524
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.0016680720434456412,
+        "ci95_interval": [
+          0.3980162557973594,
+          0.4013523998842507
+        ],
+        "mean": 0.39968432784080504,
+        "n": 5,
+        "std": 0.0013436320174753016
+      },
+      "MSE": {
+        "ci95_half_width": 0.0035101741655178226,
+        "ci95_interval": [
+          0.338266453136652,
+          0.3452868014676876
+        ],
+        "mean": 0.3417766273021698,
+        "n": 5,
+        "std": 0.002827445261873721
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.008891783768574633,
+        "ci95_interval": [
+          0.5998377536828058,
+          0.6176213212199549
+        ],
+        "mean": 0.6087295374513804,
+        "n": 5,
+        "std": 0.007162331753516621
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          22365696.0,
+          22365696.0
+        ],
+        "mean": 22365696.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "GRU_D",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          30508032.0,
+          30508032.0
+        ],
+        "mean": 30508032.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 91070,
+      "trainable_parameters": 91070,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.2966579507534793,
+        "ci95_interval": [
+          37.535850613815235,
+          38.12916651532219
+        ],
+        "mean": 37.83250856456871,
+        "n": 5,
+        "std": 0.2389579769274369
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          30508032.0,
+          30508032.0
+        ],
+        "mean": 30508032.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.000987690395215338,
+        "ci95_interval": [
+          0.358278823190829,
+          0.3602542039812597
+        ],
+        "mean": 0.35926651358604433,
+        "n": 5,
+        "std": 0.0007955846053404643
+      },
+      "MSE": {
+        "ci95_half_width": 0.000978077658259985,
+        "ci95_interval": [
+          0.2980448651231884,
+          0.30000102043970833
+        ],
+        "mean": 0.29902294278144836,
+        "n": 5,
+        "std": 0.0007878415458008413
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.016766952186213303,
+        "ci95_interval": [
+          0.7654558618237303,
+          0.7989897661961568
+        ],
+        "mean": 0.7822228140099435,
+        "n": 5,
+        "std": 0.013505779850094258
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 999421.6457695236,
+        "ci95_interval": [
+          733558991.1542305,
+          735557834.4457694
+        ],
+        "mean": 734558412.8,
+        "n": 5,
+        "std": 805034.1275667759
+      },
+      "model": "HyperIMTS",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 1258206.0741055987,
+        "ci95_interval": [
+          1620263304.3258946,
+          1622779716.4741056
+        ],
+        "mean": 1621521510.4,
+        "n": 5,
+        "std": 1013484.9824939687
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1719298,
+      "trainable_parameters": 1719298,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.08990761602191362,
+        "ci95_interval": [
+          39.97133553737687,
+          40.151150769420695
+        ],
+        "mean": 40.061243153398785,
+        "n": 5,
+        "std": 0.07242058397692655
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 1258206.0741055987,
+        "ci95_interval": [
+          1620263304.3258946,
+          1622779716.4741056
+        ],
+        "mean": 1621521510.4,
+        "n": 5,
+        "std": 1013484.9824939687
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.39838457107543945,
+        "n": 1,
+        "std": 0.0
+      },
+      "MSE": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.4082436263561249,
+        "n": 1,
+        "std": 0.0
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.20869699916243087,
+        "n": 1,
+        "std": 0.0
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1776640.0,
+        "n": 1,
+        "std": 0.0
+      },
+      "model": "LastObservation",
+      "n": 1,
+      "peak_allocated_memory": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1776640.0,
+        "n": 1,
+        "std": 0.0
+      },
+      "seeds": [
+        2024
+      ],
+      "total_parameters": 0,
+      "trainable_parameters": 0,
+      "training_ms_per_iteration": {
+        "applicable": false,
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": null,
+        "n": 0,
+        "reason": "deterministic model; no training phase",
+        "std": null
+      },
+      "training_peak_allocated_memory": {
+        "applicable": false,
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": null,
+        "n": 0,
+        "reason": "deterministic model; no training phase",
+        "std": null
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.05402883533212116,
+        "ci95_interval": [
+          0.4536551749351366,
+          0.561712845599379
+        ],
+        "mean": 0.5076840102672577,
+        "n": 5,
+        "std": 0.04352022642210568
+      },
+      "MSE": {
+        "ci95_half_width": 0.08274867844195162,
+        "ci95_interval": [
+          0.40470084238438814,
+          0.5701981992682914
+        ],
+        "mean": 0.48744952082633974,
+        "n": 5,
+        "std": 0.06665405981429223
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.11490297291877678,
+        "ci95_interval": [
+          4.024443560359079,
+          4.254249506196632
+        ],
+        "mean": 4.139346533277855,
+        "n": 5,
+        "std": 0.0925543437547559
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 20192.637158708938,
+        "ci95_interval": [
+          21504184.96284129,
+          21544570.237158712
+        ],
+        "mean": 21524377.6,
+        "n": 5,
+        "std": 16265.169067673412
+      },
+      "model": "Latent_ODE",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 6338439.2045139745,
+        "ci95_interval": [
+          30750123.99548603,
+          43427002.40451398
+        ],
+        "mean": 37088563.2,
+        "n": 5,
+        "std": 5105612.72786129
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 76962,
+      "trainable_parameters": 76962,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 2.623315044467644,
+        "ci95_interval": [
+          275.53734997327973,
+          280.783980062215
+        ],
+        "mean": 278.16066501774736,
+        "n": 5,
+        "std": 2.113080247056029
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 6338439.2045139745,
+        "ci95_interval": [
+          30750123.99548603,
+          43427002.40451398
+        ],
+        "mean": 37088563.2,
+        "n": 5,
+        "std": 5105612.72786129
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.006079226056364078,
+        "ci95_interval": [
+          0.3595837838256092,
+          0.37174223593833733
+        ],
+        "mean": 0.36566300988197326,
+        "n": 5,
+        "std": 0.0048968165391275395
+      },
+      "MSE": {
+        "ci95_half_width": 0.0073229734403028185,
+        "ci95_interval": [
+          0.3023130949038134,
+          0.316959041784419
+        ],
+        "mean": 0.3096360683441162,
+        "n": 5,
+        "std": 0.005898655046809294
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.012671148398517072,
+        "ci95_interval": [
+          0.6802856524402879,
+          0.705627949237322
+        ],
+        "mean": 0.692956800838805,
+        "n": 5,
+        "std": 0.010206609932302511
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          143747072.0,
+          143747072.0
+        ],
+        "mean": 143747072.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "Warpformer",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          469091840.0,
+          469091840.0
+        ],
+        "mean": 469091840.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 109575,
+      "trainable_parameters": 109575,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.08741184089622464,
+        "ci95_interval": [
+          29.959055967512278,
+          30.133879649304724
+        ],
+        "mean": 30.0464678084085,
+        "n": 5,
+        "std": 0.07041023713341299
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          469091840.0,
+          469091840.0
+        ],
+        "mean": 469091840.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.001556908220908298,
+        "ci95_interval": [
+          0.42008817282233507,
+          0.4232019892641517
+        ],
+        "mean": 0.4216450810432434,
+        "n": 5,
+        "std": 0.0012540895593224834
+      },
+      "MSE": {
+        "ci95_half_width": 0.0030171843679261427,
+        "ci95_interval": [
+          0.3672619310705352,
+          0.37329629980638745
+        ],
+        "mean": 0.3702791154384613,
+        "n": 5,
+        "std": 0.002430341983909435
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.0076833961043022625,
+        "ci95_interval": [
+          0.32759716586547716,
+          0.34296395807408164
+        ],
+        "mean": 0.3352805619697794,
+        "n": 5,
+        "std": 0.006188975499739526
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          105251328.0,
+          105251328.0
+        ],
+        "mean": 105251328.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "mTAN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          186124288.0,
+          186124288.0
+        ],
+        "mean": 186124288.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 355792,
+      "trainable_parameters": 355792,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.13519114023823042,
+        "ci95_interval": [
+          12.895910631504407,
+          13.166292911980868
+        ],
+        "mean": 13.031101771742637,
+        "n": 5,
+        "std": 0.10889646236613486
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          186124288.0,
+          186124288.0
+        ],
+        "mean": 186124288.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.001727026807362369,
+        "ci95_interval": [
+          0.36406108726353,
+          0.3675151408782547
+        ],
+        "mean": 0.36578811407089235,
+        "n": 5,
+        "std": 0.0013911200793323818
+      },
+      "MSE": {
+        "ci95_half_width": 0.0012198389688035471,
+        "ci95_interval": [
+          0.3074810503801802,
+          0.30992072831778733
+        ],
+        "mean": 0.30870088934898376,
+        "n": 5,
+        "std": 0.0009825802794841416
+      },
+      "dataset": "P12",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.008499878596271934,
+        "ci95_interval": [
+          0.6003121946287888,
+          0.6173119518213326
+        ],
+        "mean": 0.6088120732250607,
+        "n": 5,
+        "std": 0.006846652140403291
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          634293760.0,
+          634293760.0
+        ],
+        "mean": 634293760.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "tPatchGNN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          980315648.0,
+          980315648.0
+        ],
+        "mean": 980315648.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1247040,
+      "trainable_parameters": 1247040,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.04658571465936654,
+        "ci95_interval": [
+          37.849353540980424,
+          37.942524970299154
+        ],
+        "mean": 37.89593925563979,
+        "n": 5,
+        "std": 0.03752479278053028
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          980315648.0,
+          980315648.0
+        ],
+        "mean": 980315648.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.01484010652701047,
+        "ci95_interval": [
+          0.26121988459428164,
+          0.29090009764830255
+        ],
+        "mean": 0.2760599911212921,
+        "n": 5,
+        "std": 0.011953705687223967
+      },
+      "MSE": {
+        "ci95_half_width": 0.04607255649748268,
+        "ci95_interval": [
+          0.14928591358480034,
+          0.2414310265797657
+        ],
+        "mean": 0.19535847008228302,
+        "n": 5,
+        "std": 0.03711144388529211
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.17603217998958703,
+        "ci95_interval": [
+          1.72058987355751,
+          2.072654233536684
+        ],
+        "mean": 1.896622053547097,
+        "n": 5,
+        "std": 0.14179391955482523
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          53867008.0,
+          53867008.0
+        ],
+        "mean": 53867008.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "APN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          107892736.0,
+          107892736.0
+        ],
+        "mean": 107892736.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1970,
+      "trainable_parameters": 1970,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.13466441090102008,
+        "ci95_interval": [
+          10.479785481674801,
+          10.749114303476842
+        ],
+        "mean": 10.614449892575822,
+        "n": 5,
+        "std": 0.1084721818892812
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          107892736.0,
+          107892736.0
+        ],
+        "mean": 107892736.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.001675587836783709,
+        "ci95_interval": [
+          0.2951599777302329,
+          0.29851115340380036
+        ],
+        "mean": 0.2968355655670166,
+        "n": 5,
+        "std": 0.0013496859889481976
+      },
+      "MSE": {
+        "ci95_half_width": 0.0034154452097077915,
+        "ci95_interval": [
+          0.18112060952070755,
+          0.18795149994012314
+        ],
+        "mean": 0.18453605473041534,
+        "n": 5,
+        "std": 0.0027511410887365445
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.25735671373955354,
+        "ci95_interval": [
+          10.148150720241182,
+          10.66286414772029
+        ],
+        "mean": 10.405507433980736,
+        "n": 5,
+        "std": 0.20730083083126655
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          19462656.0,
+          19462656.0
+        ],
+        "mean": 19462656.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "DTAMI_C",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 54581.71189834604,
+        "ci95_interval": [
+          39930467.88810165,
+          40039631.31189835
+        ],
+        "mean": 39985049.6,
+        "n": 5,
+        "std": 43965.56849171861
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 19077,
+      "trainable_parameters": 19077,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 4.698645077261734,
+        "ci95_interval": [
+          434.8282556421957,
+          444.2255457967192
+        ],
+        "mean": 439.52690071945744,
+        "n": 5,
+        "std": 3.7847585716505727
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 54581.71189834604,
+        "ci95_interval": [
+          39930467.88810165,
+          40039631.31189835
+        ],
+        "mean": 39985049.6,
+        "n": 5,
+        "std": 43965.56849171861
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.011906540114975996,
+        "ci95_interval": [
+          0.28344689039459126,
+          0.30725997062454324
+        ],
+        "mean": 0.29535343050956725,
+        "n": 5,
+        "std": 0.009590717966107526
+      },
+      "MSE": {
+        "ci95_half_width": 0.04914405768900296,
+        "ci95_interval": [
+          0.2203793572804413,
+          0.3186674726584472
+        ],
+        "mean": 0.26952341496944426,
+        "n": 5,
+        "std": 0.03958553807016637
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.10658160943729458,
+        "ci95_interval": [
+          6.514843645945322,
+          6.728006864819911
+        ],
+        "mean": 6.621425255382617,
+        "n": 5,
+        "std": 0.08585148553786881
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          25212928.0,
+          25212928.0
+        ],
+        "mean": 25212928.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "GRU_D",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          63326208.0,
+          63326208.0
+        ],
+        "mean": 63326208.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 104613,
+      "trainable_parameters": 104613,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 2.578824044249453,
+        "ci95_interval": [
+          245.23093561213318,
+          250.38858370063207
+        ],
+        "mean": 247.80975965638262,
+        "n": 5,
+        "std": 2.0772427467408874
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          63326208.0,
+          63326208.0
+        ],
+        "mean": 63326208.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.015591449216616352,
+        "ci95_interval": [
+          0.2511189066612599,
+          0.28230180509449265
+        ],
+        "mean": 0.2667103558778763,
+        "n": 5,
+        "std": 0.012558912217611675
+      },
+      "MSE": {
+        "ci95_half_width": 0.06179786704948356,
+        "ci95_interval": [
+          0.1320547989709098,
+          0.25565053306987695
+        ],
+        "mean": 0.19385266602039336,
+        "n": 5,
+        "std": 0.04977818140747105
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.169622765237419,
+        "ci95_interval": [
+          2.1388759383628213,
+          2.4781214688376596
+        ],
+        "mean": 2.3084987036002405,
+        "n": 5,
+        "std": 0.1366311360239039
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 735706.2387251538,
+        "ci95_interval": [
+          141382488.96127483,
+          142853901.43872514
+        ],
+        "mean": 142118195.2,
+        "n": 5,
+        "std": 592611.3693300189
+      },
+      "model": "HyperIMTS",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 1437050.4187899812,
+        "ci95_interval": [
+          237141023.18121,
+          240015124.01878998
+        ],
+        "mean": 238578073.6,
+        "n": 5,
+        "std": 1157544.1006876584
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1711362,
+      "trainable_parameters": 1711362,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.1653341783059776,
+        "ci95_interval": [
+          21.28247212510476,
+          21.613140481716712
+        ],
+        "mean": 21.447806303410736,
+        "n": 5,
+        "std": 0.13317667928538796
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 1437050.4187899812,
+        "ci95_interval": [
+          237141023.18121,
+          240015124.01878998
+        ],
+        "mean": 238578073.6,
+        "n": 5,
+        "std": 1157544.1006876584
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.3950746953487396,
+        "n": 1,
+        "std": 0.0
+      },
+      "MSE": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 0.7363840937614441,
+        "n": 1,
+        "std": 0.0
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1.1654656695359986,
+        "n": 1,
+        "std": 0.0
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1012736.0,
+        "n": 1,
+        "std": 0.0
+      },
+      "model": "LastObservation",
+      "n": 1,
+      "peak_allocated_memory": {
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": 1012736.0,
+        "n": 1,
+        "std": 0.0
+      },
+      "seeds": [
+        2024
+      ],
+      "total_parameters": 0,
+      "trainable_parameters": 0,
+      "training_ms_per_iteration": {
+        "applicable": false,
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": null,
+        "n": 0,
+        "reason": "deterministic model; no training phase",
+        "std": null
+      },
+      "training_peak_allocated_memory": {
+        "applicable": false,
+        "ci95_half_width": null,
+        "ci95_interval": null,
+        "mean": null,
+        "n": 0,
+        "reason": "deterministic model; no training phase",
+        "std": null
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.03146874773401221,
+        "ci95_interval": [
+          0.3048682702789883,
+          0.3678057657470127
+        ],
+        "mean": 0.3363370180130005,
+        "n": 5,
+        "std": 0.02534807604468436
+      },
+      "MSE": {
+        "ci95_half_width": 0.05532380668971764,
+        "ci95_interval": [
+          0.21082593472149147,
+          0.32147354810092676
+        ],
+        "mean": 0.2661497414112091,
+        "n": 5,
+        "std": 0.04456332584015356
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.6047354772214069,
+        "ci95_interval": [
+          24.046568797850437,
+          25.25603975229325
+        ],
+        "mean": 24.651304275071844,
+        "n": 5,
+        "std": 0.48711442200030314
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          21196288.0,
+          21196288.0
+        ],
+        "mean": 21196288.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "Latent_ODE",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 238085.9242235473,
+        "ci95_interval": [
+          40690477.27577645,
+          41166649.12422355
+        ],
+        "mean": 40928563.2,
+        "n": 5,
+        "std": 191778.2100323183
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 65430,
+      "trainable_parameters": 65430,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 6.688362529866526,
+        "ci95_interval": [
+          919.4705342134356,
+          932.8472592731686
+        ],
+        "mean": 926.1588967433021,
+        "n": 5,
+        "std": 5.38747596359655
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 238085.9242235473,
+        "ci95_interval": [
+          40690477.27577645,
+          41166649.12422355
+        ],
+        "mean": 40928563.2,
+        "n": 5,
+        "std": 191778.2100323183
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.008771977923480955,
+        "ci95_interval": [
+          0.2656577129143792,
+          0.28320166876134106
+        ],
+        "mean": 0.2744296908378601,
+        "n": 5,
+        "std": 0.007065828146264721
+      },
+      "MSE": {
+        "ci95_half_width": 0.005956485716975985,
+        "ci95_interval": [
+          0.1757078678921091,
+          0.18762083932606108
+        ],
+        "mean": 0.1816643536090851,
+        "n": 5,
+        "std": 0.004797949196745273
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.07326128152314652,
+        "ci95_interval": [
+          3.1863262524109954,
+          3.3328488154572886
+        ],
+        "mean": 3.259587533934142,
+        "n": 5,
+        "std": 0.05901196167309257
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          125940736.0,
+          125940736.0
+        ],
+        "mean": 125940736.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "Warpformer",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          379463168.0,
+          379463168.0
+        ],
+        "mean": 379463168.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 103592,
+      "trainable_parameters": 103592,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.3098271873114095,
+        "ci95_interval": [
+          40.6952253775695,
+          41.314879752192326
+        ],
+        "mean": 41.00505256488091,
+        "n": 5,
+        "std": 0.2495657968681095
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          379463168.0,
+          379463168.0
+        ],
+        "mean": 379463168.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.02866441188302736,
+        "ci95_interval": [
+          0.4664907199338366,
+          0.5238195436998914
+        ],
+        "mean": 0.495155131816864,
+        "n": 5,
+        "std": 0.023089183539445945
+      },
+      "MSE": {
+        "ci95_half_width": 0.09417640381572977,
+        "ci95_interval": [
+          0.47320101446391805,
+          0.6615538220953776
+        ],
+        "mean": 0.5673774182796478,
+        "n": 5,
+        "std": 0.0758590925102458
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.14447575028054443,
+        "ci95_interval": [
+          3.4511057246350845,
+          3.740057225196173
+        ],
+        "mean": 3.5955814749156287,
+        "n": 5,
+        "std": 0.11637521567996459
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          417448960.0,
+          417448960.0
+        ],
+        "mean": 417448960.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "mTAN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          823909376.0,
+          823909376.0
+        ],
+        "mean": 823909376.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 1988707,
+      "trainable_parameters": 1988707,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.18570578743743532,
+        "ci95_interval": [
+          57.13589360054695,
+          57.50730517542182
+        ],
+        "mean": 57.321599387984385,
+        "n": 5,
+        "std": 0.1495860102756599
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          823909376.0,
+          823909376.0
+        ],
+        "mean": 823909376.0,
+        "n": 5,
+        "std": 0.0
+      }
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.018718208945439747,
+        "ci95_interval": [
+          0.2710858145588175,
+          0.30852223244969695
+        ],
+        "mean": 0.2898040235042572,
+        "n": 5,
+        "std": 0.015077517153835712
+      },
+      "MSE": {
+        "ci95_half_width": 0.06701331199318172,
+        "ci95_interval": [
+          0.18196162520736453,
+          0.315988249193728
+        ],
+        "mean": 0.24897493720054625,
+        "n": 5,
+        "std": 0.05397922226734736
+      },
+      "dataset": "USHCN",
+      "inference_ms_per_sample": {
+        "ci95_half_width": 0.16520533766787046,
+        "ci95_interval": [
+          2.011868565886498,
+          2.3422792412222386
+        ],
+        "mean": 2.1770739035543683,
+        "n": 5,
+        "std": 0.13307289815243695
+      },
+      "inference_peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          302754304.0,
+          302754304.0
+        ],
+        "mean": 302754304.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "model": "tPatchGNN",
+      "n": 5,
+      "peak_allocated_memory": {
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          313210368.0,
+          313210368.0
+        ],
+        "mean": 313210368.0,
+        "n": 5,
+        "std": 0.0
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ],
+      "total_parameters": 451274,
+      "trainable_parameters": 451274,
+      "training_ms_per_iteration": {
+        "applicable": true,
+        "ci95_half_width": 0.2020156422846951,
+        "ci95_interval": [
+          22.312116183915553,
+          22.716147468484944
+        ],
+        "mean": 22.51413182620025,
+        "n": 5,
+        "std": 0.16272359822293198
+      },
+      "training_peak_allocated_memory": {
+        "applicable": true,
+        "ci95_half_width": 0.0,
+        "ci95_interval": [
+          313210368.0,
+          313210368.0
+        ],
+        "mean": 313210368.0,
+        "n": 5,
+        "std": 0.0
+      }
+    }
+  ],
+  "schema_version": 2,
+  "units": {
+    "MAE": "dataset target units",
+    "MSE": "dataset target units squared",
+    "inference_ms_per_sample": "milliseconds per sample",
+    "inference_peak_allocated_memory": "bytes",
+    "peak_allocated_memory": "bytes",
+    "total_parameters": "parameters",
+    "trainable_parameters": "parameters",
+    "training_ms_per_iteration": "milliseconds per training iteration",
+    "training_peak_allocated_memory": "bytes"
+  }
+}

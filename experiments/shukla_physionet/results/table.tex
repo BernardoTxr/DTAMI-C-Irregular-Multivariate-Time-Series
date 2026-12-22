@@ -1,0 +1,22 @@
+\begin{table}[pos=!htbp]
+\centering\small
+\caption{PhysioNet interpolation with half of each stay's observed timestamps available as context. The first nine rows reproduce Table~1 of \citet{shukla2022hetvae}, including the published dispersions. The \dtami{} row gives the mean and sample standard deviation over five fresh fits. Bold and underlined entries mark the two lowest values in each column.}
+\label{tab:shukla-physionet}
+\begin{tabular}{lrrr}
+\toprule
+Method & Negative log-likelihood & Mean absolute error & Mean squared error \\
+\midrule
+Mean Imputation & \textemdash & 0.7396 $\pm$ 0.0000 & 1.1634 $\pm$ 0.0000 \\
+Forward Imputation & \textemdash & 0.4840 $\pm$ 0.0000 & 0.9675 $\pm$ 0.0000 \\
+Single-Task GP & \underline{0.7875 $\pm$ 0.0005} & 0.4075 $\pm$ 0.0001 & 0.6110 $\pm$ 0.0003 \\
+Multi-Task GP & 0.9250 $\pm$ 0.0040 & 0.4178 $\pm$ 0.0007 & 0.7381 $\pm$ 0.0051 \\
+HVAE RNN & 1.5220 $\pm$ 0.0019 & 0.7634 $\pm$ 0.0014 & 1.2061 $\pm$ 0.0038 \\
+HVAE RNN-ODE & 1.4946 $\pm$ 0.0025 & 0.7372 $\pm$ 0.0026 & 1.1545 $\pm$ 0.0058 \\
+HVAE ODE-RNN-ODE & 1.2906 $\pm$ 0.0019 & 0.5334 $\pm$ 0.0020 & 0.7622 $\pm$ 0.0027 \\
+HTVAE mTAN & 1.2426 $\pm$ 0.0028 & 0.5056 $\pm$ 0.0004 & 0.7167 $\pm$ 0.0016 \\
+HeTVAE & \textbf{0.5542 $\pm$ 0.0209} & \textbf{0.3911 $\pm$ 0.0004} & \underline{0.5778 $\pm$ 0.0020} \\
+\midrule
+DTAMI-C & \textemdash & \underline{0.4016 $\pm$ 0.0009} & \textbf{0.5651 $\pm$ 0.0044} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,9 @@
+{
+  "task": "Two-sided interpolation of all three channels inside a contiguous interior gap",
+  "base_protocol_sha256": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+  "base_driver_sha256": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399",
+  "method": "A single current model with tied weights is applied once to the prefix in forward time and once to the suffix in reversed physical time. Combine their outputs at the same physical time using distance to the two observed bracket endpoints. Penalize the basis once per optimizer update.",
+  "controls": ["linear interpolation of the two neighboring noisy observations", "current past-only checkpoint from same seed and test split"],
+  "training": "Use the parent fixed splits, seeds, width, budget, learning rate, beta and batch schedule. Fit fresh weights on noisy gap targets. Keep the epoch minimizing noisy validation MSE. Score clean test trajectories only after selection.",
+  "checks": ["strict bracket and disjoint context/query times for every trajectory", "dummy target and query mask invariance", "test predictions depend on each side under value perturbation", "strict checkpoint reload and exact predictions"]
+}

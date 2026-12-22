@@ -1,0 +1,250 @@
+{
+  "status": "fixed-panel-preflight-required",
+  "task": "irregular multivariate forecasting",
+  "selection_policy": {
+    "model_selection_split": "not-applicable-model-identities-fixed-a-priori",
+    "test_usage": "one final evaluation per frozen run",
+    "failed_runs": "retain and report; rerun only missing or corrupt artifacts",
+    "preflights_in_publication_aggregate": false,
+    "selection_record": "asoc/selection_record.json",
+    "selection_evidence_directory": "storage/asoc_selection_evidence",
+    "selection_evidence_schema_version": 1,
+    "human_activity_beta_trigger_record": "asoc/human_activity_beta_trigger.json"
+  },
+  "reliability_policy": {
+    "required_sweep": {
+      "dataset": "USHCN",
+      "model": "DTAMI_C",
+      "betas": [0.0, 0.1, 0.5, 1.0],
+      "seeds": [2024, 2025, 2026, 2027, 2028],
+      "trigger_required": false
+    },
+    "optional_sweep": {
+      "dataset": "HumanActivity",
+      "model": "DTAMI_C",
+      "trigger_record": "asoc/human_activity_beta_trigger.json",
+      "required_outcome": "run"
+    }
+  },
+  "final_execution": {
+    "require_cuda": true,
+    "environment_gate": "asoc/environment_gate.py",
+    "dependency_lock": "requirements.lock",
+    "require_uniform_environment": true
+  },
+  "seeds": [2024, 2025, 2026, 2027, 2028],
+  "datasets": {
+    "P12": {
+      "context_length": 36,
+      "prediction_length": 3,
+      "batch_size": 32,
+      "missing_rate": 0.0
+    },
+    "HumanActivity": {
+      "context_length": 3000,
+      "prediction_length": 300,
+      "batch_size": 32,
+      "missing_rate": 0.0
+    },
+    "USHCN": {
+      "context_length": 150,
+      "prediction_length": 3,
+      "batch_size": 16,
+      "missing_rate": 0.0
+    }
+  },
+  "models": {
+    "mandatory": [
+      "LastObservation",
+      "GRU_D",
+      "mTAN",
+      "Warpformer",
+      "HyperIMTS",
+      "APN",
+      "DTAMI_C"
+    ],
+    "preflight_candidates": {
+      "graph_or_patch": ["tPatchGNN"],
+      "continuous_time": ["Latent_ODE"]
+    },
+    "final_selection": {
+      "status": "frozen",
+      "graph_or_patch": "tPatchGNN",
+      "continuous_time": "Latent_ODE"
+    },
+    "freeze_rule": "The pair is fixed a priori. Preflights only attest finite training/validation and strict checkpoint reload on all three datasets; they cannot rank or replace models."
+  },
+  "aggregation_policy": {
+    "publication_campaign": "final",
+    "deterministic_models": ["LastObservation"],
+    "required_per_run_provenance": [
+      "seed",
+      "metadata_seed",
+      "run_kind",
+      "campaign_id",
+      "source_tree_sha256",
+      "campaign_config_sha256",
+      "dependency_lock_sha256",
+      "selection_record_path",
+      "selection_record_sha256",
+      "selection_record_payload_sha256",
+      "launch_record_path",
+      "metadata_config_sha256",
+      "dataset_manifest_path",
+      "dataset_manifest_sha256",
+      "dataset_raw_tree_sha256",
+      "dataset_processed_tree_sha256",
+      "dataset_loader_sha256",
+      "split_sha256",
+      "hardware",
+      "software"
+    ],
+    "required_per_run_metadata": [
+      "inference_samples",
+      "inference_recovered_from_cache",
+      "warmup_batches",
+      "timing_protocol"
+    ],
+    "sha256_provenance_fields": [
+      "source_tree_sha256",
+      "campaign_config_sha256",
+      "dependency_lock_sha256",
+      "selection_record_sha256",
+      "selection_record_payload_sha256",
+      "metadata_config_sha256",
+      "dataset_manifest_sha256",
+      "dataset_raw_tree_sha256",
+      "dataset_processed_tree_sha256",
+      "dataset_loader_sha256",
+      "split_sha256"
+    ],
+    "uniform_provenance_fields": [
+      "source_tree_sha256",
+      "campaign_config_sha256",
+      "dependency_lock_sha256",
+      "selection_record_path",
+      "selection_record_sha256",
+      "selection_record_payload_sha256"
+    ],
+    "uniform_per_dataset_provenance_fields": [
+      "dataset_manifest_sha256",
+      "dataset_raw_tree_sha256",
+      "dataset_processed_tree_sha256",
+      "dataset_loader_sha256",
+      "split_sha256"
+    ],
+    "minimum_inference_samples": 1,
+    "minimum_warmup_batches": 1,
+    "required_metrics": {
+      "all_models": [
+        "MSE",
+        "MAE",
+        "total_parameters",
+        "trainable_parameters",
+        "inference_ms_per_sample",
+        "inference_peak_allocated_memory",
+        "peak_allocated_memory"
+      ],
+      "learned_models": [
+        "stopping_epoch",
+        "training_ms_per_iteration",
+        "training_peak_allocated_memory"
+      ],
+      "by_model": {
+        "DTAMI_C": [
+          "basis_orthogonality_error",
+          "normalized_composition_defect"
+        ]
+      }
+    },
+    "require_checkpoint_reload_record": true,
+    "require_strict_checkpoint_reload": true,
+    "require_uniform_hardware": true,
+    "require_uniform_software": true,
+    "expected_metric_files_per_run": 1,
+    "reject_duplicate_final_runs": true
+  },
+  "dtami_c": {
+    "d_model": 64,
+    "main_beta": 0.5,
+    "beta_sweep": [0.0, 0.1, 0.5, 1.0],
+    "frequency_initialization_cycles_per_time_unit": [0.0, 6.0],
+    "radius_initialization": [0.05, 1.0],
+    "state_path": "causal",
+    "learning_rate": 0.001,
+    "maximum_epochs": 300,
+    "patience": 10
+  },
+  "metrics": [
+    "MSE",
+    "MAE",
+    "run_status",
+    "stopping_epoch",
+    "total_parameters",
+    "trainable_parameters",
+    "training_ms_per_iteration",
+    "inference_ms_per_sample",
+    "training_peak_allocated_memory",
+    "inference_peak_allocated_memory",
+    "peak_allocated_memory",
+    "basis_orthogonality_error",
+    "normalized_composition_defect"
+  ],
+  "artifact_schema": {
+    "version": 3,
+    "run_metadata_file": "run_metadata.json",
+    "failure_inventory_file": "failure_inventory.json",
+    "matrix_reconciliation_file": "matrix_reconciliation.json",
+    "hash_algorithm": "sha256",
+    "peak_allocated_memory_unit": "bytes",
+    "additional_fields": [
+      "seed",
+      "seed_source",
+      "metadata_seed",
+      "run_kind",
+      "campaign_id",
+      "source_tree_sha256",
+      "campaign_config_sha256",
+      "dependency_lock_sha256",
+      "selection_record_path",
+      "selection_record_sha256",
+      "selection_record_payload_sha256",
+      "launch_record_path",
+      "metadata_config_sha256",
+      "dataset_manifest_path",
+      "dataset_manifest_sha256",
+      "dataset_raw_tree_sha256",
+      "dataset_processed_tree_sha256",
+      "dataset_loader_sha256",
+      "split_sha256",
+      "reliability_trigger_required",
+      "reliability_trigger_record_path",
+      "reliability_trigger_record_sha256",
+      "reliability_trigger_predeclaration_sha256",
+      "reliability_trigger_outcome",
+      "reliability_trigger_verified",
+      "inference_samples",
+      "inference_recovered_from_cache",
+      "warmup_batches",
+      "timing_protocol",
+      "config_sha256",
+      "checkpoint_sha256",
+      "metric_sha256",
+      "checkpoint_reload_required",
+      "checkpoint_reload_status",
+      "checkpoint_reload_succeeded",
+      "checkpoint_reload_strict",
+      "checkpoint_reload_source",
+      "checkpoint_reload_format",
+      "checkpoint_reload_missing_keys",
+      "checkpoint_reload_unexpected_keys",
+      "metric_file_count",
+      "integrity_status",
+      "integrity_issues",
+      "hardware",
+      "software",
+      "environment_sha256",
+      "environment_gate_error"
+    ]
+  }
+}

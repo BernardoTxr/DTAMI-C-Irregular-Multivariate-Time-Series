@@ -1,0 +1,2077 @@
+{
+  "dataset": "HumanActivity",
+  "context_length": 3000,
+  "prediction_length": 300,
+  "test_series": 218,
+  "test_observed_coordinates": 5910,
+  "window_unit": "milliseconds",
+  "batch_size": 32,
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "dtami_c_beta": 0.5,
+  "dtami_c_model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+  "dtami_c_source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+  "source": "asoc/results/runs.csv",
+  "source_sha256": "ae31fe416ff54c4bda80017eb69ca496c1bf1a1ae29fe1d0baf0da0b3119b045",
+  "strict_bundle_sha256": {
+    "runs.csv": "ae31fe416ff54c4bda80017eb69ca496c1bf1a1ae29fe1d0baf0da0b3119b045",
+    "summary.csv": "b110e287f69c7842a40f47349a862a5840ab549cdf69daff1dff9b97050a8f47",
+    "summary.json": "cf68ef8f9e73ee2c7a5e8c76510dcc0379e406898ede8ee4e725d84ea6abbe0e",
+    "matrix_reconciliation.json": "fd2e59d4163e652a5b90b48d3126ba9ce1e98cbd4252ee0b3083c43ef9a6db1f",
+    "failure_inventory.json": "b43f79199256e9ed781ec51d44f08b23c4425e19a5768ce24ce802c9630802fb"
+  },
+  "source_snapshots": [
+    {
+      "path": "storage/source_snapshots/post_beta_stability_fix_4837de93f47f.tar.gz",
+      "archive_sha256": "d02c75bd94ee8c7e285eaed81370bffdab3004beb9332dd7f3cb423d29ab5cd8",
+      "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+    },
+    {
+      "path": "storage/source_snapshots/pre_latent_scale_fix_540e0dc5.tar.gz",
+      "archive_sha256": "b514a71a8307b04a7c02369e21d1ceab31e0ab21d19700a881a2f505c067b482",
+      "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35"
+    },
+    {
+      "path": "storage/source_snapshots/pre_beta_stability_fix_9c41e210c117.tar.gz",
+      "archive_sha256": "1de2d4aedd85aead7416c56c1912c4ebfe20ec20e4b0796a5e8eee66fdb29aa3",
+      "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e"
+    }
+  ],
+  "dataset_manifest": "storage/asoc_dataset_manifests/HumanActivity.json",
+  "splits": {
+    "test": {
+      "count": 218,
+      "identities_sha256": "09b5a62fe815c96af4205e43b55a55172807beda0df1cd36859c276dd691d848"
+    },
+    "train": {
+      "count": 949,
+      "identities_sha256": "f6fe525bbdc6c95a8aaae3dc3abf9ff204e94dc81122024b1fcf9506764aaa28"
+    },
+    "validation": {
+      "count": 193,
+      "identities_sha256": "2117947f1952b49b4e24f52b96c8ebd9a07f73cf4c3b144ea140449d771d420d"
+    }
+  },
+  "protocol": {
+    "hardware": {
+      "accelerator": "NVIDIA GeForce RTX 2080 SUPER",
+      "accelerator_compute_capability": "7.5",
+      "accelerator_count": 1,
+      "accelerator_total_memory_bytes": 8166309888,
+      "cpu_affinity_count": 12,
+      "cpu_logical_count": 12,
+      "execution_device_type": "cuda",
+      "machine": "x86_64",
+      "memory_limit_bytes": null,
+      "processor": "Intel(R) Xeon(R) E-2146G CPU @ 3.50GHz"
+    },
+    "software": {
+      "cuda": "12.8",
+      "cudnn": 91002,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "dependency_lock_sha256": "b352f71029b108ba5da346a49f79d7828279ecd5e9b1ebc750505b96dce1228d",
+      "installed_packages": {
+        "accelerate": "1.12.0",
+        "annotated-types": "0.7.0",
+        "certifi": "2025.11.12",
+        "charset-normalizer": "3.4.4",
+        "click": "8.3.1",
+        "coloredlogs": "15.0.1",
+        "contourpy": "1.3.3",
+        "cycler": "0.12.1",
+        "einops": "0.8.1",
+        "filelock": "3.20.1",
+        "fonttools": "4.61.1",
+        "fsspec": "2025.12.0",
+        "gitdb": "4.0.12",
+        "gitpython": "3.1.45",
+        "hf-xet": "1.2.0",
+        "huggingface-hub": "0.36.0",
+        "humanfriendly": "10.0",
+        "idna": "3.11",
+        "iniconfig": "2.3.1",
+        "jinja2": "3.1.6",
+        "joblib": "1.5.3",
+        "kiwisolver": "1.4.9",
+        "markupsafe": "3.0.3",
+        "matplotlib": "3.10.8",
+        "mpmath": "1.3.0",
+        "networkx": "3.6.1",
+        "numpy": "2.1.3",
+        "nvidia-cublas-cu12": "12.8.4.1",
+        "nvidia-cuda-cupti-cu12": "12.8.90",
+        "nvidia-cuda-nvrtc-cu12": "12.8.93",
+        "nvidia-cuda-runtime-cu12": "12.8.90",
+        "nvidia-cudnn-cu12": "9.10.2.21",
+        "nvidia-cufft-cu12": "11.3.3.83",
+        "nvidia-cufile-cu12": "1.13.1.3",
+        "nvidia-curand-cu12": "10.3.9.90",
+        "nvidia-cusolver-cu12": "11.7.3.90",
+        "nvidia-cusparse-cu12": "12.5.8.93",
+        "nvidia-cusparselt-cu12": "0.7.1",
+        "nvidia-nccl-cu12": "2.27.5",
+        "nvidia-nvjitlink-cu12": "12.8.93",
+        "nvidia-nvshmem-cu12": "3.3.20",
+        "nvidia-nvtx-cu12": "12.8.90",
+        "packaging": "25.0",
+        "pandas": "2.3.3",
+        "pillow": "12.0.0",
+        "pip": "26.2.2",
+        "platformdirs": "4.5.1",
+        "pluggy": "1.7.0",
+        "protobuf": "6.33.2",
+        "psutil": "7.2.0",
+        "pyarrow": "22.0.0",
+        "pydantic": "2.12.5",
+        "pydantic-core": "2.41.5",
+        "pygments": "2.21.0",
+        "pyparsing": "3.3.1",
+        "pytest": "9.1.1",
+        "python-dateutil": "2.9.0.post0",
+        "pytz": "2025.2",
+        "pyyaml": "6.0.3",
+        "requests": "2.32.5",
+        "safetensors": "0.7.0",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.16.3",
+        "sentry-sdk": "2.48.0",
+        "setuptools": "84.0.0",
+        "six": "1.17.0",
+        "smmap": "5.0.2",
+        "sympy": "1.14.0",
+        "threadpoolctl": "3.6.0",
+        "torch": "2.9.1+cu128",
+        "torchdiffeq": "0.2.5",
+        "tqdm": "4.67.1",
+        "triton": "3.5.1",
+        "typing-extensions": "4.15.0",
+        "typing-inspection": "0.4.2",
+        "tzdata": "2025.3",
+        "urllib3": "2.6.2",
+        "wandb": "0.23.1",
+        "wheel": "0.48.0"
+      },
+      "numpy": "2.1.3",
+      "nvidia_driver": "565.57.01",
+      "platform": "Linux-5.15.0-126-generic-x86_64-with-glibc2.35",
+      "python": "3.12.16",
+      "python_implementation": "CPython",
+      "pytorch": "2.9.1+cu128",
+      "torch_deterministic_algorithms": false
+    },
+    "dependency_lock_sha256": "b352f71029b108ba5da346a49f79d7828279ecd5e9b1ebc750505b96dce1228d",
+    "timing_protocol": "one_warmup_batch_then_full_test_loop",
+    "peak_allocated_memory_unit": "bytes",
+    "split_sha256": "ea96c1e5ee6bc821efe2fcae879fbd5aa05b837b8081cdd343eed667b63b3a17",
+    "dataset_manifest_sha256": "bd317b9a8739f496be3d2df6db5cf54331d992b3bb00a4e30e8e919a065e6a5a",
+    "dataset_loader_sha256": "9b88e2d8c55a6a292216fd22ff7c416019be172ed1ba9dfde850ec8a67d7fdfa",
+    "dataset_raw_tree_sha256": "73872ce35127198f5b2a21e279f0f54fa615b4d3d9380c10d786863223ee8cb2",
+    "dataset_processed_tree_sha256": "40daeeec635e88a28fc3c6fd8dcf8f45ab34b8fab5b67a5c51a5191bafb79f67",
+    "inference_samples": 218,
+    "inference_recovered_from_cache": false,
+    "warmup_batches": 1
+  },
+  "hardware": {
+    "accelerator": "NVIDIA GeForce RTX 2080 SUPER",
+    "accelerator_compute_capability": "7.5",
+    "accelerator_count": 1,
+    "accelerator_total_memory_bytes": 8166309888,
+    "cpu_affinity_count": 12,
+    "cpu_logical_count": 12,
+    "execution_device_type": "cuda",
+    "machine": "x86_64",
+    "memory_limit_bytes": null,
+    "processor": "Intel(R) Xeon(R) E-2146G CPU @ 3.50GHz"
+  },
+  "timing_protocol": "one_warmup_batch_then_full_test_loop",
+  "peak_memory_unit": "MiB (2^20 bytes)",
+  "training_time_unit": "ms per iteration",
+  "inference_time_unit": "ms per series",
+  "estimator": "Arithmetic mean and sample SD across training seeds.",
+  "parameter_definition": "Sum of unique trainable model elements after strict checkpoint restoration.",
+  "persistence": {
+    "model": "LastObservation",
+    "display": "Last observation",
+    "trainable_parameters": 0,
+    "estimates": {
+      "MSE": {
+        "n": 1,
+        "mean": 0.06050710007548332,
+        "std": 0.0,
+        "ci95_half_width": null,
+        "ci95_interval": null
+      },
+      "MAE": {
+        "n": 1,
+        "mean": 0.12251610308885574,
+        "std": 0.0,
+        "ci95_half_width": null,
+        "ci95_interval": null
+      },
+      "training_peak_allocated_memory": null,
+      "inference_peak_allocated_memory": {
+        "n": 1,
+        "mean": 1.630859375,
+        "std": 0.0,
+        "ci95_half_width": null,
+        "ci95_interval": null
+      },
+      "training_ms_per_iteration": null,
+      "inference_ms_per_sample": {
+        "n": 1,
+        "mean": 0.6592938072505244,
+        "std": 0.0,
+        "ci95_half_width": null,
+        "ci95_interval": null
+      }
+    },
+    "runs": [
+      {
+        "seed": 2024,
+        "campaign": "final",
+        "run_kind": "final",
+        "launch_record_id": "20261028T063208915882Z",
+        "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+        "config_path": "HumanActivity/HumanActivity/LastObservation/LastObservation_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0332/iter0/configs.yaml",
+        "checkpoint_path": "",
+        "metric_path": "HumanActivity/HumanActivity/LastObservation/LastObservation_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0332/iter0/eval_2026_1028_0332/metric.json",
+        "metadata_path": "HumanActivity/HumanActivity/LastObservation/LastObservation_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0332/iter0/run_metadata.json",
+        "config_sha256": "9a1e757179e05597e13f2dca9643ede893a3c5846f81dc44f90180a25e8834ed",
+        "checkpoint_sha256": "",
+        "metric_sha256": "2f82872eed2d06563f3f27271bce7d47a65ea62325ccf2545d392b79d2a4299b",
+        "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+        "trainable_parameters": 0,
+        "total_parameters": 0,
+        "metadata_sha256": "1ad1da83ad8fa6f94641ee764c18149bf49c3b9e684698bd04fcb948ba316ef1",
+        "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+        "host_physical_memory_bytes": 67317686272,
+        "measurements": {
+          "MSE": 0.06050710007548332,
+          "MAE": 0.12251610308885574,
+          "training_peak_allocated_memory": null,
+          "inference_peak_allocated_memory": 1.630859375,
+          "training_ms_per_iteration": null,
+          "inference_ms_per_sample": 0.6592938072505244
+        },
+        "origin": "archive"
+      }
+    ]
+  },
+  "models": [
+    {
+      "model": "GRU_D",
+      "display": "GRU-D",
+      "trainable_parameters": 70670,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.1736011177301407,
+          "std": 0.039052312253333166,
+          "ci95_half_width": 0.048482076531710924,
+          "ci95_interval": [
+            0.12511904119842976,
+            0.22208319426185164
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.3132617712020874,
+          "std": 0.03243884474635087,
+          "ci95_half_width": 0.04027168848263624,
+          "ci95_interval": [
+            0.2729900827194512,
+            0.35353345968472366
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 43.6318359375,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            43.6318359375,
+            43.6318359375
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 22.59326171875,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            22.59326171875,
+            22.59326171875
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 100.43476086728514,
+          "std": 0.5679649264996603,
+          "ci95_half_width": 0.7051085440282441,
+          "ci95_interval": [
+            99.72965232325689,
+            101.13986941131338
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 1.8515304339208014,
+          "std": 0.04912598069925954,
+          "ci95_half_width": 0.06098818273567325,
+          "ci95_interval": [
+            1.790542251185128,
+            1.9125186166564747
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0400/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0400/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0400/iter0/eval_2026_1028_0401/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0400/iter0/run_metadata.json",
+          "config_sha256": "a37ec7b9255ad81a078d7801f94bc3ccd70e1d36654188c770f423984e345585",
+          "checkpoint_sha256": "9f7c95256b5f20916634b701a6c057e1bf93616205ffa04ee4af040eb6bcff33",
+          "metric_sha256": "5f5bdc66ba05ad64ea142086cb26ac3444bc8821f711135737388ffe096787b7",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 70670,
+          "total_parameters": 70670,
+          "metadata_sha256": "f7bb7b320ca01983ccfea4c90b5c31352c4574075a806a82d00654ab2719cc98",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.21732625365257263,
+            "MAE": 0.3501178026199341,
+            "training_peak_allocated_memory": 43.6318359375,
+            "inference_peak_allocated_memory": 22.59326171875,
+            "training_ms_per_iteration": 100.14932700954859,
+            "inference_ms_per_sample": 1.830557871496715
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0401/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0401/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0401/iter0/eval_2026_1028_0403/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0401/iter0/run_metadata.json",
+          "config_sha256": "6571824e325c4e0857f13bfddc27449b9552420fef0e3e623bb0f04449474f80",
+          "checkpoint_sha256": "f3007993b4d71fd0c010b9b9f8c387d470e6565afda433c0b4681da7b1fd8419",
+          "metric_sha256": "4cb972b735f10fcb62a6627a4f7621319f342ee0b781d829b43ebb84c04d4d06",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 70670,
+          "total_parameters": 70670,
+          "metadata_sha256": "9629a81788b94ca960897ec4ae500d97b6d69197324609673f9abc55b9456265",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.1254427582025528,
+            "MAE": 0.2723880708217621,
+            "training_peak_allocated_memory": 43.6318359375,
+            "inference_peak_allocated_memory": 22.59326171875,
+            "training_ms_per_iteration": 100.75032525661906,
+            "inference_ms_per_sample": 1.818793862385231
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0403/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0403/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0403/iter0/eval_2026_1028_0405/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0403/iter0/run_metadata.json",
+          "config_sha256": "6f31a3d6c8714cfe7eb32bb834ef13aeb9aaf8bcded127c8a7e615f51060396a",
+          "checkpoint_sha256": "6a207f7927a9a8e8a1f6871aa7548967db8ba5c07c6166c7595dbfbfac6193d6",
+          "metric_sha256": "f0bfffb241bbe358b50a92a34e4a268ebd495c33a06061270e7906e801d302b2",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 70670,
+          "total_parameters": 70670,
+          "metadata_sha256": "956b5e3c45225fd52a324eeb0e5fb35964df3ccd4770ba7d8c54ff7e71188a43",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.18664653599262238,
+            "MAE": 0.3273421823978424,
+            "training_peak_allocated_memory": 43.6318359375,
+            "inference_peak_allocated_memory": 22.59326171875,
+            "training_ms_per_iteration": 99.58837830927223,
+            "inference_ms_per_sample": 1.8002699816027024
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0406/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0406/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0406/iter0/eval_2026_1028_0408/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0406/iter0/run_metadata.json",
+          "config_sha256": "f0cce1dbae69b3de22d75c0a8aed36aa92b6ae8a6229adc6762a2f944f5f9d1b",
+          "checkpoint_sha256": "7f7bc8a1016d106de2c41d8fb06cb6d1bf0949bc68ad07042a35b7dd21c48395",
+          "metric_sha256": "e864f15242862946798a493375c742f7347f851e91e7886255b12d6d95ebacd0",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 70670,
+          "total_parameters": 70670,
+          "metadata_sha256": "32fc6d836099540cc63293da7dfd7d0db2d4eb56eef4347473bec395003bdbfd",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.19812165200710297,
+            "MAE": 0.32980817556381226,
+            "training_peak_allocated_memory": 43.6318359375,
+            "inference_peak_allocated_memory": 22.59326171875,
+            "training_ms_per_iteration": 101.01578300560101,
+            "inference_ms_per_sample": 1.9024379771424953
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0408/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0408/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0408/iter0/eval_2026_1028_0411/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/GRU_D/GRU_D_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0408/iter0/run_metadata.json",
+          "config_sha256": "cae185c3634bedca1af803818a6f9182e8f08dd42c63e5538f5016327f5e856c",
+          "checkpoint_sha256": "0daa669bbe485ed63f9363b26a5b1d641815e9dbec4eb8f140a20ee3309c8519",
+          "metric_sha256": "c2eddffa554aad6a7c1911186ffb3775a219ea4ee45c7e22a7490ab4ae57457a",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 70670,
+          "total_parameters": 70670,
+          "metadata_sha256": "60f26527f894224f36b986d22c1457080fbe99fe2a2002615e73d64aa7a115bf",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.14046838879585266,
+            "MAE": 0.2866526246070862,
+            "training_peak_allocated_memory": 43.6318359375,
+            "inference_peak_allocated_memory": 22.59326171875,
+            "training_ms_per_iteration": 100.66999075538479,
+            "inference_ms_per_sample": 1.9055924769768646
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 70670,
+        "registered_parameters": 70670,
+        "registered_buffer_elements": 144,
+        "unique_parameter_tensors": 12,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "mTAN",
+      "display": "mTAN",
+      "trainable_parameters": 329992,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.08534407168626786,
+          "std": 0.0051459321205294135,
+          "ci95_half_width": 0.006388494316958212,
+          "ci95_interval": [
+            0.07895557736930964,
+            0.09173256600322607
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.20792989134788514,
+          "std": 0.007879408107596743,
+          "ci95_half_width": 0.009782008922262568,
+          "ci95_interval": [
+            0.19814788242562256,
+            0.21771190027014772
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 502.39501953125,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            502.39501953125,
+            502.39501953125
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 303.09228515625,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            303.09228515625,
+            303.09228515625
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 20.024659449593944,
+          "std": 0.10444393201667784,
+          "ci95_half_width": 0.12966347991016072,
+          "ci95_interval": [
+            19.894995969683784,
+            20.154322929504104
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 1.0460946514002056,
+          "std": 0.0623269154708106,
+          "ci95_half_width": 0.07737668044440589,
+          "ci95_interval": [
+            0.9687179709557997,
+            1.1234713318446115
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0500/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0500/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0500/iter0/eval_2026_1028_0501/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0500/iter0/run_metadata.json",
+          "config_sha256": "ecdac0769a277abc058c8fe0dd8bc4ff88de62bc17da3f2965f0afbbf233d5de",
+          "checkpoint_sha256": "6d633d435c22fec0695a8c374a32af45fc62ecb122d6e20798d278cd4becc754",
+          "metric_sha256": "b6b63343f0411321ad0db3375fe81742170267229bacf78d4ba62ca3c11b4df8",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 329992,
+          "total_parameters": 329992,
+          "metadata_sha256": "1f965e1018cc93f2d795c1e7bec19dd11177bbc18489c506f2a8568e37a4ef65",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.09020765125751495,
+            "MAE": 0.2169084995985031,
+            "training_peak_allocated_memory": 502.39501953125,
+            "inference_peak_allocated_memory": 303.09228515625,
+            "training_ms_per_iteration": 20.03598131260155,
+            "inference_ms_per_sample": 1.0367050826220576
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0501/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0501/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0501/iter0/eval_2026_1028_0501/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0501/iter0/run_metadata.json",
+          "config_sha256": "389bd2f0b96ef779b1c1d7db82e508f7831d3cab7ea084fcc9e03b0fa1b6254c",
+          "checkpoint_sha256": "3b0332c70df4e84b9535d3aae68d9dbce7c51ba14f522222fe23091c9736231f",
+          "metric_sha256": "c30d92632fbd323b251a449bbdbd7f067e8c7320f7b3e9a14447fe0e91ad964c",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 329992,
+          "total_parameters": 329992,
+          "metadata_sha256": "d8f293e9e9bf8cd285ed4a9b490bbcd7ec28a46c69abe5243956d1289120dda6",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.08365587890148163,
+            "MAE": 0.20699869096279144,
+            "training_peak_allocated_memory": 502.39501953125,
+            "inference_peak_allocated_memory": 303.09228515625,
+            "training_ms_per_iteration": 20.001854483864854,
+            "inference_ms_per_sample": 0.985377559618845
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0501/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0501/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0501/iter0/eval_2026_1028_0502/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0501/iter0/run_metadata.json",
+          "config_sha256": "88e026bc28a453a100c028df9fdfaaa4a2e85bc5f1283d6053a64ac32c7c0442",
+          "checkpoint_sha256": "8e120296d11e5a25029372639d185f6dd6ddf81565946acfaec1a5e15621e17b",
+          "metric_sha256": "c53d681c2c8e69a7401c13c59acdebb4405edab45e0f7c9f034446124ec4935a",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 329992,
+          "total_parameters": 329992,
+          "metadata_sha256": "e98c91455fc30dc669acc062099a8ebcffb654ed7f7b7b4c2879911404e232af",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.0913538709282875,
+            "MAE": 0.21478234231472015,
+            "training_peak_allocated_memory": 502.39501953125,
+            "inference_peak_allocated_memory": 303.09228515625,
+            "training_ms_per_iteration": 20.19298368165525,
+            "inference_ms_per_sample": 0.9917042752430953
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0502/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0502/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0502/iter0/eval_2026_1028_0503/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0502/iter0/run_metadata.json",
+          "config_sha256": "0c582da2bb720a392a655fba946633d190ebfaff2545f1e33ad16e9006822e4d",
+          "checkpoint_sha256": "f657bd4cfc94eb124317907e7d1917f4fef18835ae6ca4a11317c3b202e19e12",
+          "metric_sha256": "d2896005778867810057819a5dc966d26e8c5b4f6e032c260b5311db67524934",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 329992,
+          "total_parameters": 329992,
+          "metadata_sha256": "4fa922db9dd75a91b7e62a46d1945a91c22b680a2a01ca29a8cfc55a8e54315b",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.08000429719686508,
+            "MAE": 0.19837060570716858,
+            "training_peak_allocated_memory": 502.39501953125,
+            "inference_peak_allocated_memory": 303.09228515625,
+            "training_ms_per_iteration": 19.911936759106336,
+            "inference_ms_per_sample": 1.0853673211553074
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0503/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0503/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0503/iter0/eval_2026_1028_0503/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/mTAN/mTAN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0503/iter0/run_metadata.json",
+          "config_sha256": "bbf7c2285df82fa5df3c25559cb9125580c61297792ff14731a0432365bac596",
+          "checkpoint_sha256": "875f3f2ae97a7fec4a8552cc1a3f3ee115602e8114c0f6a2d8811c0d4a2a4a88",
+          "metric_sha256": "eddbd5d984f5f464e64d685350de77926b08ff6222dab2b95523e71b4e3473ca",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 329992,
+          "total_parameters": 329992,
+          "metadata_sha256": "acdbef0e3436d6490b154060e776cfffc3c95fc7b707f585c43a7dd7335ff823",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.0814986601471901,
+            "MAE": 0.20258931815624237,
+            "training_peak_allocated_memory": 502.39501953125,
+            "inference_peak_allocated_memory": 303.09228515625,
+            "training_ms_per_iteration": 19.98054101074173,
+            "inference_ms_per_sample": 1.1313190183617226
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 329992,
+        "registered_parameters": 329992,
+        "registered_buffer_elements": 0,
+        "unique_parameter_tensors": 44,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "Warpformer",
+      "display": "Warpformer",
+      "trainable_parameters": 181495,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.04485143423080444,
+          "std": 0.0009839508357770315,
+          "ci95_half_width": 0.0012215404663909848,
+          "ci95_interval": [
+            0.04362989376441346,
+            0.04607297469719542
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.12295087575912475,
+          "std": 0.001546338336107351,
+          "ci95_half_width": 0.0019197248313683744,
+          "ci95_interval": [
+            0.12103115092775638,
+            0.12487060059049312
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 948.34130859375,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            948.34130859375,
+            948.34130859375
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 144.044921875,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            144.044921875,
+            144.044921875
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 71.34736733913888,
+          "std": 0.1937272534781363,
+          "ci95_half_width": 0.24050559333022645,
+          "ci95_interval": [
+            71.10686174580866,
+            71.58787293246911
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 1.9268316541448098,
+          "std": 0.0744463558331932,
+          "ci95_half_width": 0.0924225407601517,
+          "ci95_interval": [
+            1.834409113384658,
+            2.0192541949049616
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0545/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0545/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0545/iter0/eval_2026_1028_0546/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0545/iter0/run_metadata.json",
+          "config_sha256": "60ba3c3576a783cadbf5b82f53409c54b08ff857d867c51895f01e2f76c8cc88",
+          "checkpoint_sha256": "6dd831372d3246d4a6357dc10bab5cc42b901a62f8f10959e0325e21dd17380d",
+          "metric_sha256": "ea5819d7c4da0407220d12c1fdd23d7f46e91ecd862209cd7825d4846d1069d5",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 181495,
+          "total_parameters": 181495,
+          "metadata_sha256": "b4e034a7036dd9855d55449987f69d09b374212a45c7120c2da9fc4eefc27900",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04633033275604248,
+            "MAE": 0.1251637488603592,
+            "training_peak_allocated_memory": 948.34130859375,
+            "inference_peak_allocated_memory": 144.044921875,
+            "training_ms_per_iteration": 71.45139464721271,
+            "inference_ms_per_sample": 1.9099828899291198
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0546/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0546/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0546/iter0/eval_2026_1028_0547/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0546/iter0/run_metadata.json",
+          "config_sha256": "cb78968a9b3129c4a600201a3631f4d88f7e2b18eeef12b11d90af08fb39d744",
+          "checkpoint_sha256": "0ca12cb0bb508007f6fceb97d7ef8171c869404eae83aba431468ccecb6903a4",
+          "metric_sha256": "22e9a736436c0aab2c3dd1783ba1fa716a0a658f637c8ba54cf2f078c718504b",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 181495,
+          "total_parameters": 181495,
+          "metadata_sha256": "5203ae281e288e4cc536cb7a4a4de3a2d0345cd661c8300f372405c4a2bdf891",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.043849945068359375,
+            "MAE": 0.12127277255058289,
+            "training_peak_allocated_memory": 948.34130859375,
+            "inference_peak_allocated_memory": 144.044921875,
+            "training_ms_per_iteration": 71.47305432716414,
+            "inference_ms_per_sample": 1.9821508945373887
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0548/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0548/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0548/iter0/eval_2026_1028_0549/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0548/iter0/run_metadata.json",
+          "config_sha256": "f46ede00a93e2198d9f6a150f013149bee2e690ec030b342110f86227bf2af61",
+          "checkpoint_sha256": "44e594bfd07c8b7d8552776cb810ebc254921d68c82bb4439be062b6f1c92c98",
+          "metric_sha256": "fafd9e44313c10312f2024c22e69c111f36e5b33bfafd182e7a1202383d87a93",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 181495,
+          "total_parameters": 181495,
+          "metadata_sha256": "a7c4c9df8e0edf46474d19bcb9422216aabc00180fdef6dafdd5a8ae4ef36695",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04414425045251846,
+            "MAE": 0.12187446653842926,
+            "training_peak_allocated_memory": 948.34130859375,
+            "inference_peak_allocated_memory": 144.044921875,
+            "training_ms_per_iteration": 71.20971886488086,
+            "inference_ms_per_sample": 1.8687228898628863
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0549/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0549/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0549/iter0/eval_2026_1028_0550/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0549/iter0/run_metadata.json",
+          "config_sha256": "2bd87701adcd872ed1e487ca8dc468018bd0e4a5f7b0fc249a15a374e1869990",
+          "checkpoint_sha256": "03fba9a353c5f461ca573b0263532eb175ac2764ef981076208071785438ee9b",
+          "metric_sha256": "333435d3a32d92fda4fa0d2be429bed1b6a09fc4de319a5c0f9f37e801e82de3",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 181495,
+          "total_parameters": 181495,
+          "metadata_sha256": "9911a5e0fd5a55d8416eaafd0f126ce5a8d5643bb51f53a0170528e6c4bc1a39",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04468702897429466,
+            "MAE": 0.12269897758960724,
+            "training_peak_allocated_memory": 948.34130859375,
+            "inference_peak_allocated_memory": 144.044921875,
+            "training_ms_per_iteration": 71.07737356675415,
+            "inference_ms_per_sample": 2.0239877339918166
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0550/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0550/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0550/iter0/eval_2026_1028_0552/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0550/iter0/run_metadata.json",
+          "config_sha256": "67113ea8f6c0bde5b4e7910d765c2c4c93898119be53d63777f23a7d36998eab",
+          "checkpoint_sha256": "56296c2332c93931bdf68db80ad7735b7e466cfb5989af395164372db16c4e06",
+          "metric_sha256": "2c0f7791b2ef716ccb090cd676f43761f435c7de73b83f4dcb691723d9245908",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 181495,
+          "total_parameters": 181495,
+          "metadata_sha256": "a1a3d07aa9b3e8d5c0c5edca5804e0884165da8057c2eac77e19e1b5b32a38e0",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.045245613902807236,
+            "MAE": 0.1237444132566452,
+            "training_peak_allocated_memory": 948.34130859375,
+            "inference_peak_allocated_memory": 144.044921875,
+            "training_ms_per_iteration": 71.52529528968257,
+            "inference_ms_per_sample": 1.849313862402838
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 181495,
+        "registered_parameters": 181495,
+        "registered_buffer_elements": 0,
+        "unique_parameter_tensors": 179,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "tPatchGNN",
+      "display": "t-PatchGNN",
+      "trainable_parameters": 1262944,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.045748816430568696,
+          "std": 0.003186886113342778,
+          "ci95_half_width": 0.003956407381018622,
+          "ci95_interval": [
+            0.041792409049550075,
+            0.04970522381158732
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.12894374132156372,
+          "std": 0.007766077577904082,
+          "ci95_half_width": 0.009641313042891942,
+          "ci95_interval": [
+            0.11930242827867178,
+            0.13858505436445567
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 647.33251953125,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            647.33251953125,
+            647.33251953125
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 607.009765625,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            607.009765625,
+            607.009765625
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 35.17341455644827,
+          "std": 0.12559578805374355,
+          "ci95_half_width": 0.1559227676195389,
+          "ci95_interval": [
+            35.017491788828735,
+            35.32933732406781
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 1.2523630311672038,
+          "std": 0.09184815192501172,
+          "ci95_half_width": 0.11402626052045257,
+          "ci95_interval": [
+            1.1383367706467513,
+            1.3663892916876563
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0733/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0733/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0733/iter0/eval_2026_1028_0734/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0733/iter0/run_metadata.json",
+          "config_sha256": "e66be150bd4195352a98a251f690080ee0752c0a6c7426eeeec3248746138bc7",
+          "checkpoint_sha256": "81b1576e1cca145c5f4f4d85d5daf1f067022f08af2485ac9a3c2b2359d1806b",
+          "metric_sha256": "3ea5694827346bf3341db5ff2e405f6672c3760e0e51e92d03fc652a7ba6bff4",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1262944,
+          "total_parameters": 1262944,
+          "metadata_sha256": "e4dc1976374aedaac75056185c96119e70f8fc3165743bd97aeaab5a59228690",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04335295036435127,
+            "MAE": 0.12260964512825012,
+            "training_peak_allocated_memory": 647.33251953125,
+            "inference_peak_allocated_memory": 607.009765625,
+            "training_ms_per_iteration": 35.13501468972745,
+            "inference_ms_per_sample": 1.1804836513549346
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0734/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0734/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0734/iter0/eval_2026_1028_0734/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0734/iter0/run_metadata.json",
+          "config_sha256": "bdc72996e38d8f1f7a32e3c964ff4b76231009404278bc3927abe66aa890cd10",
+          "checkpoint_sha256": "71ac35778bacde553f73732f2c0e887155ed4e2d0b419bd6753b1c9d49f2b5ab",
+          "metric_sha256": "8e9e2bbcd3592939772e3e42b0239f6ffc8dccdddcd05f1fc00174eaacad0ebb",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1262944,
+          "total_parameters": 1262944,
+          "metadata_sha256": "c7859edba6ecac7510985b71506f3471a15d7197153a535d2753b5a433e34198",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04459606483578682,
+            "MAE": 0.1289641410112381,
+            "training_peak_allocated_memory": 647.33251953125,
+            "inference_peak_allocated_memory": 607.009765625,
+            "training_ms_per_iteration": 35.39715239363316,
+            "inference_ms_per_sample": 1.2372414128365712
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0734/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0734/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0734/iter0/eval_2026_1028_0735/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0734/iter0/run_metadata.json",
+          "config_sha256": "0d5091294a12ab8a67c7713040b4e36e49f82215876a36fdf4681efed346ea96",
+          "checkpoint_sha256": "2e87cabd6b6e94f311095c162ae3637f486110ebddf5d2797370a2facb766853",
+          "metric_sha256": "8460df86a13b0c54c93488e1473fc9775947eb74081eebd54ed398d3cf8f129c",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1262944,
+          "total_parameters": 1262944,
+          "metadata_sha256": "d9f863219e7f0f16d9f212a4e42b88693f78b1cc613a6287b3aa2dbb241d83b2",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04346223175525665,
+            "MAE": 0.12212109565734863,
+            "training_peak_allocated_memory": 647.33251953125,
+            "inference_peak_allocated_memory": 607.009765625,
+            "training_ms_per_iteration": 35.12020733786307,
+            "inference_ms_per_sample": 1.4050935274641534
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0735/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0735/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0735/iter0/eval_2026_1028_0736/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0735/iter0/run_metadata.json",
+          "config_sha256": "63b54319cd8310729e6b935fd4d37186de0d17fd03e30db45737060b3bdd008d",
+          "checkpoint_sha256": "905e318738f73f8bbd6b8c0dfaa5040b1cf07d65280ec2cb0b59ef34d038a6c2",
+          "metric_sha256": "47b67e6d46262f9be8f707a557f027233a697b12060fc7ee4d17e7efd6ab6e03",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1262944,
+          "total_parameters": 1262944,
+          "metadata_sha256": "70e1ac5b0127217ed05d5dd427ca17899d1d87e11d58121331aa134df7f0e204",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04628916084766388,
+            "MAE": 0.12966826558113098,
+            "training_peak_allocated_memory": 647.33251953125,
+            "inference_peak_allocated_memory": 607.009765625,
+            "training_ms_per_iteration": 35.10872075795972,
+            "inference_ms_per_sample": 1.2573283990746826
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0736/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0736/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0736/iter0/eval_2026_1028_0737/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/tPatchGNN/tPatchGNN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0736/iter0/run_metadata.json",
+          "config_sha256": "0c17645f2c2bca5856477b0b8c9fdbb2634524b95a295159ad2f238a38b38857",
+          "checkpoint_sha256": "b924c82854adfd77ae44243537c9ce21458465cc0a40abf3a4e2aba1184c76ff",
+          "metric_sha256": "8a5bd24d1ebe810adf4340892c3e187214d6b7c47f494eb65e592229b57b1129",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1262944,
+          "total_parameters": 1262944,
+          "metadata_sha256": "365244fd8cc5e56ce908873b6c3934246ba50e0e6277a09b49f8469e2c0c4804",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.05104367434978485,
+            "MAE": 0.14135555922985077,
+            "training_peak_allocated_memory": 647.33251953125,
+            "inference_peak_allocated_memory": 607.009765625,
+            "training_ms_per_iteration": 35.105977603057966,
+            "inference_ms_per_sample": 1.181668165105677
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 1262944,
+        "registered_parameters": 1262944,
+        "registered_buffer_elements": 32768,
+        "unique_parameter_tensors": 109,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "HyperIMTS",
+      "display": "HyperIMTS",
+      "trainable_parameters": 1187586,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.04145379513502121,
+          "std": 0.00025150898637789603,
+          "ci95_half_width": 0.00031223958896173807,
+          "ci95_interval": [
+            0.04114155554605947,
+            0.04176603472398295
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.11402941942214966,
+          "std": 0.0001876457288558056,
+          "ci95_half_width": 0.00023295559372311852,
+          "ci95_interval": [
+            0.11379646382842654,
+            0.11426237501587277
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 486.20078125,
+          "std": 0.7015031887207644,
+          "ci95_half_width": 0.870891614872216,
+          "ci95_interval": [
+            485.32988963512776,
+            487.0716728648722
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 157.0265625,
+          "std": 0.44101469514544356,
+          "ci95_half_width": 0.5475042825364491,
+          "ci95_interval": [
+            156.47905821746357,
+            157.57406678253645
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 36.97275592435146,
+          "std": 0.10040972376827262,
+          "ci95_half_width": 0.12465515180463738,
+          "ci95_interval": [
+            36.84810077254682,
+            37.0974110761561
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 1.3412667862929983,
+          "std": 0.04013486968118762,
+          "ci95_half_width": 0.04982603362512815,
+          "ci95_interval": [
+            1.2914407526678702,
+            1.3910928199181265
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0637/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0637/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0637/iter0/eval_2026_1028_0638/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0637/iter0/run_metadata.json",
+          "config_sha256": "2ab2909165dc0c195258c2960e4f943d447221a409be3c165b8b60104133756f",
+          "checkpoint_sha256": "a30b6d1115921fc3e1dea0644ed756788d0ff1d9c655625fa9ed998e41d43d66",
+          "metric_sha256": "c9b5c26c11ca99668661e652ad15731157f5cebd44e68a03d03e58cdc996fcef",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1187586,
+          "total_parameters": 1187586,
+          "metadata_sha256": "64d6850b455bfdd8c507ffa905fd8ffe6ee7156833f925edcb8350bad2f4b2de",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04146396741271019,
+            "MAE": 0.11374534666538239,
+            "training_peak_allocated_memory": 486.96923828125,
+            "inference_peak_allocated_memory": 156.54345703125,
+            "training_ms_per_iteration": 36.93305229702894,
+            "inference_ms_per_sample": 1.330594536730883
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0638/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0638/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0638/iter0/eval_2026_1028_0639/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0638/iter0/run_metadata.json",
+          "config_sha256": "f9ae84dc2100dd1afb225966e7964cc903a962e51d0eb33fbffa2f1b0dc641cb",
+          "checkpoint_sha256": "e1252cbae3fee16518981a5ecf18a597020f95f51d389069887d2f5dbacd724a",
+          "metric_sha256": "334fbb2c3dd15be29998688f29fe2e631b62abb82dccd4b43015e27096669c3a",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1187586,
+          "total_parameters": 1187586,
+          "metadata_sha256": "97ed027fb62a2f7de0fb5376667e2354b016a6be3557f0c25bb9cbacc49de1fe",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04184425622224808,
+            "MAE": 0.11393243819475174,
+            "training_peak_allocated_memory": 485.68701171875,
+            "inference_peak_allocated_memory": 157.3505859375,
+            "training_ms_per_iteration": 37.13958927557822,
+            "inference_ms_per_sample": 1.3732509174888288
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0639/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0639/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0639/iter0/eval_2026_1028_0640/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0639/iter0/run_metadata.json",
+          "config_sha256": "d56efabd417ff33d42159cdb0f0b072e5431938f685fdc4ba81d36689ae1d369",
+          "checkpoint_sha256": "992e20861e74307395034e9335dbfa2c8c16dc2ee97717090812cb4d1266fcef",
+          "metric_sha256": "dea7f57e55369b7ca7d290ff3d611817b2acf272e6b1381b1b4e225169b3e3f5",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1187586,
+          "total_parameters": 1187586,
+          "metadata_sha256": "8dfcf638c28f0061b6b4a806df1a76b884814e031f89236950e6aca5cd8bd920",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04147160425782204,
+            "MAE": 0.11412141472101212,
+            "training_peak_allocated_memory": 485.68798828125,
+            "inference_peak_allocated_memory": 157.34716796875,
+            "training_ms_per_iteration": 36.932672826660564,
+            "inference_ms_per_sample": 1.2857660274993234
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0640/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0640/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0640/iter0/eval_2026_1028_0641/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0640/iter0/run_metadata.json",
+          "config_sha256": "f363f4bb59638024f2d004d038801cc77dba3293d6e36b74d726335474666999",
+          "checkpoint_sha256": "c8124aa24bf01e95d0c126bbce50120a7dfd2c8c48a62538ca6fa24b2fa2355e",
+          "metric_sha256": "19bc6b0b3f38a06977d746aed568d88428e70707e6cb79f576f9f8fba25d0d6b",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1187586,
+          "total_parameters": 1187586,
+          "metadata_sha256": "41938233008b4ee9672b7e09452e49055de4e6a56ab1eacb286673011ac466a3",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.0413239449262619,
+            "MAE": 0.1141897663474083,
+            "training_peak_allocated_memory": 485.6904296875,
+            "inference_peak_allocated_memory": 157.34814453125,
+            "training_ms_per_iteration": 36.981784933347164,
+            "inference_ms_per_sample": 1.329711830369496
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0641/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0641/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0641/iter0/eval_2026_1028_0642/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/HyperIMTS/HyperIMTS_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0641/iter0/run_metadata.json",
+          "config_sha256": "880cff70a20fa49f2c68c6dceece3ad7af367bbe70911adf8d8a8c2e395d733e",
+          "checkpoint_sha256": "b7fc0b260ac83f7ee70f816d1dc8beb4982f7f77baae8a3eb790f367f4d225cc",
+          "metric_sha256": "4cbc5b0afe4e9f9820f9a242c6666598a57b35db3d19c88e2f42bce75cf7f2a1",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 1187586,
+          "total_parameters": 1187586,
+          "metadata_sha256": "4eaf0c53d977fb20803c612838c52aebf48266d168170b6b3b02e5368e761f97",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04116520285606384,
+            "MAE": 0.11415813118219376,
+            "training_peak_allocated_memory": 486.96923828125,
+            "inference_peak_allocated_memory": 156.54345703125,
+            "training_ms_per_iteration": 36.8766802891424,
+            "inference_ms_per_sample": 1.3870106193764613
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 1187586,
+        "registered_parameters": 1187586,
+        "registered_buffer_elements": 0,
+        "unique_parameter_tensors": 92,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "Latent_ODE",
+      "display": "Latent ODE",
+      "trainable_parameters": 1979144,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.2720502495765686,
+          "std": 0.09501201205596556,
+          "ci95_half_width": 0.11795408195160074,
+          "ci95_interval": [
+            0.15409616762496786,
+            0.3900043315281693
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.37652727663517,
+          "std": 0.08010368763627748,
+          "ci95_half_width": 0.09944591985389549,
+          "ci95_interval": [
+            0.2770813567812745,
+            0.4759731964890655
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 119.03681640625,
+          "std": 2.8022312172552826,
+          "ci95_half_width": 3.478871813100501,
+          "ci95_interval": [
+            115.5579445931495,
+            122.5156882193505
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 45.5009765625,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            45.5009765625,
+            45.5009765625
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 475.26079707897463,
+          "std": 2.4888537838475977,
+          "ci95_half_width": 3.0898247161904897,
+          "ci95_interval": [
+            472.17097236278414,
+            478.3506217951651
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 7.015421125693931,
+          "std": 0.07053120670303435,
+          "ci95_half_width": 0.08756202037585048,
+          "ci95_interval": [
+            6.92785910531808,
+            7.102983146069781
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T220230802048Z",
+          "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+          "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2024/3000_300/2026_1028_2135/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2024/3000_300/2026_1028_2135/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2024/3000_300/2026_1028_2135/iter0/eval_2026_1028_2142/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2024/3000_300/2026_1028_2135/iter0/run_metadata.json",
+          "config_sha256": "3461d1be968d0adf810cba660f42ebe9c3baf534be32248e7031138f70101f95",
+          "checkpoint_sha256": "7ae83cc6d26a6f3e1d7fdccb37897d7be88fc8a74eef7330ca63307e889f44d1",
+          "metric_sha256": "b1251ef25afcdc787199d85efa540a3e6cf685a9d54c8912d1e825a76f72c699",
+          "launch_record_path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+          "trainable_parameters": 1979144,
+          "total_parameters": 1979144,
+          "metadata_sha256": "bf915420f484b478cd03edaa45c8399625bb176ced782356a06906683e1e0460",
+          "launch_record_sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.3099993169307709,
+            "MAE": 0.4113219976425171,
+            "training_peak_allocated_memory": 117.005859375,
+            "inference_peak_allocated_memory": 45.5009765625,
+            "training_ms_per_iteration": 475.39606855055433,
+            "inference_ms_per_sample": 6.966453380701175
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T220230802048Z",
+          "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+          "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2025/3000_300/2026_1028_2142/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2025/3000_300/2026_1028_2142/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2025/3000_300/2026_1028_2142/iter0/eval_2026_1028_2147/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2025/3000_300/2026_1028_2142/iter0/run_metadata.json",
+          "config_sha256": "61fb5b7c5d2115942228422cf0c1f096afa45ec6b04bc257b458319d5b0c4dd7",
+          "checkpoint_sha256": "1d2819c1b27ab1e7d4ec6c47df9add5116586b096942bf114d55e0ff877731be",
+          "metric_sha256": "b75e7456eb6f60d10f44e00ed4cf0939d3ddb5ad516fa4289fac86edac587079",
+          "launch_record_path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+          "trainable_parameters": 1979144,
+          "total_parameters": 1979144,
+          "metadata_sha256": "af0d9961c594e52dbd94ce81b83e4ef20bdd5cb21cebb4a21e670b0ef9b43f8c",
+          "launch_record_sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.31309011578559875,
+            "MAE": 0.40749961137771606,
+            "training_peak_allocated_memory": 117.00634765625,
+            "inference_peak_allocated_memory": 45.5009765625,
+            "training_ms_per_iteration": 476.07691179582616,
+            "inference_ms_per_sample": 6.928196522928433
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T220230802048Z",
+          "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+          "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2026/3000_300/2026_1028_2147/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2026/3000_300/2026_1028_2147/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2026/3000_300/2026_1028_2147/iter0/eval_2026_1028_2153/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2026/3000_300/2026_1028_2147/iter0/run_metadata.json",
+          "config_sha256": "60dabc6d013a7daad33e223f4ea39f43bf12297257397fee3bfe73b3edb480ad",
+          "checkpoint_sha256": "590004f6709a2bee066c1cc4c6f2ed3bc8272eb685894e4730cd8b60a2b0283c",
+          "metric_sha256": "09c0acc0f471a95cba0c70ab978a58b68ac9410e21d3c45df1afff5bc9fe5fd5",
+          "launch_record_path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+          "trainable_parameters": 1979144,
+          "total_parameters": 1979144,
+          "metadata_sha256": "e304ec5f97fef258ddb49b0bff31db83c3341dd5937f210ebd306f69db03deb8",
+          "launch_record_sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.3172066807746887,
+            "MAE": 0.4159291684627533,
+            "training_peak_allocated_memory": 122.57470703125,
+            "inference_peak_allocated_memory": 45.5009765625,
+            "training_ms_per_iteration": 472.63386954250745,
+            "inference_ms_per_sample": 7.093204201921103
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T220230802048Z",
+          "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+          "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2027/3000_300/2026_1028_2153/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2027/3000_300/2026_1028_2153/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2027/3000_300/2026_1028_2153/iter0/eval_2026_1028_2200/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2027/3000_300/2026_1028_2153/iter0/run_metadata.json",
+          "config_sha256": "f93b20a7797327df71d865ee0eacb30d167c25cfc894ef7c4bb2c8dc8383bce2",
+          "checkpoint_sha256": "0745a8597350191c0c549140204ee4d41afdd182eee8ff671c35abbee1a79ed8",
+          "metric_sha256": "815f75fe673e2293de14ec9eea99e3b9d2e7c773f80e42029ea5ded9e56a8670",
+          "launch_record_path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+          "trainable_parameters": 1979144,
+          "total_parameters": 1979144,
+          "metadata_sha256": "d894f6fbcf44b5037cb8714a67d762c791cae4a78394f0cc6e10c34e347c2359",
+          "launch_record_sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.3177727162837982,
+            "MAE": 0.41453441977500916,
+            "training_peak_allocated_memory": 117.00634765625,
+            "inference_peak_allocated_memory": 45.5009765625,
+            "training_ms_per_iteration": 473.2888735222029,
+            "inference_ms_per_sample": 7.077310655913273
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T220230802048Z",
+          "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+          "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2028/3000_300/2026_1028_2200/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2028/3000_300/2026_1028_2200/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2028/3000_300/2026_1028_2200/iter0/eval_2026_1028_2208/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_final_20261028T220230802048Z_seed2028/3000_300/2026_1028_2200/iter0/run_metadata.json",
+          "config_sha256": "8c177fec56aa6fd17e0ed58e565bec8dc4c98a573fe76c9bc1573f42fd72e95e",
+          "checkpoint_sha256": "1760ff9647b423eefdfa0de3bf8438fa30299eeda7ce0c47675f54672dc14263",
+          "metric_sha256": "6b2336da2903511d973d97577d46fbd82d9d0d3a2200f1ffd9d31e4c2cdde4a7",
+          "launch_record_path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+          "trainable_parameters": 1979144,
+          "total_parameters": 1979144,
+          "metadata_sha256": "5d3332c9228459d95e93a37056bb7f35a01172126c01fc1dd307bf25c22bc246",
+          "launch_record_sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.10218241810798645,
+            "MAE": 0.2333511859178543,
+            "training_peak_allocated_memory": 121.5908203125,
+            "inference_peak_allocated_memory": 45.5009765625,
+            "training_ms_per_iteration": 478.9082619837824,
+            "inference_ms_per_sample": 7.011940867005668
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 1979144,
+        "registered_parameters": 1979144,
+        "registered_buffer_elements": 0,
+        "unique_parameter_tensors": 44,
+        "parameter_aliases": [
+          [
+            "model.diffeq_solver.ode_func.gradient_net.0.weight",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.0.weight"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.0.bias",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.0.bias"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.2.weight",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.2.weight"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.2.bias",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.2.bias"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.4.weight",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.4.weight"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.4.bias",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.4.bias"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.6.weight",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.6.weight"
+          ],
+          [
+            "model.diffeq_solver.ode_func.gradient_net.6.bias",
+            "model.diffeq_solver.ode_func.latent_ode.gradient_net.6.bias"
+          ]
+        ],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "APN",
+      "display": "APN",
+      "trainable_parameters": 28789,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.04420368745923042,
+          "std": 0.00062313214068621,
+          "ci95_half_width": 0.0007735967063394348,
+          "ci95_interval": [
+            0.04343009075289099,
+            0.044977284165569856
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.1233559250831604,
+          "std": 0.0022514488196890476,
+          "ci95_half_width": 0.0027950947763426765,
+          "ci95_interval": [
+            0.12056083030681772,
+            0.12615101985950308
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 486.37744140625,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            486.37744140625,
+            486.37744140625
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 244.4267578125,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            244.4267578125,
+            244.4267578125
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 24.03952181643529,
+          "std": 0.053978226876926036,
+          "ci95_half_width": 0.06701207625087094,
+          "ci95_interval": [
+            23.972509740184417,
+            24.106533892686162
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 1.0925149431328263,
+          "std": 0.03507174281896642,
+          "ci95_half_width": 0.043540339133298966,
+          "ci95_interval": [
+            1.0489746039995274,
+            1.1360552822661252
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0655/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0655/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0655/iter0/eval_2026_1028_0655/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2024/3000_300/2026_1028_0655/iter0/run_metadata.json",
+          "config_sha256": "71c531bf9d460d604db86d8e8356f99326fe93fdccbb5b2bbefe014ae87bf2c8",
+          "checkpoint_sha256": "ddf68e76d8a40a0466abf5f4697af6161b5afb6f96b90ffe58aa7712e2ffdefb",
+          "metric_sha256": "0762dee3cd3999068044dad51327a129697c82abc1df40e9d03bfc42710ae54f",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 28789,
+          "total_parameters": 28789,
+          "metadata_sha256": "8b4a84ffa03ed039905b3574dcdbc3e4e944679eed761b58cc214cf44b0a4204",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04371122643351555,
+            "MAE": 0.12285070866346359,
+            "training_peak_allocated_memory": 486.37744140625,
+            "inference_peak_allocated_memory": 244.4267578125,
+            "training_ms_per_iteration": 24.1082841552521,
+            "inference_ms_per_sample": 1.148874302706553
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0655/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0655/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0655/iter0/eval_2026_1028_0656/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2025/3000_300/2026_1028_0655/iter0/run_metadata.json",
+          "config_sha256": "81fd8629b78244902c89dc82f26b98bf007a8b9ae5ba8749c77b671378c342d0",
+          "checkpoint_sha256": "4de360624da7c3ab57764d79e00f2a8ee34f61bbf27c9b1922d1cfac801dceff",
+          "metric_sha256": "6c57cf1cd728b1bbe116597fa9cac3d523a3a36e1a0d5d4b1f035b8ea45fab62",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 28789,
+          "total_parameters": 28789,
+          "metadata_sha256": "85279276af3ab39180dd861c6e6207b25bb10aa5a90ced21e07569b213553a01",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.043627455830574036,
+            "MAE": 0.12133834511041641,
+            "training_peak_allocated_memory": 486.37744140625,
+            "inference_peak_allocated_memory": 244.4267578125,
+            "training_ms_per_iteration": 24.06029125749824,
+            "inference_ms_per_sample": 1.080495169719493
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0656/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0656/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0656/iter0/eval_2026_1028_0656/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2026/3000_300/2026_1028_0656/iter0/run_metadata.json",
+          "config_sha256": "3f3b967ffb897f7aae326421280c43e31e5e1a370de292276005d1e3af937672",
+          "checkpoint_sha256": "b6bdc27379c95d2c7438c99c963a875a31335c8d83ab638eeac3b807ba3c189c",
+          "metric_sha256": "6cb18d1b9d804403fbb06d7eeaad29176fc38ce3dce3b5404107968b3cb0e967",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 28789,
+          "total_parameters": 28789,
+          "metadata_sha256": "4a11c6e7d9d9b89470cd9736b17452dfd7e1d4ce96d3ab331b34808748b91e8e",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04507935419678688,
+            "MAE": 0.1271401196718216,
+            "training_peak_allocated_memory": 486.37744140625,
+            "inference_peak_allocated_memory": 244.4267578125,
+            "training_ms_per_iteration": 24.02648285972008,
+            "inference_ms_per_sample": 1.0610330367136165
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0656/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0656/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0656/iter0/eval_2026_1028_0657/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2027/3000_300/2026_1028_0656/iter0/run_metadata.json",
+          "config_sha256": "405dd70cce5bef875d8fce703e9d65fbaa67eb7f7b6abac3bb0ec43c6ae9bf1f",
+          "checkpoint_sha256": "62992fb5db98b5abaf694bb5e57a3658a07d387ed3d2886a0baa0c67fd75cc59",
+          "metric_sha256": "62320f5f79bf02aed6a09bd4b3fd34470e15a036dbdf59518910cdd8c4180a84",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 28789,
+          "total_parameters": 28789,
+          "metadata_sha256": "e02da0abf213f02d0e3bbfdcfde7bfdae90dcbaae31484b024b01c0fb2550225",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.04461099952459335,
+            "MAE": 0.1233711838722229,
+            "training_peak_allocated_memory": 486.37744140625,
+            "inference_peak_allocated_memory": 244.4267578125,
+            "training_ms_per_iteration": 24.042502680990417,
+            "inference_ms_per_sample": 1.1022954495941981
+          },
+          "origin": "archive"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final",
+          "launch_record_id": "20261028T063208915882Z",
+          "source_tree_sha256": "540e0dc528a78d2ad7304d24e5a70f73e1132c5dca3aa56e46b6edfdfe107f35",
+          "config_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0657/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0657/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0657/iter0/eval_2026_1028_0657/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/APN/APN_asoc_final_20261028T063208915882Z_seed2028/3000_300/2026_1028_0657/iter0/run_metadata.json",
+          "config_sha256": "cc6412ec23251f42d8e63cc81038afba9bc8741435ce39acbafec8f26ef22dbd",
+          "checkpoint_sha256": "0d19028aed2f8b0c5230afe68fd0bb566d48b88e63d5a82cfed26f45fedc644d",
+          "metric_sha256": "51575a41e1e7cddd652bb650347db85e07d6deb1e642319ef95c47083bc48191",
+          "launch_record_path": "storage/asoc_launch_records/20261028T063208915882Z_final.json",
+          "trainable_parameters": 28789,
+          "total_parameters": 28789,
+          "metadata_sha256": "205296df3ce69facef14006d19a9f29b186723976445e0e8013f1692076e9345",
+          "launch_record_sha256": "40395a937014cd2e8f41291dd2e5f00468fbcfaa84459c8e3eb15526ed33f1c1",
+          "host_physical_memory_bytes": 67317686272,
+          "measurements": {
+            "MSE": 0.0439894013106823,
+            "MAE": 0.1220792680978775,
+            "training_peak_allocated_memory": 486.37744140625,
+            "inference_peak_allocated_memory": 244.4267578125,
+            "training_ms_per_iteration": 23.96004812871561,
+            "inference_ms_per_sample": 1.069876756930271
+          },
+          "origin": "archive"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 28789,
+        "registered_parameters": 28789,
+        "registered_buffer_elements": 16800,
+        "unique_parameter_tensors": 22,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    },
+    {
+      "model": "DTAMI_C",
+      "display": "DTAMI-C",
+      "trainable_parameters": 22220,
+      "estimates": {
+        "MSE": {
+          "n": 5,
+          "mean": 0.13410913348197936,
+          "std": 0.008291398159915956,
+          "ci95_half_width": 0.010293480128302071,
+          "ci95_interval": [
+            0.1238156533536773,
+            0.14440261361028145
+          ]
+        },
+        "MAE": {
+          "n": 5,
+          "mean": 0.27876381278038026,
+          "std": 0.00925712745392737,
+          "ci95_half_width": 0.011492399189418112,
+          "ci95_interval": [
+            0.2672714135909621,
+            0.2902562119697984
+          ]
+        },
+        "training_peak_allocated_memory": {
+          "n": 5,
+          "mean": 33.6591796875,
+          "std": 0.012138479389312552,
+          "ci95_half_width": 0.01506949660019216,
+          "ci95_interval": [
+            33.64411019089981,
+            33.67424918410019
+          ]
+        },
+        "inference_peak_allocated_memory": {
+          "n": 5,
+          "mean": 20.00732421875,
+          "std": 0.0,
+          "ci95_half_width": 0.0,
+          "ci95_interval": [
+            20.00732421875,
+            20.00732421875
+          ]
+        },
+        "training_ms_per_iteration": {
+          "n": 5,
+          "mean": 177.6804010029861,
+          "std": 1.1725097383513434,
+          "ci95_half_width": 1.45562973327077,
+          "ci95_interval": [
+            176.22477126971532,
+            179.13603073625686
+          ]
+        },
+        "inference_ms_per_sample": {
+          "n": 5,
+          "mean": 2.5051253651260237,
+          "std": 0.07745955384280241,
+          "ci95_half_width": 0.0961633204496976,
+          "ci95_interval": [
+            2.408962044676326,
+            2.6012886855757213
+          ]
+        }
+      },
+      "runs": [
+        {
+          "seed": 2024,
+          "campaign": "final",
+          "run_kind": "final_human_activity_current",
+          "launch_record_id": "20261220T185419409550Z",
+          "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+          "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2024/3000_300/2026_1220_1554/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2024/3000_300/2026_1220_1554/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2024/3000_300/2026_1220_1554/iter0/eval_2026_1220_1558/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2024/3000_300/2026_1220_1554/iter0/run_metadata.json",
+          "config_sha256": "ad352e263edc1efc553a9b21db6aa1cba59b3a448ed6d772a27306a1fd0bc327",
+          "checkpoint_sha256": "6042f279ad86cf05c6d53b8259d28d626f017085fa3747849c2faa9eae214b50",
+          "metric_sha256": "3d01e8aa59285821fa88577ee4653d62ee03c83805ee11ab3431efdfe719255a",
+          "launch_record_path": "storage/asoc_launch_records/20261220T185419409550Z_final_human_activity_current.json",
+          "trainable_parameters": 22220,
+          "total_parameters": 22220,
+          "metadata_sha256": "0fe82b18c5899cf5884099005d07fe3def05332b5ee5f2719bda10bc1691837b",
+          "launch_record_sha256": "b80effc5cc9ca87874b2649b4ddce63afa3ba11b371dea3ed68514f873516c58",
+          "host_physical_memory_bytes": 67317682176,
+          "measurements": {
+            "MSE": 0.12872430682182312,
+            "MAE": 0.27206671237945557,
+            "training_peak_allocated_memory": 33.6669921875,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 177.55056058480363,
+            "inference_ms_per_sample": 2.385201844185967
+          },
+          "origin": "current"
+        },
+        {
+          "seed": 2025,
+          "campaign": "final",
+          "run_kind": "final_human_activity_current",
+          "launch_record_id": "20261220T185419409550Z",
+          "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+          "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2025/3000_300/2026_1220_1558/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2025/3000_300/2026_1220_1558/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2025/3000_300/2026_1220_1558/iter0/eval_2026_1220_1602/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2025/3000_300/2026_1220_1558/iter0/run_metadata.json",
+          "config_sha256": "fe8aec32061543ed8cb707943695b1f4e3025550dd21df89131da6019569e9d9",
+          "checkpoint_sha256": "bdaac3d204d1f0257b827f7edc95c90cd5914d255e63bc142f4656e4ce6401b2",
+          "metric_sha256": "3aede098e6b57e1e69cc98b528cf7ebb9ba4271654645b2c6bf04e460d1e2413",
+          "launch_record_path": "storage/asoc_launch_records/20261220T185419409550Z_final_human_activity_current.json",
+          "trainable_parameters": 22220,
+          "total_parameters": 22220,
+          "metadata_sha256": "747809b8c9ebeba153b0cf3ce1fe3988ecb140bb409b653f49bb5d34c9b160ad",
+          "launch_record_sha256": "b80effc5cc9ca87874b2649b4ddce63afa3ba11b371dea3ed68514f873516c58",
+          "host_physical_memory_bytes": 67317682176,
+          "measurements": {
+            "MSE": 0.1290237158536911,
+            "MAE": 0.2756979167461395,
+            "training_peak_allocated_memory": 33.669921875,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 178.3921999866069,
+            "inference_ms_per_sample": 2.4743485915978702
+          },
+          "origin": "current"
+        },
+        {
+          "seed": 2026,
+          "campaign": "final",
+          "run_kind": "final_human_activity_current",
+          "launch_record_id": "20261220T185419409550Z",
+          "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+          "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2026/3000_300/2026_1220_1602/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2026/3000_300/2026_1220_1602/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2026/3000_300/2026_1220_1602/iter0/eval_2026_1220_1604/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2026/3000_300/2026_1220_1602/iter0/run_metadata.json",
+          "config_sha256": "b8bde571f008a3a156b79edcd0fb6c218910ba0820101043e5e2a882585ad57c",
+          "checkpoint_sha256": "412b313db0e5c8516fe1cf288949b833a96b151d40bfc40951423bfd975c31af",
+          "metric_sha256": "0e1c4c26eeb1e7724fab3d8c8299c11876b511c0958e482e7d6d770ab11bf99c",
+          "launch_record_path": "storage/asoc_launch_records/20261220T185419409550Z_final_human_activity_current.json",
+          "trainable_parameters": 22220,
+          "total_parameters": 22220,
+          "metadata_sha256": "0df40752f69ebfa37d11e8a94d2e9155fc3c57e5da2131c40e68bda03ae8127b",
+          "launch_record_sha256": "b80effc5cc9ca87874b2649b4ddce63afa3ba11b371dea3ed68514f873516c58",
+          "host_physical_memory_bytes": 67317682176,
+          "measurements": {
+            "MSE": 0.14238101243972778,
+            "MAE": 0.2864922285079956,
+            "training_peak_allocated_memory": 33.6474609375,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 177.26109526808034,
+            "inference_ms_per_sample": 2.5504084678853802
+          },
+          "origin": "current"
+        },
+        {
+          "seed": 2027,
+          "campaign": "final",
+          "run_kind": "final_human_activity_current",
+          "launch_record_id": "20261220T185419409550Z",
+          "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+          "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2027/3000_300/2026_1220_1604/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2027/3000_300/2026_1220_1604/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2027/3000_300/2026_1220_1604/iter0/eval_2026_1220_1610/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2027/3000_300/2026_1220_1604/iter0/run_metadata.json",
+          "config_sha256": "4d31959ae1ec7dbd5997c7061ae10ccf848b21e7db2abf92876bb95f9281cd87",
+          "checkpoint_sha256": "b492fc579141a190a65a60d7f69fca4cee0f281e08ae0a0777c79236e728fa1d",
+          "metric_sha256": "59134fd335b2ba402b38e17a450b263c0a4d6fb77b50b09af55d87b2959ffa0d",
+          "launch_record_path": "storage/asoc_launch_records/20261220T185419409550Z_final_human_activity_current.json",
+          "trainable_parameters": 22220,
+          "total_parameters": 22220,
+          "metadata_sha256": "2644af60ae8be53a3867b54e9451dbb4b8826cfa375c5f5b2fb2074f6672f80b",
+          "launch_record_sha256": "b80effc5cc9ca87874b2649b4ddce63afa3ba11b371dea3ed68514f873516c58",
+          "host_physical_memory_bytes": 67317682176,
+          "measurements": {
+            "MSE": 0.14384807646274567,
+            "MAE": 0.29042837023735046,
+            "training_peak_allocated_memory": 33.6669921875,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 176.05205248899713,
+            "inference_ms_per_sample": 2.580900362013506
+          },
+          "origin": "current"
+        },
+        {
+          "seed": 2028,
+          "campaign": "final",
+          "run_kind": "final_human_activity_current",
+          "launch_record_id": "20261220T185419409550Z",
+          "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed",
+          "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2028/3000_300/2026_1220_1610/iter0/configs.yaml",
+          "checkpoint_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2028/3000_300/2026_1220_1610/iter0/pytorch_model.bin",
+          "metric_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2028/3000_300/2026_1220_1610/iter0/eval_2026_1220_1613/metric.json",
+          "metadata_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_final_human_activity_current_20261220T185419409550Z_seed2028/3000_300/2026_1220_1610/iter0/run_metadata.json",
+          "config_sha256": "5337d24aef2d33b9766bc2ba7a4f764dd0e89befb7ec7eb7f8b368b0e053f261",
+          "checkpoint_sha256": "87023c143aaea1ca279a0caac7906ecdb34ce7407ba4d8e6c99a8c59b778857e",
+          "metric_sha256": "818c3861f58b31cbd7cade306447928d429ed7f28dfca3deb41511d4f0034733",
+          "launch_record_path": "storage/asoc_launch_records/20261220T185419409550Z_final_human_activity_current.json",
+          "trainable_parameters": 22220,
+          "total_parameters": 22220,
+          "metadata_sha256": "f70596b12a56f6d41e9cd680e09d461513107b2a50519ff7651561c1543a2cd9",
+          "launch_record_sha256": "b80effc5cc9ca87874b2649b4ddce63afa3ba11b371dea3ed68514f873516c58",
+          "host_physical_memory_bytes": 67317682176,
+          "measurements": {
+            "MSE": 0.12656855583190918,
+            "MAE": 0.2691338360309601,
+            "training_peak_allocated_memory": 33.64453125,
+            "inference_peak_allocated_memory": 20.00732421875,
+            "training_ms_per_iteration": 179.14609668644246,
+            "inference_ms_per_sample": 2.5347675599473947
+          },
+          "origin": "current"
+        }
+      ],
+      "parameter_audit": {
+        "trainable_parameters": 22220,
+        "registered_parameters": 22220,
+        "registered_buffer_elements": 0,
+        "unique_parameter_tensors": 9,
+        "parameter_aliases": [],
+        "trainable_complex_elements": 0
+      }
+    }
+  ]
+}

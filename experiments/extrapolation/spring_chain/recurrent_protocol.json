@@ -1,0 +1,11 @@
+{
+  "seeds": [2024, 2025, 2026, 2027, 2028],
+  "methods": {"dtami": "DTAMI-C", "gru": "Time-aware GRU", "ode": "ODE-RNN"},
+  "width": 24, "batch_size": 64, "learning_rate": 0.003,
+  "patience_checks": 8, "meaningful_relative_improvement": 0.01,
+  "lr_multiplier": 0.5, "clip_grad_norm": 1.0, "dtami_beta": 0.5,
+  "train_val_horizon": 1.0, "score_bands": [[0, 1], [1, 2], [2, 4]],
+  "method": "Each fresh model receives only the noisy zero-filled prefix, channel mask, context times and future query times. Original guarded causal DTAMI-C; GRU appends elapsed time at each step and uses empty events at requested times; ODE-RNN uses one classic RK4 step per observed/query interval with an autonomous tanh field. All use one observation GRU, a linear position readout, native untuned random initialization, and 24 hidden units. Optimize clean short-horizon position MSE; add native basis penalty for DTAMI-C.",
+  "validation": "Check clean short-horizon MSE after every epoch. A cumulative 1% relative improvement resets the patience counter. At eight misses halve the common learning rate once, then stop after the second eight-miss streak. Retain the earliest absolute validation MSE minimum. No fixed epoch limit or test selection.",
+  "evaluation": "Freeze all 15 checkpoints before scoring any test set. Check predictions under strict reload. Report clean MSE for each of 128 leads, averaged over test trajectories and 4 mass positions. Report unweighted means over the 32, 32, or 64 equal-spaced lead points per band. Composition diagnostic for the guarded transition starts from the same observation-filtered hidden state and divides each elapsed time into 2, 4, or 8 pieces."
+}

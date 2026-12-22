@@ -1,0 +1,229 @@
+{
+  "training_series": 384,
+  "targets_per_series": 8,
+  "definitions": "Clean MSE over all three mixed channels and all eight hidden times; intervals resample paired test series, conditional on fitted models.",
+  "sources": {
+    "classical_reference/estimator.py": "540490a5b2816bfb4d915b2c69377955f6fbd2a03f18c91ff14364417c029bb0",
+    "classical_reference/run_reference.py": "df85a111b4c8f9ce29cf094cebe4e05d2ea5f3d8f5b3632d682c6a2dbd1ca271",
+    "classical_reference/protocol.json": "a7b0409ec9bad929f11a714aee40f648175663b1b25f99635c39bc04dc9e7810",
+    "run.py": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399",
+    "protocol.json": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+    "two_sided/fit.py": "301de5daac58fae98088c77599c468a44d86cebb716cb64de16b731ed004f53a"
+  },
+  "source_model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+  "runtime": {
+    "python": "3.12.16",
+    "scipy": "1.16.3",
+    "numpy": "2.1.3",
+    "torch": "2.9.1+cu128",
+    "device": "cpu"
+  },
+  "shared_parameters": {
+    "prefix": {
+      "frequency": [
+        1.0007447313387627,
+        2.2499109046013572,
+        3.749785054360217
+      ],
+      "damping": [
+        0.14503826090235772,
+        0.4360069126251615,
+        0.7441985997024946
+      ],
+      "frequency_mae": 0.00034959079239619645,
+      "decay_mae": 0.008252075589995403,
+      "fold_frequency_range": [
+        [
+          0.9968723055994549,
+          2.248229351758249,
+          3.747974211180009
+        ],
+        [
+          1.0033519389026235,
+          2.2517394218287894,
+          3.7514073349429276
+        ]
+      ],
+      "fold_decay_range": [
+        [
+          0.13102557045908866,
+          0.4230101260095028,
+          0.7389488133816823
+        ],
+        [
+          0.1550777842447458,
+          0.4562394641558311,
+          0.7519455046878476
+        ]
+      ],
+      "fit_file_sha256": "ec1ebc4c155b9485d9a0f546607bd1c8a3079c21543f6898f5f9156f5bd22a97"
+    },
+    "two_sided": {
+      "frequency": [
+        1.0001198950307932,
+        2.2499589663310218,
+        3.7499757717873914
+      ],
+      "damping": [
+        0.14683394109673564,
+        0.4483565319233929,
+        0.7450193651412238
+      ],
+      "frequency_mae": 6.171897079336001e-05,
+      "decay_mae": 0.0032633872795492145,
+      "fold_frequency_range": [
+        [
+          0.9995301862649403,
+          2.248926066127858,
+          3.7493888146144534
+        ],
+        [
+          1.0004739357351984,
+          2.251224775545477,
+          3.751120902529803
+        ]
+      ],
+      "fold_decay_range": [
+        [
+          0.1431229513071273,
+          0.4444479515919179,
+          0.7390026952162205
+        ],
+        [
+          0.1504045397812817,
+          0.4543940598108355,
+          0.7532286920287493
+        ]
+      ],
+      "fit_file_sha256": "77fcae5f936fa12c0fa612cca6061ded0f2cfb2122a160be8ba7d3f58c1bdab7"
+    }
+  },
+  "cohorts": {
+    "33003": {
+      "n_test": 192,
+      "methods": {
+        "prefix": {
+          "classical_mse": 0.00040715210937141186,
+          "classical_rmse": 0.020178010540472316,
+          "classical_ci95": [
+            0.0003824914658308651,
+            0.0004331815393921207
+          ],
+          "dtami_mse": 0.08278320396172181,
+          "dtami_seed_mse": [
+            0.09025111765854323,
+            0.002206654956038957,
+            0.1434390514629411,
+            0.1360671087619968,
+            0.041952086969089024
+          ],
+          "paired_classical_minus_dtami": -0.0823760518523504,
+          "paired_ci95": [
+            -0.08666071998073833,
+            -0.0781286684921091
+          ],
+          "checkpoints": {
+            "2024": "6fe257a9f233088b7e62e4c4f4597aa88da9b58f41b0eddb985ca27d54c148dc",
+            "2025": "e2ffb96b105213533730c75e2d39464f9380f0ec4d53435a9978aacd00f1b3ce",
+            "2026": "71f28ade7a4fd254dac64be5fe526ec2ff9f6fdbc5ea559fd43bee928a6805dc",
+            "2027": "8249c9868ca44c23d848e6ff52013a4280e1424fafee0eddc41948fee5f93950",
+            "2028": "cdfddb4da2eca0cf1b45aa60a2d3b892a3ed29495acc6673c7f3899f6f756571"
+          },
+          "series_sha256": "3755bef657285a48a5f0ed2da5dbaa935db0f55295bf63f8e004b9555c052c45"
+        },
+        "two_sided": {
+          "classical_mse": 0.0003173602052384093,
+          "classical_rmse": 0.01781460651371254,
+          "classical_ci95": [
+            0.0002988558792490229,
+            0.00033621102157262406
+          ],
+          "dtami_mse": 0.026913214036413793,
+          "dtami_seed_mse": [
+            0.01908346195118517,
+            0.0026463119062091096,
+            0.07564036408418935,
+            0.012959241614300926,
+            0.024236690626184425
+          ],
+          "paired_classical_minus_dtami": -0.026595853831175385,
+          "paired_ci95": [
+            -0.02841425792585498,
+            -0.024816575100481474
+          ],
+          "checkpoints": {
+            "2024": "fd704f11989af4fa27e24a90c92a7034f02e9473ff3dc65c9ae45514a99c9f79",
+            "2025": "9f3549338e95f1d69a2023dde9d12decc5e464c76fcfa0090ed8d10524ff78b1",
+            "2026": "a2e3c789418f700328f2daf93774a4e9bb65d54e4c129a57827af165067dee83",
+            "2027": "f1b68041f6aa485bf1d969a94055b344a3d84496c54a485308a54a3e586e58a2",
+            "2028": "c279a60f6a029c654e8457564bc5c7a02d0116ea5633a3ab5633a1ca14156615"
+          },
+          "series_sha256": "123242e872f8ac61bde747b6796dac558cabd3cd3d778acbb4b480fc48fb9743"
+        }
+      }
+    },
+    "44004": {
+      "n_test": 192,
+      "methods": {
+        "prefix": {
+          "classical_mse": 0.00040210772366597054,
+          "classical_rmse": 0.020052623859883538,
+          "classical_ci95": [
+            0.00037777067001384474,
+            0.0004264861328099276
+          ],
+          "dtami_mse": 0.08069892748826119,
+          "dtami_seed_mse": [
+            0.0925613255105923,
+            0.002218813219203357,
+            0.13955125130756252,
+            0.13108574831280165,
+            0.03807749909114613
+          ],
+          "paired_classical_minus_dtami": -0.08029681976459523,
+          "paired_ci95": [
+            -0.08488199162510354,
+            -0.07573236803181754
+          ],
+          "checkpoints": {
+            "2024": "6fe257a9f233088b7e62e4c4f4597aa88da9b58f41b0eddb985ca27d54c148dc",
+            "2025": "e2ffb96b105213533730c75e2d39464f9380f0ec4d53435a9978aacd00f1b3ce",
+            "2026": "71f28ade7a4fd254dac64be5fe526ec2ff9f6fdbc5ea559fd43bee928a6805dc",
+            "2027": "8249c9868ca44c23d848e6ff52013a4280e1424fafee0eddc41948fee5f93950",
+            "2028": "cdfddb4da2eca0cf1b45aa60a2d3b892a3ed29495acc6673c7f3899f6f756571"
+          },
+          "series_sha256": "fbd8b852b7829d1498915dad0d8cd0556c8fdec6203882a4e62c44286898263f"
+        },
+        "two_sided": {
+          "classical_mse": 0.0003123434588572117,
+          "classical_rmse": 0.017673241322892972,
+          "classical_ci95": [
+            0.00029547151706351516,
+            0.0003293719871621498
+          ],
+          "dtami_mse": 0.02579126419866041,
+          "dtami_seed_mse": [
+            0.019226584625219093,
+            0.002519149936667519,
+            0.07270677142680189,
+            0.012239887013292901,
+            0.022263927991320636
+          ],
+          "paired_classical_minus_dtami": -0.025478920739803193,
+          "paired_ci95": [
+            -0.02750740533200146,
+            -0.02354779489659244
+          ],
+          "checkpoints": {
+            "2024": "fd704f11989af4fa27e24a90c92a7034f02e9473ff3dc65c9ae45514a99c9f79",
+            "2025": "9f3549338e95f1d69a2023dde9d12decc5e464c76fcfa0090ed8d10524ff78b1",
+            "2026": "a2e3c789418f700328f2daf93774a4e9bb65d54e4c129a57827af165067dee83",
+            "2027": "f1b68041f6aa485bf1d969a94055b344a3d84496c54a485308a54a3e586e58a2",
+            "2028": "c279a60f6a029c654e8457564bc5c7a02d0116ea5633a3ab5633a1ca14156615"
+          },
+          "series_sha256": "bd0b416fcf322ace5850e1211c8f726f7cf25174146f63f13efdbf6c527bda26"
+        }
+      }
+    }
+  }
+}

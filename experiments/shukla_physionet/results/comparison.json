@@ -1,0 +1,195 @@
+{
+  "reference": {
+    "publication": "Shukla and Marlin, ICLR 2022, Table 1, p. 8",
+    "url": "https://arxiv.org/pdf/2107.11350#page=8",
+    "pdf_sha256": "b7854910ce637825e6c5e1f071b1bd37047c616bb37d286fac920371c29b55ca",
+    "upstream": "https://github.com/reml-lab/hetvae/tree/78296e28f0daa592b4bfa63076d23fd6d75b1c9f",
+    "rows": [
+      {
+        "model": "Mean Imputation",
+        "nll": null,
+        "mae": {
+          "value": "0.7396",
+          "reported_spread": "0.0000"
+        },
+        "mse": {
+          "value": "1.1634",
+          "reported_spread": "0.0000"
+        }
+      },
+      {
+        "model": "Forward Imputation",
+        "nll": null,
+        "mae": {
+          "value": "0.4840",
+          "reported_spread": "0.0000"
+        },
+        "mse": {
+          "value": "0.9675",
+          "reported_spread": "0.0000"
+        }
+      },
+      {
+        "model": "Single-Task GP",
+        "nll": {
+          "value": "0.7875",
+          "reported_spread": "0.0005"
+        },
+        "mae": {
+          "value": "0.4075",
+          "reported_spread": "0.0001"
+        },
+        "mse": {
+          "value": "0.6110",
+          "reported_spread": "0.0003"
+        }
+      },
+      {
+        "model": "Multi-Task GP",
+        "nll": {
+          "value": "0.9250",
+          "reported_spread": "0.0040"
+        },
+        "mae": {
+          "value": "0.4178",
+          "reported_spread": "0.0007"
+        },
+        "mse": {
+          "value": "0.7381",
+          "reported_spread": "0.0051"
+        }
+      },
+      {
+        "model": "HVAE RNN",
+        "nll": {
+          "value": "1.5220",
+          "reported_spread": "0.0019"
+        },
+        "mae": {
+          "value": "0.7634",
+          "reported_spread": "0.0014"
+        },
+        "mse": {
+          "value": "1.2061",
+          "reported_spread": "0.0038"
+        }
+      },
+      {
+        "model": "HVAE RNN-ODE",
+        "nll": {
+          "value": "1.4946",
+          "reported_spread": "0.0025"
+        },
+        "mae": {
+          "value": "0.7372",
+          "reported_spread": "0.0026"
+        },
+        "mse": {
+          "value": "1.1545",
+          "reported_spread": "0.0058"
+        }
+      },
+      {
+        "model": "HVAE ODE-RNN-ODE",
+        "nll": {
+          "value": "1.2906",
+          "reported_spread": "0.0019"
+        },
+        "mae": {
+          "value": "0.5334",
+          "reported_spread": "0.0020"
+        },
+        "mse": {
+          "value": "0.7622",
+          "reported_spread": "0.0027"
+        }
+      },
+      {
+        "model": "HTVAE mTAN",
+        "nll": {
+          "value": "1.2426",
+          "reported_spread": "0.0028"
+        },
+        "mae": {
+          "value": "0.5056",
+          "reported_spread": "0.0004"
+        },
+        "mse": {
+          "value": "0.7167",
+          "reported_spread": "0.0016"
+        }
+      },
+      {
+        "model": "HeTVAE",
+        "nll": {
+          "value": "0.5542",
+          "reported_spread": "0.0209"
+        },
+        "mae": {
+          "value": "0.3911",
+          "reported_spread": "0.0004"
+        },
+        "mse": {
+          "value": "0.5778",
+          "reported_spread": "0.0020"
+        }
+      }
+    ]
+  },
+  "measured": {
+    "model": "DTAMI-C",
+    "nll": null,
+    "per_seed": [
+      {
+        "seed": 1,
+        "mae": 0.4013236544697462,
+        "mse": 0.5626987950166515,
+        "best_epoch": 300,
+        "signature": "8cd9d353b51d1da3e9bfdd046f16425479d218c25ee5148f8f3493c7f73aebbb",
+        "parameters": 35241
+      },
+      {
+        "seed": 2,
+        "mae": 0.40077219726307034,
+        "mse": 0.560277600091534,
+        "best_epoch": 267,
+        "signature": "8cd9d353b51d1da3e9bfdd046f16425479d218c25ee5148f8f3493c7f73aebbb",
+        "parameters": 35241
+      },
+      {
+        "seed": 3,
+        "mae": 0.4025553126849387,
+        "mse": 0.5720252199294286,
+        "best_epoch": 292,
+        "signature": "8cd9d353b51d1da3e9bfdd046f16425479d218c25ee5148f8f3493c7f73aebbb",
+        "parameters": 35241
+      },
+      {
+        "seed": 4,
+        "mae": 0.4008795380137042,
+        "mse": 0.5659927426566945,
+        "best_epoch": 283,
+        "signature": "8cd9d353b51d1da3e9bfdd046f16425479d218c25ee5148f8f3493c7f73aebbb",
+        "parameters": 35241
+      },
+      {
+        "seed": 5,
+        "mae": 0.4026118855354413,
+        "mse": 0.5646982824997565,
+        "best_epoch": 291,
+        "signature": "8cd9d353b51d1da3e9bfdd046f16425479d218c25ee5148f8f3493c7f73aebbb",
+        "parameters": 35241
+      }
+    ],
+    "test_count": 351694,
+    "test_support_sha256": "ba332bb446fab9e151c3f6855ea3ad1d600939e10ce021b54235f2b441511897",
+    "mse": {
+      "value": 0.565138528038813,
+      "sample_sd": 0.0044139251713297785
+    },
+    "mae": {
+      "value": 0.40162851759338014,
+      "sample_sd": 0.000896264204104455
+    }
+  }
+}

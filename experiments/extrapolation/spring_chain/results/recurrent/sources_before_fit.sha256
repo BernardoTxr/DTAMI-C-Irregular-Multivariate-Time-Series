@@ -1,0 +1,6 @@
+bff6022a315b9398686ed628513f5dcabe3033f3fcbc64f026e51a75323b5d56  recurrent.py
+3bbd8faa60583e627018bd090e629141cddab96c91f57293a6b4591c4476a309  recurrent_protocol.json
+cd75e0fe6a568d299bd364901c20825aaafdf092be5d6243b8daf943a4e79fca  data.py
+ca04428a85116be997583f64c5cf789d1c0e2c663052968a9134cf6d0c27d6d8  protocol.json
+863fec8391f6af83ffd97469f88b3a053b46ba0f1ea4c2a03b5b0cb8efda3bc6  ../../extrapolation/run.py
+eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0  ../../../models/DTAMI_C.py

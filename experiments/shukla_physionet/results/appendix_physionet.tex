@@ -1,0 +1,22 @@
+\section{PhysioNet interpolation by target position}
+\label{app:physionet-context}
+We grouped each withheld measurement by its timestamp relative to the visible timestamps in the same stay. An interior target has visible timestamps both before and after it. An observation in any channel provides context at its timestamp. A boundary target precedes the first visible timestamp or follows the last. Both groups use the same five fitted models and the fixed masks of Section~\ref{sec:interpolation}.
+
+\begin{table}[pos=!htbp]
+\centering\small
+\caption{PhysioNet test errors by available context. Each withheld scalar contributes once. Entries give the mean and sample standard deviation over five training seeds.}
+\label{tab:physionet-context}
+\begin{tabular}{lrrr}
+\toprule
+Visible timestamps & Scored measurements & MAE & MSE \\
+\midrule
+Both sides & 331,985 & 0.3935 $\pm$ 0.0009 & 0.5557 $\pm$ 0.0039 \\
+One side & 19,709 & 0.5386 $\pm$ 0.0020 & 0.7244 $\pm$ 0.0136 \\
+\midrule
+All targets & 351,694 & 0.4016 $\pm$ 0.0009 & 0.5651 $\pm$ 0.0044 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Interior targets account for 94.4\% of the scored measurements. The mean errors were higher at boundary targets (Table~\ref{tab:physionet-context}). The groups contain different measurements, so their error difference also reflects which targets fall near a boundary. The pooled scores reproduce the \dtami{} row in Table~\ref{tab:shukla-physionet}. The nine comparator rows in that table are the pooled scores reported by \citet{shukla2022hetvae}.
+\FloatBarrier

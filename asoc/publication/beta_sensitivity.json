@@ -1,0 +1,278 @@
+{
+  "model_provenance": {
+    "all_artifact_rows_verified": true,
+    "artifact_row_count": 20,
+    "betas": [
+      0.0,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "canonical_model": "DTAMI_C",
+    "datasets": [
+      "USHCN"
+    ],
+    "display_label": "DTAMI-C",
+    "evidence_id": "ushcn-beta-stability-recovery",
+    "model_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+    "run_count": 20,
+    "seeds": [
+      2024,
+      2025,
+      2026,
+      2027,
+      2028
+    ],
+    "source_role": "reliability_experiment_source",
+    "source_tree_sha256": "4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed"
+  },
+  "policy": {
+    "campaign": "reliability",
+    "diagnostics": {
+      "basis_orthogonality_error": "Frobenius norm of U^T U - I",
+      "normalized_composition_defect": "relative Frobenius defect of T(0.37)T(0.61) versus T(0.98)"
+    },
+    "estimator": "arithmetic mean, sample standard deviation, and Student-t 95% CI (singleton CI unavailable)",
+    "expected_betas": [
+      0.0,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "model": "DTAMI_C",
+    "optional_dataset": "HumanActivity is included only when every row carries a uniform frozen trigger record that strict aggregation freshly verified with outcome=run",
+    "reported_metrics": [
+      "MSE",
+      "MAE",
+      "basis_orthogonality_error",
+      "normalized_composition_defect"
+    ],
+    "required_datasets": [
+      "USHCN"
+    ],
+    "seed_policy": "each coefficient must use exactly the final DTAMI-C seed set for that dataset"
+  },
+  "rows": [
+    {
+      "MAE": {
+        "ci95_half_width": 0.016173556327126203,
+        "ci95_interval": [
+          0.2864163906581186,
+          0.31876350331237097
+        ],
+        "mean": 0.3025899469852448,
+        "n": 5,
+        "std": 0.01302779949040923
+      },
+      "MSE": {
+        "ci95_half_width": 0.007312922972862516,
+        "ci95_interval": [
+          0.1738634205873563,
+          0.18848926653308132
+        ],
+        "mean": 0.1811763435602188,
+        "n": 5,
+        "std": 0.005890559395367592
+      },
+      "basis_orthogonality_error": {
+        "ci95_half_width": 0.08038947961583791,
+        "ci95_interval": [
+          0.5995047054503853,
+          0.760283664682061
+        ],
+        "mean": 0.6798941850662231,
+        "n": 5,
+        "std": 0.06475372517897957
+      },
+      "beta": 0.0,
+      "campaign_config_sha256": "5e3ffefb5387d47646fc30c62eb138d48b67f9c8819f076d12d937c3f890871d",
+      "campaign_id": "20261029T073844557979Z",
+      "dataset": "USHCN",
+      "human_activity_trigger": null,
+      "n": 5,
+      "normalized_composition_defect": {
+        "ci95_half_width": 0.009398002741496492,
+        "ci95_interval": [
+          0.07222784924729593,
+          0.09102385473028891
+        ],
+        "mean": 0.08162585198879242,
+        "n": 5,
+        "std": 0.00757009113210214
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ]
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.012291010187182228,
+        "ci95_interval": [
+          0.2741152565021183,
+          0.29869727687648273
+        ],
+        "mean": 0.2864062666893005,
+        "n": 5,
+        "std": 0.009900408606153415
+      },
+      "MSE": {
+        "ci95_half_width": 0.003175155863463427,
+        "ci95_interval": [
+          0.17641459549933716,
+          0.182764907226264
+        ],
+        "mean": 0.1795897513628006,
+        "n": 5,
+        "std": 0.002557588022284317
+      },
+      "basis_orthogonality_error": {
+        "ci95_half_width": 0.010082823195057447,
+        "ci95_interval": [
+          -0.005236059863614376,
+          0.014929586526500518
+        ],
+        "mean": 0.004846763331443071,
+        "n": 5,
+        "std": 0.00812171400189484
+      },
+      "beta": 0.1,
+      "campaign_config_sha256": "0ac639f73635e9d408b5d221a2acbf87a4e4cbb49dde883fa777e8a42a531f0b",
+      "campaign_id": "20261029T082523681344Z",
+      "dataset": "USHCN",
+      "human_activity_trigger": null,
+      "n": 5,
+      "normalized_composition_defect": {
+        "ci95_half_width": 0.001144757921963444,
+        "ci95_interval": [
+          -0.0005805734666751027,
+          0.0017089423772517851
+        ],
+        "mean": 0.0005641844552883412,
+        "n": 5,
+        "std": 0.00092210249686299
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ]
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.0033850176140567253,
+        "ci95_interval": [
+          0.2950127737715939,
+          0.3017828089997074
+        ],
+        "mean": 0.29839779138565065,
+        "n": 5,
+        "std": 0.002726631660686234
+      },
+      "MSE": {
+        "ci95_half_width": 0.005729192029390739,
+        "ci95_interval": [
+          0.18145375894412,
+          0.19291214300290146
+        ],
+        "mean": 0.18718295097351073,
+        "n": 5,
+        "std": 0.0046148641332376325
+      },
+      "basis_orthogonality_error": {
+        "ci95_half_width": 1.7156069247591527e-05,
+        "ci95_interval": [
+          0.0003742865097368329,
+          0.000408598648232016
+        ],
+        "mean": 0.00039144257898442446,
+        "n": 5,
+        "std": 1.3819213639880522e-05
+      },
+      "beta": 0.5,
+      "campaign_config_sha256": "43a153ddd6c26d8490b1de7108b161c27f2d6fc00caceb347659c194d104df6d",
+      "campaign_id": "20261029T092919832612Z",
+      "dataset": "USHCN",
+      "human_activity_trigger": null,
+      "n": 5,
+      "normalized_composition_defect": {
+        "ci95_half_width": 2.3009058851474205e-06,
+        "ci95_interval": [
+          4.64441182201537e-05,
+          5.1045929990448545e-05
+        ],
+        "mean": 4.8745024105301124e-05,
+        "n": 5,
+        "std": 1.8533796718368001e-06
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ]
+    },
+    {
+      "MAE": {
+        "ci95_half_width": 0.007543117439310392,
+        "ci95_interval": [
+          0.29232507880969777,
+          0.3074113136883186
+        ],
+        "mean": 0.2998681962490082,
+        "n": 5,
+        "std": 0.0060759810362255706
+      },
+      "MSE": {
+        "ci95_half_width": 0.004893500542431066,
+        "ci95_interval": [
+          0.18055076804182033,
+          0.19033776912668246
+        ],
+        "mean": 0.1854442685842514,
+        "n": 5,
+        "std": 0.003941714647265115
+      },
+      "basis_orthogonality_error": {
+        "ci95_half_width": 0.0008283846289491169,
+        "ci95_interval": [
+          0.00031816953214687483,
+          0.0019749387900451086
+        ],
+        "mean": 0.0011465541610959917,
+        "n": 5,
+        "std": 0.0006672638119042384
+      },
+      "beta": 1.0,
+      "campaign_config_sha256": "47f7229c42894921b92bef990ea1805a58754a6d07fbc36139a19d40f51a6290",
+      "campaign_id": "20261029T104313145630Z",
+      "dataset": "USHCN",
+      "human_activity_trigger": null,
+      "n": 5,
+      "normalized_composition_defect": {
+        "ci95_half_width": 0.00010044392764735231,
+        "ci95_interval": [
+          3.720326495772033e-05,
+          0.00023809112025242494
+        ],
+        "mean": 0.00013764719260507264,
+        "n": 5,
+        "std": 8.090758290581784e-05
+      },
+      "seeds": [
+        2024,
+        2025,
+        2026,
+        2027,
+        2028
+      ]
+    }
+  ],
+  "schema_version": 2
+}

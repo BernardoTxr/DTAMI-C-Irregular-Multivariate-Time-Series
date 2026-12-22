@@ -1,0 +1,204 @@
+{
+  "artifact": "DTAMI-C ASOC reproducibility artifact",
+  "paper_title": "DTAMI-C: A Lightweight Spectral Recurrent Model for Irregular Multivariate Time Series",
+  "model": {
+    "display_name": "DTAMI-C",
+    "expansion": "Decoupled Time Advancement and Measurement Ingestion with Complex modes",
+    "pyomnits_identifier": "DTAMI_C",
+    "config_prefix": "dtami_c_"
+  },
+  "upstream": {
+    "repository": "https://github.com/Ladbaby/PyOmniTS.git",
+    "commit": "47d8a2ff774ee12ccae451b3f11c5e778dca3902",
+    "license": "MIT"
+  },
+  "snapshot_scope": {
+    "policy": "focused derivative; unrelated PyOmniTS model families and launch scripts removed",
+    "retained_models": [
+      "APN",
+      "DTAMI_C",
+      "DTAMI_C_Interpolation",
+      "GRU_D",
+      "HyperIMTS",
+      "LastObservation",
+      "Latent_ODE",
+      "Warpformer",
+      "mTAN",
+      "tPatchGNN"
+    ],
+    "retained_layer_families": [
+      "Latent_ODE",
+      "Warpformer",
+      "mTAN"
+    ],
+    "retained_datasets": [
+      "P12",
+      "HumanActivity",
+      "USHCN"
+    ],
+    "pruning_record": "docs/PRUNING.md"
+  },
+  "licensing": {
+    "project_code": "MIT",
+    "root_license": "LICENSE",
+    "third_party_attributions": "NOTICE",
+    "third_party_license_directory": "licenses",
+    "third_party_components": [
+      {
+        "name": "PyPOTS-derived GRU-D code",
+        "paths": [
+          "models/GRU_D.py"
+        ],
+        "source_repository": "https://github.com/WenjieDu/PyPOTS",
+        "source_revision": "not-recorded-by-upstream-snapshot",
+        "license": "BSD-3-Clause",
+        "license_file": "licenses/BSD-3-Clause-PyPOTS.txt",
+        "modifications": "Adapted and vendored through PyOmniTS; the file-level BSD marker is retained."
+      }
+    ]
+  },
+  "retained_source_attributions": [
+    {
+      "model": "APN",
+      "source_repository": "https://github.com/decisionintelligence/APN",
+      "paper": "AAAI 2026 Oral"
+    },
+    {
+      "model": "tPatchGNN",
+      "source_repository": "https://github.com/usail-hkust/t-PatchGNN",
+      "paper": "ICML 2024"
+    },
+    {
+      "model": "HyperIMTS",
+      "source_repository": "https://github.com/Ladbaby/PyOmniTS",
+      "paper": "ICML 2025"
+    },
+    {
+      "model": "Warpformer",
+      "source_repository": "https://github.com/imJiawen/Warpformer",
+      "paper": "KDD 2023"
+    },
+    {
+      "model": "mTAN",
+      "source_repository": "https://github.com/reml-lab/mTAN",
+      "paper": "ICLR 2021"
+    },
+    {
+      "model": "Latent_ODE",
+      "source_repository": "https://github.com/YuliaRubanova/latent_ode",
+      "paper": "NeurIPS 2019"
+    }
+  ],
+  "submission_snapshot": {
+    "status": "development",
+    "tag": null,
+    "commit": null
+  },
+  "release_history": {
+    "policy": "fresh-snapshot",
+    "destination_repository": "https://github.com/BernardoTxr/DTAMI-C-Irregular-Multivariate-Time-Series",
+    "inherits_upstream_git_history": false
+  },
+  "manuscript_experiments": [
+    {
+      "section": "4.1",
+      "study": "Signal recovery",
+      "artifacts": [
+        "experiments/signal_recovery/signed_latent/results/summary.json"
+      ]
+    },
+    {
+      "section": "4.2",
+      "study": "Effect of basis regularization on USHCN",
+      "artifacts": [
+        "asoc/current_ushcn_results/beta.tex"
+      ]
+    },
+    {
+      "section": "4.3",
+      "study": "USHCN forecasting with PyOmniTS",
+      "artifacts": [
+        "asoc/current_ushcn_results/forecasting.json",
+        "experiments/ushcn_efficiency/summary.json"
+      ]
+    },
+    {
+      "section": "4.4",
+      "study": "Human Activity forecasting with PyOmniTS",
+      "artifacts": [
+        "experiments/human_activity_forecasting/summary.json"
+      ]
+    },
+    {
+      "section": "4.5",
+      "study": "PhysioNet interpolation under the HeTVAE protocol",
+      "artifacts": [
+        "experiments/shukla_physionet/results/comparison.json"
+      ]
+    },
+    {
+      "section": "A",
+      "study": "Parameter counts and forecasting width study",
+      "artifacts": [
+        "scripts/asoc/audit_model_size.py",
+        "experiments/forecast_width/results.json"
+      ]
+    },
+    {
+      "section": "B",
+      "study": "Per-seed mode recovery and USHCN regularization",
+      "artifacts": [
+        "experiments/signal_recovery/signed_latent/results/appendix_recovery.tex"
+      ]
+    },
+    {
+      "section": "C",
+      "study": "PhysioNet interpolation by target position",
+      "artifacts": [
+        "experiments/shukla_physionet/results/by_target_position.json"
+      ]
+    },
+    {
+      "section": "D",
+      "study": "Real-data evaluation protocols",
+      "artifacts": [
+        "experiments/ushcn_efficiency/README.md",
+        "experiments/human_activity_forecasting/README.md",
+        "experiments/shukla_physionet/README.md"
+      ]
+    }
+  ],
+  "controlled_experiment": {
+    "protocol_id": "dtami-c-controlled-v1",
+    "frozen_results": "experiments/controlled/results/frozen",
+    "status": "frozen-evidence-verified"
+  },
+  "campaign": {
+    "preflight_cells": 27,
+    "main_cells": 123,
+    "required_ushcn_beta_cells": 20,
+    "minimum_publication_cells": 143,
+    "optional_human_activity_beta_cells": 20,
+    "seeds": [
+      2024,
+      2025,
+      2026,
+      2027,
+      2028
+    ]
+  },
+  "dashboard": {
+    "server": "asoc/run_dashboard.py",
+    "launcher": "scripts/asoc/run_dashboard.sh",
+    "workflow_status": "storage/asoc_campaign_status.json"
+  },
+  "dtami_c": {
+    "main_beta": 0.5,
+    "beta_sweep": [
+      0.0,
+      0.1,
+      0.5,
+      1.0
+    ]
+  }
+}

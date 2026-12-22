@@ -1,0 +1,44 @@
+{
+  "scope": "Parseval-coefficient sensitivity on the controlled task",
+  "seeds": [2024, 2025, 2026],
+  "quick": false,
+  "rows": [
+    {
+      "beta": 0.0,
+      "runs": 3,
+      "mse_mean": 0.011885081479946774,
+      "mse_std": 0.00024297098322069465,
+      "orthogonality_error_mean": 0.8709622224171957,
+      "orthogonality_error_std": 0.1126561636618688,
+      "source": "beta_0.json"
+    },
+    {
+      "beta": 0.1,
+      "runs": 3,
+      "mse_mean": 0.011715921736322342,
+      "mse_std": 0.00008683897520049348,
+      "orthogonality_error_mean": 0.011726263289650282,
+      "orthogonality_error_std": 0.0015840172640824409,
+      "source": "beta_0p1.json"
+    },
+    {
+      "beta": 0.5,
+      "runs": 3,
+      "mse_mean": 0.011728342971764505,
+      "mse_std": 0.00011842607904406096,
+      "orthogonality_error_mean": 0.00003064181873924099,
+      "orthogonality_error_std": 0.00000995168032518324,
+      "source": "first three DTAMI-C runs in main_results.json"
+    },
+    {
+      "beta": 1.0,
+      "runs": 3,
+      "mse_mean": 0.011811941264507672,
+      "mse_std": 0.00007133791093595416,
+      "orthogonality_error_mean": 0.03030153053502242,
+      "orthogonality_error_std": 0.0010571381387122548,
+      "source": "beta_1.json"
+    }
+  ]
+}
+

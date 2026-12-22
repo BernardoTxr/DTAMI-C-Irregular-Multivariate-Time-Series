@@ -1,0 +1,23 @@
+# Code from: https://github.com/Ladbaby/PyOmniTS
+import unittest
+
+from data.data_provider.datasets.USHCN import Data
+from utils.configs import get_configs
+
+
+class TestUSHCN(unittest.TestCase):
+
+    def test_dataset(self):
+        configs = get_configs(args=[
+            "--dataset_name", "USHCN",
+            "--dataset_root_path", "storage/datasets/USHCN",
+            "--seq_len", "150",
+            "--pred_len", "3",
+            "--collate_fn", "collate_fn",
+        ])
+
+        ds = Data(configs)
+        self.assertGreater(len(ds), 0)
+
+        batch_dict = ds[0]
+        self.assertEqual(len(batch_dict["x"].shape), 2)

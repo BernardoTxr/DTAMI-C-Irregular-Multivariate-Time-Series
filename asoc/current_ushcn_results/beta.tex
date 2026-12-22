@@ -1,0 +1,19 @@
+% DTAMI-C model SHA-256: eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0
+% Experiment source tree SHA-256: 4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed
+\begin{table}[pos=!hb]
+\centering
+\small
+\caption{Effect of the Parseval coefficient $\beta$ on USHCN forecasting error and time advancement. Each cell gives the mean $\pm$ sample SD over five seeds, with the two-sided 95\% Student-$t$ confidence interval below. Both structural errors are multiplied by $10^3$ for display. Bold and underlined means indicate the lowest and second-lowest values in each metric column, respectively.}
+\label{tab:ushcn-current-beta}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\toprule
+$\beta$ & MSE & MAE & Basis error & Composition defect \\
+\midrule
+0.0 & \shortstack[r]{$\underline{0.1812} \pm 0.0059$\\$[0.1739, 0.1885]$} & \shortstack[r]{$0.3026 \pm 0.0130$\\$[0.2864, 0.3188]$} & \shortstack[r]{$680 \pm 64.8$\\$[600, 760]$} & \shortstack[r]{$81.6 \pm 7.57$\\$[72.2, 91]$} \\[3pt]
+0.1 & \shortstack[r]{$\mathbf{0.1796} \pm 0.0026$\\$[0.1764, 0.1828]$} & \shortstack[r]{$\mathbf{0.2864} \pm 0.0099$\\$[0.2741, 0.2987]$} & \shortstack[r]{$4.85 \pm 8.12$\\$[-5.24, 14.9]$} & \shortstack[r]{$0.564 \pm 0.922$\\$[-0.581, 1.71]$} \\[3pt]
+0.5 & \shortstack[r]{$0.1872 \pm 0.0046$\\$[0.1815, 0.1929]$} & \shortstack[r]{$\underline{0.2984} \pm 0.0027$\\$[0.2950, 0.3018]$} & \shortstack[r]{$\mathbf{0.391} \pm 0.0138$\\$[0.374, 0.409]$} & \shortstack[r]{$\mathbf{0.0487} \pm 0.00185$\\$[0.0464, 0.051]$} \\[3pt]
+1.0 & \shortstack[r]{$0.1854 \pm 0.0039$\\$[0.1806, 0.1903]$} & \shortstack[r]{$0.2999 \pm 0.0061$\\$[0.2923, 0.3074]$} & \shortstack[r]{$\underline{1.15} \pm 0.667$\\$[0.318, 1.97]$} & \shortstack[r]{$\underline{0.138} \pm 0.0809$\\$[0.0372, 0.238]$} \\[3pt]
+\bottomrule
+\end{tabular}
+\end{table}

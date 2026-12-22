@@ -1,0 +1,10 @@
+{
+  "modes":3, "frequency_bounds_cycles":[0.07,6.0], "decay_bounds":[0.0,3.0],
+  "greedy_grid_size":137, "grid_series":64, "grid_decay":0.3,
+  "min_grid_frequency_distance":0.12, "starting_perturbation_count":2,
+  "perturbation_frequency_radius":0.18, "perturbation_decay_radius":0.22, "perturbation_seed":39019,
+  "inference":"Float64 least squares for six sine/cosine coefficients per channel, per trajectory on permitted visible samples. No offset; no supplied amplitudes, phases or channel mixing.",
+  "fit":"Separate train-only profile least-squares fits for prefixes alone and prefix+suffix. Three frequencies and nonnegative damping rates share across 384 training trajectories and three channels. Greedy frequency grid followed by bounded L-BFGS-B variable projection, analytic gradient; choose among 3 starts by training residual. No validation labels, test labels or generator parameters used for fitting.",
+  "evaluations":"Test on the fixed 192 series and same eight query times. Report clean MSE, sorted one-to-one frequency/decay absolute errors and a 5000-resample series-paired 95% percentile bootstrap for classical minus current DTAMI-C seed-mean per-series MSE (conditional on fitted models). Repeat spectral fits on five nonoverlapping training subsets formed by index modulo five as a descriptive stability check.",
+  "bootstrap_seed":17137, "bootstrap_draws":5000
+}

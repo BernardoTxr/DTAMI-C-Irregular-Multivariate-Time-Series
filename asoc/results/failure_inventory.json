@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "ready_for_publication": true,
+  "blocking_count": 0,
+  "issue_count": 7,
+  "counts_by_code": {
+    "missing_metric": 7
+  },
+  "issues": [
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "HumanActivity",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "campaign": "preflight",
+      "seed": 2024,
+      "config_path": "HumanActivity/HumanActivity/DTAMI_C/DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/3000_300/2026_1027_1931/iter0/configs.yaml",
+      "run_status": "failed"
+    },
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "HumanActivity",
+      "model": "Latent_ODE",
+      "model_id": "Latent_ODE_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "campaign": "preflight",
+      "seed": 2024,
+      "config_path": "HumanActivity/HumanActivity/Latent_ODE/Latent_ODE_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/3000_300/2026_1027_1929/iter0/configs.yaml",
+      "run_status": "failed"
+    },
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "HumanActivity",
+      "model": "Warpformer",
+      "model_id": "Warpformer_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "campaign": "preflight",
+      "seed": 2024,
+      "config_path": "HumanActivity/HumanActivity/Warpformer/Warpformer_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/3000_300/2026_1027_1922/iter0/configs.yaml",
+      "run_status": "failed"
+    },
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "P12",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "campaign": "preflight",
+      "seed": 2024,
+      "config_path": "P12/P12/DTAMI_C/DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/36_3/2026_1027_1931/iter0/configs.yaml",
+      "run_status": "failed"
+    },
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "P12",
+      "model": "Latent_ODE",
+      "model_id": "Latent_ODE_asoc_final_20261028T063208915882Z_seed2024",
+      "campaign": "superseded",
+      "seed": 2024,
+      "config_path": "P12/P12/Latent_ODE/Latent_ODE_asoc_final_20261028T063208915882Z_seed2024/36_3/2026_1028_0742/iter0/configs.yaml",
+      "run_status": "failed"
+    },
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "USHCN",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_final_reliability_beta_0_20261029T045719885204Z_seed2025",
+      "campaign": "superseded",
+      "seed": 2025,
+      "config_path": "USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0_20261029T045719885204Z_seed2025/150_3/2026_1029_0202/iter0/configs.yaml",
+      "run_status": "failed"
+    },
+    {
+      "scope": "run",
+      "code": "missing_metric",
+      "blocking": false,
+      "message": "Run artifact did not pass metric/checkpoint validation.",
+      "dataset": "USHCN",
+      "model": "DTAMI_C",
+      "model_id": "DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024",
+      "campaign": "preflight",
+      "seed": 2024,
+      "config_path": "USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_fixed_panel_preflight_20261027T221852263498Z_seed2024/150_3/2026_1027_1931/iter0/configs.yaml",
+      "run_status": "failed"
+    }
+  ]
+}

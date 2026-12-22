@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use DTAMI-C, cite the accompanying manuscript. Cite the software record when referring to the implementation."
+title: "DTAMI-C: Software for irregular multivariate time series forecasting and interpolation"
+type: software
+authors:
+  - family-names: Teixeira
+    given-names: Bernardo
+    orcid: "https://orcid.org/0009-0005-2975-6594"
+  - family-names: Barros
+    given-names: Marcel
+    orcid: "https://orcid.org/0000-0002-0759-2497"
+  - family-names: Gomi
+    given-names: Edson
+    orcid: "https://orcid.org/0000-0003-1267-9519"
+  - family-names: Tannuri
+    given-names: Eduardo
+    orcid: "https://orcid.org/0000-0001-7040-413X"
+  - family-names: Siqueira
+    given-names: "Fábio Levy"
+    orcid: "https://orcid.org/0000-0002-7550-2000"
+  - family-names: Costa
+    given-names: "Anna Helena Reali"
+    orcid: "https://orcid.org/0000-0001-7309-4528"
+repository-code: "https://github.com/BernardoTxr/DTAMI-C-Irregular-Multivariate-Time-Series"
+keywords:
+  - irregular multivariate time series
+  - complex-spectral models
+  - continuous-time models
+  - reproducibility artifact
+abstract: >-
+  DTAMI-C separates measurement ingestion from continuous-time latent
+  evolution: a recurrent update incorporates observations, while learned
+  complex-conjugate modes advance the state analytically across irregular
+  time gaps.
+preferred-citation:
+  type: unpublished
+  status: in-preparation
+  title: "DTAMI-C: A Lightweight Spectral Recurrent Model for Irregular Multivariate Time Series"
+  authors:
+    - family-names: Teixeira
+      given-names: Bernardo
+      orcid: "https://orcid.org/0009-0005-2975-6594"
+    - family-names: Barros
+      given-names: Marcel
+      orcid: "https://orcid.org/0000-0002-0759-2497"
+    - family-names: Gomi
+      given-names: Edson
+      orcid: "https://orcid.org/0000-0003-1267-9519"
+    - family-names: Tannuri
+      given-names: Eduardo
+      orcid: "https://orcid.org/0000-0001-7040-413X"
+    - family-names: Siqueira
+      given-names: "Fábio Levy"
+      orcid: "https://orcid.org/0000-0002-7550-2000"
+    - family-names: Costa
+      given-names: "Anna Helena Reali"
+      orcid: "https://orcid.org/0000-0001-7309-4528"
+  year: 2026
+  notes: Manuscript in preparation.

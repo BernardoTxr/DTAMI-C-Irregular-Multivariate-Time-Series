@@ -1,0 +1,660 @@
+{
+  "seeds": [
+    2024,
+    2025,
+    2026
+  ],
+  "n_train": 384,
+  "n_validation": 96,
+  "n_test": 192,
+  "tolerance": 0.125,
+  "sources": {
+    "generator_and_model": {
+      "experiments/signal_recovery/spectrum_shift/experiment.py": "e20c05e504dd4d3d2e3ba3b7937b67183266799eba0835227367ef21b1c4f1aa",
+      "experiments/signal_recovery/spectrum_shift/protocol.json": "7044d32303aeefc7cb3b05d5f4b34ee3e0a78d9dac01d3358e181f7a7ed0cff4",
+      "experiments/signal_recovery/run.py": "c21d9ba97b6fe858030c556a1de71ca39231152036609f2045ce4515171af399",
+      "experiments/signal_recovery/protocol.json": "34c80f06e2bd2ee1d6f9c46eda5dde24e323538acaa29e34e760338eb821dffd",
+      "experiments/signal_recovery/two_sided/fit.py": "301de5daac58fae98088c77599c468a44d86cebb716cb64de16b731ed004f53a",
+      "experiments/signal_recovery/two_sided/protocol.json": "65c033d7cd05d43b70149b697cd589384526cd34a6bbece3549f01087ff2d2b7",
+      "experiments/signal_recovery/validation_patience/engine.py": "97bd63dbccdd9b948526076e4bcc23b8c994a93ad91792d49fc63d9a399d2c11",
+      "models/DTAMI_C.py": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+      "loss_fns/MSE.py": "4bbb59a675774e7343901e929c7bf19a1e6e57bdbeefca810c3f216a0170fda9"
+    },
+    "experiment": {
+      "spectrum_shift/experiment.py": "e20c05e504dd4d3d2e3ba3b7937b67183266799eba0835227367ef21b1c4f1aa",
+      "spectrum_shift/protocol.json": "7044d32303aeefc7cb3b05d5f4b34ee3e0a78d9dac01d3358e181f7a7ed0cff4",
+      "frequency_initialization/run_initialization.py": "0db85c21403002ff8cb94ea415f2f87bdf903add205eafcf3383347a97195d00",
+      "validation_patience/engine.py": "97bd63dbccdd9b948526076e4bcc23b8c994a93ad91792d49fc63d9a399d2c11"
+    },
+    "this_protocol": "c5f1aa830e9515051ac1c8572b8d5ae7a471f5db4136e8a11870acebfbbd146d",
+    "driver": "e079279f70265b68af0223d9dd7e78440cb5d929d670ae42de71ce850ab71568"
+  },
+  "center_artifacts": {
+    "A": "9051696a5af87b668e26d076afb2ee37bb2b62b5542b53f813020a8edce5d99d",
+    "B": "dcd7e42dc9a4bbb6891ddad63f3ed50e070f80d2743b31191c6210cf067914f7"
+  },
+  "corpora": {
+    "A": {
+      "corpus": "A",
+      "truth": [
+        1.721123114760203,
+        2.6837472530721653,
+        3.6632057720956026
+      ],
+      "training_frequency_centers": [
+        1.7210622041832946,
+        2.6840586477435844,
+        3.6634182865765053
+      ],
+      "split_seeds": {
+        "train": 410011,
+        "validation": 410022,
+        "test": 410033
+      },
+      "records": [
+        {
+          "seed": 2024,
+          "initial": {
+            "theta_rad_by_mode": [
+              10.852356910705566,
+              17.430418014526367,
+              19.982006072998047
+            ],
+            "frequency_by_mode": [
+              1.7272062465362816,
+              2.774137187169891,
+              3.1802350394099115
+            ],
+            "decay_by_mode": [
+              0.1831955760717392,
+              1.2448740005493164,
+              0.08156678825616837
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              1.7272062465362816,
+              2.774137187169891,
+              3.1802350394099115
+            ],
+            "decay": [
+              0.1831955760717392,
+              1.2448740005493164,
+              0.08156678825616837
+            ],
+            "frequency_absolute_error": [
+              0.006083131776078554,
+              0.09038993409772589,
+              0.48297073268569113
+            ],
+            "frequency_mae": 0.1931479328531652,
+            "decay_mae": 0.49883426278829573,
+            "all_within_tolerance": false
+          },
+          "trained": {
+            "theta_rad_by_mode": [
+              10.829883575439453,
+              16.538864135742188,
+              20.18541717529297
+            ],
+            "frequency_by_mode": [
+              1.7236295041409182,
+              2.6322419803286365,
+              3.2126089218199194
+            ],
+            "decay_by_mode": [
+              -0.3394864499568939,
+              0.4068441092967987,
+              -2.0341238975524902
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              1.7236295041409182,
+              2.6322419803286365,
+              3.2126089218199194
+            ],
+            "decay": [
+              -0.3394864499568939,
+              0.4068441092967987,
+              -2.0341238975524902
+            ],
+            "frequency_absolute_error": [
+              0.002506389380715124,
+              0.051505272743528785,
+              0.4505968502756832
+            ],
+            "frequency_mae": 0.16820283746664236,
+            "decay_mae": 1.1055887460708618,
+            "all_within_tolerance": false
+          },
+          "selected_epoch": 206,
+          "stopped_epoch": 206,
+          "clean_gap_mse": 0.002178057965592456,
+          "linear_gap_mse": 0.41216866390563034,
+          "context_swaps": {
+            "left": 0.34202390909194946,
+            "right": 0.2586404085159302
+          },
+          "checkpoint_sha256": "f6fe35c079877b4c36c5d1893bf2708faf242e0277602adde738ca9584ad77c1",
+          "holdout_archive_sha256": "cf929edf79c24b5b27c7210631b0133abfaac607198ae7e502ff599b47dc6aaf",
+          "perturbed_hidden_values_and_masks_exact": true
+        },
+        {
+          "seed": 2025,
+          "initial": {
+            "theta_rad_by_mode": [
+              10.462738990783691,
+              18.731264114379883,
+              24.704090118408203
+            ],
+            "frequency_by_mode": [
+              1.665196628663533,
+              2.9811732741633916,
+              3.9317780569323117
+            ],
+            "decay_by_mode": [
+              0.8016319870948792,
+              0.10007676482200623,
+              1.9310355186462402
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              1.665196628663533,
+              2.9811732741633916,
+              3.9317780569323117
+            ],
+            "decay": [
+              0.8016319870948792,
+              0.10007676482200623,
+              1.9310355186462402
+            ],
+            "frequency_absolute_error": [
+              0.05592648609667017,
+              0.2974260210912263,
+              0.26857228483670914
+            ],
+            "frequency_mae": 0.20730826400820188,
+            "decay_mae": 0.7275302469730377,
+            "all_within_tolerance": false
+          },
+          "trained": {
+            "theta_rad_by_mode": [
+              11.1315279006958,
+              17.38445472717285,
+              23.41826057434082
+            ],
+            "frequency_by_mode": [
+              1.7716376895610855,
+              2.766821902786826,
+              3.7271319290203895
+            ],
+            "decay_by_mode": [
+              -0.13797207176685333,
+              -0.6952505111694336,
+              -0.2466118484735489
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              1.7716376895610855,
+              2.766821902786826,
+              3.7271319290203895
+            ],
+            "decay": [
+              -0.13797207176685333,
+              -0.6952505111694336,
+              -0.2466118484735489
+            ],
+            "frequency_absolute_error": [
+              0.050514574800882395,
+              0.08307464971466061,
+              0.06392615692478687
+            ],
+            "frequency_mae": 0.06583846048010995,
+            "decay_mae": 0.8099448104699453,
+            "all_within_tolerance": true
+          },
+          "selected_epoch": 200,
+          "stopped_epoch": 201,
+          "clean_gap_mse": 0.001296032627119981,
+          "linear_gap_mse": 0.41216866390563034,
+          "context_swaps": {
+            "left": 0.32215091586112976,
+            "right": 0.2407378852367401
+          },
+          "checkpoint_sha256": "ff7f449f1a5a1cd9daeba52b8c26862a54969192f4bc909478efdccc1e65d025",
+          "holdout_archive_sha256": "ec56ba5225a60f8251cd91e733af7b3715bd564b115b2e4884e37a7026bfbb03",
+          "perturbed_hidden_values_and_masks_exact": true
+        },
+        {
+          "seed": 2026,
+          "initial": {
+            "theta_rad_by_mode": [
+              12.21641731262207,
+              19.784164428710938,
+              22.0694580078125
+            ],
+            "frequency_by_mode": [
+              1.9443032021772106,
+              3.1487475637721896,
+              3.5124633333023723
+            ],
+            "decay_by_mode": [
+              1.308998703956604,
+              0.2539523243904114,
+              0.7502457499504089
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              1.9443032021772106,
+              3.1487475637721896,
+              3.5124633333023723
+            ],
+            "decay": [
+              1.308998703956604,
+              0.2539523243904114,
+              0.7502457499504089
+            ],
+            "frequency_absolute_error": [
+              0.22318008741700757,
+              0.46500031070002423,
+              0.15074243879323035
+            ],
+            "frequency_mae": 0.27964094563675407,
+            "decay_mae": 0.45176404317220054,
+            "all_within_tolerance": false
+          },
+          "trained": {
+            "theta_rad_by_mode": [
+              11.204948425292969,
+              18.03795051574707,
+              22.725135803222656
+            ],
+            "frequency_by_mode": [
+              1.7833229289751247,
+              2.870828987828149,
+              3.6168176955174953
+            ],
+            "decay_by_mode": [
+              -0.05466621369123459,
+              -0.6229773163795471,
+              -0.6225200891494751
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              1.7833229289751247,
+              2.870828987828149,
+              3.6168176955174953
+            ],
+            "decay": [
+              -0.05466621369123459,
+              -0.6229773163795471,
+              -0.6225200891494751
+            ],
+            "frequency_absolute_error": [
+              0.0621998142149216,
+              0.18708173475598366,
+              0.046388076578107285
+            ],
+            "frequency_mae": 0.09855654184967085,
+            "decay_mae": 0.8833878730734188,
+            "all_within_tolerance": false
+          },
+          "selected_epoch": 200,
+          "stopped_epoch": 200,
+          "clean_gap_mse": 0.001097918256863903,
+          "linear_gap_mse": 0.41216866390563034,
+          "context_swaps": {
+            "left": 0.32935917377471924,
+            "right": 0.2405242919921875
+          },
+          "checkpoint_sha256": "f7db63d99b8f642cc134b9072ea275eb81e1cb2ea1d3ba1c3999c326376bccdf",
+          "holdout_archive_sha256": "9083e5ffe6e64bd13f16b7de5f8a3d6a1d0b703815a59f54a96d439bde7e7d2a",
+          "perturbed_hidden_values_and_masks_exact": true
+        }
+      ],
+      "mse_mean": 0.0015240029498587802,
+      "mse_sd": 0.0005750246069780623,
+      "linear_mse": 0.41216866390563034,
+      "initial_frequency_mae_mean": 0.22669904749937372,
+      "initial_frequency_mae_sd": 0.04639247976123548,
+      "initial_all_three_pass_count": 0,
+      "trained_frequency_mae_mean": 0.11086594659880772,
+      "trained_frequency_mae_sd": 0.05228056525056692,
+      "trained_all_three_pass_count": 1
+    },
+    "B": {
+      "corpus": "B",
+      "truth": [
+        0.7482292131316368,
+        1.5115296675315602,
+        3.92027630740767
+      ],
+      "training_frequency_centers": [
+        0.7483647877749631,
+        1.5111524790405055,
+        3.9204523751400773
+      ],
+      "split_seeds": {
+        "train": 520011,
+        "validation": 520022,
+        "test": 520033
+      },
+      "records": [
+        {
+          "seed": 2024,
+          "initial": {
+            "theta_rad_by_mode": [
+              4.740718364715576,
+              10.060831069946289,
+              21.59699821472168
+            ],
+            "frequency_by_mode": [
+              0.7545087615510107,
+              1.6012309963944742,
+              3.437269021819794
+            ],
+            "decay_by_mode": [
+              0.1831955760717392,
+              1.2448740005493164,
+              0.08156678825616837
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              0.7545087615510107,
+              1.6012309963944742,
+              3.437269021819794
+            ],
+            "decay": [
+              0.1831955760717392,
+              1.2448740005493164,
+              0.08156678825616837
+            ],
+            "frequency_absolute_error": [
+              0.006279548419373837,
+              0.08970132886291404,
+              0.48300728558787576
+            ],
+            "frequency_mae": 0.19299605429005454,
+            "decay_mae": 0.49883426278829573,
+            "all_within_tolerance": false
+          },
+          "trained": {
+            "theta_rad_by_mode": [
+              2.9139976501464844,
+              9.085063934326172,
+              23.761775970458984
+            ],
+            "frequency_by_mode": [
+              0.4637771301789805,
+              1.4459328334539128,
+              3.781804102340766
+            ],
+            "decay_by_mode": [
+              -1.4927849769592285,
+              -0.4484321177005768,
+              -0.9336472153663635
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              0.4637771301789805,
+              1.4459328334539128,
+              3.781804102340766
+            ],
+            "decay": [
+              -1.4927849769592285,
+              -0.4484321177005768,
+              -0.9336472153663635
+            ],
+            "frequency_absolute_error": [
+              0.28445208295265634,
+              0.06559683407764738,
+              0.13847220506690405
+            ],
+            "frequency_mae": 0.1628403740324026,
+            "decay_mae": 1.4082881033420562,
+            "all_within_tolerance": false
+          },
+          "selected_epoch": 207,
+          "stopped_epoch": 208,
+          "clean_gap_mse": 0.0024016477989258034,
+          "linear_gap_mse": 0.18260347553815326,
+          "context_swaps": {
+            "left": 0.37043312191963196,
+            "right": 0.3136973977088928
+          },
+          "checkpoint_sha256": "189dae70edf2aec9562d878638fe3017895c3a7844181bb12acda1d92710b70d",
+          "holdout_archive_sha256": "ecebd75b6ca64af01f1163d4b16170f0412f3cd0888fecef762313a739f96056",
+          "perturbed_hidden_values_and_masks_exact": true
+        },
+        {
+          "seed": 2025,
+          "initial": {
+            "theta_rad_by_mode": [
+              4.351100921630859,
+              11.361677169799805,
+              26.319082260131836
+            ],
+            "frequency_by_mode": [
+              0.6924992195692528,
+              1.8082670833879744,
+              4.188812039342195
+            ],
+            "decay_by_mode": [
+              0.8016319870948792,
+              0.10007676482200623,
+              1.9310355186462402
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              0.6924992195692528,
+              1.8082670833879744,
+              4.188812039342195
+            ],
+            "decay": [
+              0.8016319870948792,
+              0.10007676482200623,
+              1.9310355186462402
+            ],
+            "frequency_absolute_error": [
+              0.05572999356238406,
+              0.2967374158564142,
+              0.26853573193452496
+            ],
+            "frequency_mae": 0.20700104711777442,
+            "decay_mae": 0.7275302469730377,
+            "all_within_tolerance": false
+          },
+          "trained": {
+            "theta_rad_by_mode": [
+              4.333092212677002,
+              10.023616790771484,
+              24.615087509155273
+            ],
+            "frequency_by_mode": [
+              0.6896330445205431,
+              1.5953081599102021,
+              3.9176128517216315
+            ],
+            "decay_by_mode": [
+              -0.15956047177314758,
+              -0.49665212631225586,
+              -0.2471565306186676
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              0.6896330445205431,
+              1.5953081599102021,
+              3.9176128517216315
+            ],
+            "decay": [
+              -0.15956047177314758,
+              -0.49665212631225586,
+              -0.2471565306186676
+            ],
+            "frequency_absolute_error": [
+              0.058596168611093735,
+              0.08377849237864199,
+              0.0026634556860383185
+            ],
+            "frequency_mae": 0.04834603889192468,
+            "decay_mae": 0.751123042901357,
+            "all_within_tolerance": true
+          },
+          "selected_epoch": 185,
+          "stopped_epoch": 186,
+          "clean_gap_mse": 0.001244572048101857,
+          "linear_gap_mse": 0.18260347553815326,
+          "context_swaps": {
+            "left": 0.3286970257759094,
+            "right": 0.24752487242221832
+          },
+          "checkpoint_sha256": "a579cb7af7e7e0f006e230c49869a182ef132a5696b18fb9b696b02c30a3a5ed",
+          "holdout_archive_sha256": "40b040193dcc1cfaca7e43a8df359c4dc66a2a100a6fc4484902339820c2ca7f",
+          "perturbed_hidden_values_and_masks_exact": true
+        },
+        {
+          "seed": 2026,
+          "initial": {
+            "theta_rad_by_mode": [
+              6.104779243469238,
+              12.414576530456543,
+              23.684450149536133
+            ],
+            "frequency_by_mode": [
+              0.9716057930829305,
+              1.9758412212147907,
+              3.7694973157122553
+            ],
+            "decay_by_mode": [
+              1.308998703956604,
+              0.2539523243904114,
+              0.7502457499504089
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              0.9716057930829305,
+              1.9758412212147907,
+              3.7694973157122553
+            ],
+            "decay": [
+              1.308998703956604,
+              0.2539523243904114,
+              0.7502457499504089
+            ],
+            "frequency_absolute_error": [
+              0.22337657995129367,
+              0.4643115536832305,
+              0.15077899169541453
+            ],
+            "frequency_mae": 0.27948904177664624,
+            "decay_mae": 0.45176404317220054,
+            "all_within_tolerance": false
+          },
+          "trained": {
+            "theta_rad_by_mode": [
+              5.140809535980225,
+              10.823922157287598,
+              24.467342376708984
+            ],
+            "frequency_by_mode": [
+              0.8181852491452055,
+              1.7226807149742127,
+              3.894098483575038
+            ],
+            "decay_by_mode": [
+              -0.10898935049772263,
+              -0.4601387679576874,
+              -0.4468544125556946
+            ],
+            "ascending_mode_indices": [
+              0,
+              1,
+              2
+            ],
+            "frequency": [
+              0.8181852491452055,
+              1.7226807149742127,
+              3.894098483575038
+            ],
+            "decay": [
+              -0.10898935049772263,
+              -0.4601387679576874,
+              -0.4468544125556946
+            ],
+            "frequency_absolute_error": [
+              0.0699560360135687,
+              0.21115104744265256,
+              0.026177823832632008
+            ],
+            "frequency_mae": 0.10242830242961776,
+            "decay_mae": 0.7886608436703683,
+            "all_within_tolerance": false
+          },
+          "selected_epoch": 165,
+          "stopped_epoch": 165,
+          "clean_gap_mse": 0.0015391332444838052,
+          "linear_gap_mse": 0.18260347553815326,
+          "context_swaps": {
+            "left": 0.3339780867099762,
+            "right": 0.2438567727804184
+          },
+          "checkpoint_sha256": "6333716066c03f8b544e75c26e283f8e193caeda572707429d92db355f07032b",
+          "holdout_archive_sha256": "e77dc58b50d5857b9d2021fc2d6b043a867a0f2edc003daed2ddf10cb442c614",
+          "perturbed_hidden_values_and_masks_exact": true
+        }
+      ],
+      "mse_mean": 0.0017284510305038217,
+      "mse_sd": 0.000601321038517563,
+      "linear_mse": 0.18260347553815326,
+      "initial_frequency_mae_mean": 0.22649538106149172,
+      "initial_frequency_mae_sd": 0.04642500417900686,
+      "initial_all_three_pass_count": 0,
+      "trained_frequency_mae_mean": 0.104538238451315,
+      "trained_frequency_mae_sd": 0.0572763220478302,
+      "trained_all_three_pass_count": 1
+    }
+  }
+}

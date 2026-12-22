@@ -1,0 +1,31 @@
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=.92\linewidth, height=5.0cm,
+  xmin=0.7,xmax=24.3,ymin=0,enlarge y limits={upper,abs=0.12},
+  xtick={1,3,6,9,12,15,18,21,24},
+  xlabel={Future timestamp (position after cutoff)}, ylabel={Observed-target MSE},
+  axis lines=left, axis line style={-,black!65,thin}, tick align=outside,
+  ymajorgrids, grid style={black!12}, scaled y ticks=false,
+  tick label style={font=\footnotesize},label style={font=\small},
+  legend style={at={(.5,-.34)},anchor=north,draw=none,legend columns=5,
+    font=\footnotesize,column sep=5pt,cells={anchor=west}},
+  legend cell align=left, legend image post style={xscale=.8}]
+  \draw[black!55,densely dotted,thin] (rel axis cs:{(3.5-.7)/(24.3-.7)},0) -- (rel axis cs:{(3.5-.7)/(24.3-.7)},1);
+  \addplot[blue!50!black,semithick,mark=*,mark repeat=4,mark size=1.4pt]
+    table[x=rank,y=dtami]{\studyfigdir/ushcn_horizon_ranks.dat};
+  \addlegendentry{DTAMI-C}
+  \addplot[teal!85!black,dashdotted,semithick,mark=triangle,mark repeat=4,mark size=1.5pt]
+    table[x=rank,y=grud]{\studyfigdir/ushcn_horizon_ranks.dat};
+  \addlegendentry{GRU-D}
+  \addplot[violet!75!black,densely dotted,thick,no marks]
+    table[x=rank,y=tpatch]{\studyfigdir/ushcn_horizon_ranks.dat};
+  \addlegendentry{t-PatchGNN}
+  \addplot[orange!75!black,dashed,semithick,mark=square,mark repeat=4,mark size=1.5pt]
+    table[x=rank,y=apn]{\studyfigdir/ushcn_horizon_ranks.dat};
+  \addlegendentry{APN}
+  \addplot[black!70,dashdotted,semithick,no marks]
+    table[x=rank,y=persistence]{\studyfigdir/ushcn_horizon_ranks.dat};
+  \addlegendentry{Persistence}
+\end{axis}
+\end{tikzpicture}

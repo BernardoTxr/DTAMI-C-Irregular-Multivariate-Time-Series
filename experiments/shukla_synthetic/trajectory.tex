@@ -1,0 +1,46 @@
+\begingroup
+\input{\studyfigdir/shukla_limits.tex}
+\definecolor{shuklaBlue}{HTML}{205994}
+\definecolor{shuklaOrange}{HTML}{9B4925}
+\pgfplotsset{shukla axis/.style={
+  scale only axis,shukla limits,height=63pt,width=.255\linewidth,
+  xmin=0,xmax=1,axis lines*=left,axis line style={black!55,thin},
+  xtick={0,.5,1},xticklabels={0,0.5,1},tick align=outside,major tick length=2pt,
+  tick style={black!60,thin},scaled ticks=false,
+  tick label style={font=\sffamily\fontsize{7.5}{9}\selectfont},
+  label style={font=\sffamily\fontsize{8}{10}\selectfont},
+  yticklabel style={/pgf/number format/fixed},
+  unbounded coords=discard,filter discard warning=false},
+  shukla truth/.style={black!65,thin,no marks},
+  shukla fit/.style={shuklaBlue,dashed,line width=.9pt,no marks},
+  shukla seen/.style={shuklaOrange,only marks,mark=*,mark size=1.5pt}}
+\def\shuklaPlots#1{%
+  \addplot[shukla truth] table[x=time,y=clean]{\studyfigdir/shukla_#1.dat};
+  \addplot[shukla fit] table[x=time,y=predicted]{\studyfigdir/shukla_#1.dat};
+  \addplot[shukla seen] table[x=time,y=observed]{\studyfigdir/shukla_#1.dat};}
+\begin{tikzpicture}
+  \begin{axis}[shukla axis,name=spA,ylabel={Signal value},
+    legend to name=shuklaLegend,legend columns=3,
+    legend style={draw=none,font=\sffamily\fontsize{8}{10}\selectfont,
+    nodes={inner xsep=2.2pt},column sep=6pt}]
+    \shuklaPlots{3}
+    \legend{Generating curve,DTAMI-C,Observed}
+  \end{axis}
+  \begin{axis}[shukla axis,name=spB,at={(spA.south east)},anchor=south west,xshift=16pt,
+    yticklabels=\empty]
+    \shuklaPlots{10}
+  \end{axis}
+  \begin{axis}[shukla axis,name=spC,at={(spB.south east)},anchor=south west,xshift=16pt,
+    yticklabels=\empty]
+    \shuklaPlots{20}
+  \end{axis}
+  \def\shuklaCaption#1#2#3{%
+    \node[anchor=north,inner sep=0pt] at ([yshift=-12pt]#1.south)
+      {\begin{minipage}{.23\linewidth}\studypanelcaption{#2}{#3 observations}\end{minipage}};}
+  \shuklaCaption{spA}{a}{3}
+  \shuklaCaption{spB}{b}{10}
+  \shuklaCaption{spC}{c}{20}
+\end{tikzpicture}\par
+\vspace{2pt}{\sffamily\fontsize{8}{9}\selectfont Time\par}
+\vspace{3pt}\ref{shuklaLegend}\par
+\endgroup

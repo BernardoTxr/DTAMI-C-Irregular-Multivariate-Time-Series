@@ -1,0 +1,237 @@
+{
+  "datasets": [
+    "HumanActivity",
+    "P12",
+    "USHCN"
+  ],
+  "model_provenance": {
+    "canonical_model": "DTAMI_C",
+    "datasets": [
+      "HumanActivity",
+      "P12",
+      "USHCN"
+    ],
+    "display_label": "DTAMI-C",
+    "evidence_id": "dtami-main",
+    "model_sha256": "7e3179ad41cbc94b7f5a1c2be20cb1903b0388f5a2600dc3e6151d7a161e8bc0",
+    "run_count": 15,
+    "seeds": [
+      2024,
+      2025,
+      2026,
+      2027,
+      2028
+    ],
+    "source_role": "main_experiment_source",
+    "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e"
+  },
+  "models": [
+    "APN",
+    "DTAMI_C",
+    "GRU_D",
+    "HyperIMTS",
+    "LastObservation",
+    "Latent_ODE",
+    "Warpformer",
+    "mTAN",
+    "tPatchGNN"
+  ],
+  "per_dataset": [
+    {
+      "dataset": "HumanActivity",
+      "ranks": {
+        "APN": {
+          "MAE": 4.0,
+          "MSE": 2.0
+        },
+        "DTAMI_C": {
+          "MAE": 7.0,
+          "MSE": 7.0
+        },
+        "GRU_D": {
+          "MAE": 8.0,
+          "MSE": 8.0
+        },
+        "HyperIMTS": {
+          "MAE": 1.0,
+          "MSE": 1.0
+        },
+        "LastObservation": {
+          "MAE": 2.0,
+          "MSE": 5.0
+        },
+        "Latent_ODE": {
+          "MAE": 9.0,
+          "MSE": 9.0
+        },
+        "Warpformer": {
+          "MAE": 3.0,
+          "MSE": 3.0
+        },
+        "mTAN": {
+          "MAE": 6.0,
+          "MSE": 6.0
+        },
+        "tPatchGNN": {
+          "MAE": 5.0,
+          "MSE": 4.0
+        }
+      }
+    },
+    {
+      "dataset": "P12",
+      "ranks": {
+        "APN": {
+          "MAE": 2.0,
+          "MSE": 4.0
+        },
+        "DTAMI_C": {
+          "MAE": 7.0,
+          "MSE": 6.0
+        },
+        "GRU_D": {
+          "MAE": 6.0,
+          "MSE": 5.0
+        },
+        "HyperIMTS": {
+          "MAE": 1.0,
+          "MSE": 1.0
+        },
+        "LastObservation": {
+          "MAE": 5.0,
+          "MSE": 8.0
+        },
+        "Latent_ODE": {
+          "MAE": 9.0,
+          "MSE": 9.0
+        },
+        "Warpformer": {
+          "MAE": 3.0,
+          "MSE": 3.0
+        },
+        "mTAN": {
+          "MAE": 8.0,
+          "MSE": 7.0
+        },
+        "tPatchGNN": {
+          "MAE": 4.0,
+          "MSE": 2.0
+        }
+      }
+    },
+    {
+      "dataset": "USHCN",
+      "ranks": {
+        "APN": {
+          "MAE": 3.0,
+          "MSE": 4.0
+        },
+        "DTAMI_C": {
+          "MAE": 6.0,
+          "MSE": 2.0
+        },
+        "GRU_D": {
+          "MAE": 5.0,
+          "MSE": 7.0
+        },
+        "HyperIMTS": {
+          "MAE": 1.0,
+          "MSE": 3.0
+        },
+        "LastObservation": {
+          "MAE": 8.0,
+          "MSE": 9.0
+        },
+        "Latent_ODE": {
+          "MAE": 7.0,
+          "MSE": 6.0
+        },
+        "Warpformer": {
+          "MAE": 2.0,
+          "MSE": 1.0
+        },
+        "mTAN": {
+          "MAE": 9.0,
+          "MSE": 8.0
+        },
+        "tPatchGNN": {
+          "MAE": 4.0,
+          "MSE": 5.0
+        }
+      }
+    }
+  ],
+  "policy": {
+    "dataset_weighting": "equal weight per dataset",
+    "direction": "lower metric values receive better (smaller) ranks",
+    "metric_weighting": "overall rank is the equal-weight mean of MSE and MAE average ranks",
+    "missing_cells": "refuse generation; no imputation or available-case ranking",
+    "ties": "exactly equal full-precision means receive the midrank of occupied positions"
+  },
+  "rows": [
+    {
+      "MAE_average_rank": 1.0,
+      "MSE_average_rank": 1.6666666666666667,
+      "dataset_count": 3,
+      "model": "HyperIMTS",
+      "overall_average_rank": 1.3333333333333335
+    },
+    {
+      "MAE_average_rank": 2.6666666666666665,
+      "MSE_average_rank": 2.3333333333333335,
+      "dataset_count": 3,
+      "model": "Warpformer",
+      "overall_average_rank": 2.5
+    },
+    {
+      "MAE_average_rank": 3.0,
+      "MSE_average_rank": 3.3333333333333335,
+      "dataset_count": 3,
+      "model": "APN",
+      "overall_average_rank": 3.166666666666667
+    },
+    {
+      "MAE_average_rank": 4.333333333333333,
+      "MSE_average_rank": 3.6666666666666665,
+      "dataset_count": 3,
+      "model": "tPatchGNN",
+      "overall_average_rank": 4.0
+    },
+    {
+      "MAE_average_rank": 6.666666666666667,
+      "MSE_average_rank": 5.0,
+      "dataset_count": 3,
+      "model": "DTAMI_C",
+      "overall_average_rank": 5.833333333333334
+    },
+    {
+      "MAE_average_rank": 5.0,
+      "MSE_average_rank": 7.333333333333333,
+      "dataset_count": 3,
+      "model": "LastObservation",
+      "overall_average_rank": 6.166666666666666
+    },
+    {
+      "MAE_average_rank": 6.333333333333333,
+      "MSE_average_rank": 6.666666666666667,
+      "dataset_count": 3,
+      "model": "GRU_D",
+      "overall_average_rank": 6.5
+    },
+    {
+      "MAE_average_rank": 7.666666666666667,
+      "MSE_average_rank": 7.0,
+      "dataset_count": 3,
+      "model": "mTAN",
+      "overall_average_rank": 7.333333333333334
+    },
+    {
+      "MAE_average_rank": 8.333333333333334,
+      "MSE_average_rank": 8.0,
+      "dataset_count": 3,
+      "model": "Latent_ODE",
+      "overall_average_rank": 8.166666666666668
+    }
+  ],
+  "schema_version": 1
+}

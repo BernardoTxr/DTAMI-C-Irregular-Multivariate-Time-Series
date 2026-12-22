@@ -1,0 +1,8 @@
+% Preserve the CAS class's outer caption formatting. Native panel captions
+% and the editable tables use the same print size in the article and artwork.
+\providecommand{\studyfigdir}{figs}
+\newcommand{\studypanelcaption}[2]{%
+  \par\vspace{2pt}%
+  {\centering\sffamily\fontsize{8}{10}\selectfont
+   \textbf{(#1)}\enspace #2\par}%
+}

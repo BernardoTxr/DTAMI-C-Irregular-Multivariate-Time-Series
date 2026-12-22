@@ -1,0 +1,167 @@
+{
+  "seed": 2025,
+  "sources": {
+    "experiments/extrapolation/protocol.json": "059154e1b504d59d48e1f2f44df3df3b21543a47417641b8061ba6a5f4e37cba",
+    "experiments/extrapolation/run.py": "863fec8391f6af83ffd97469f88b3a053b46ba0f1ea4c2a03b5b0cb8efda3bc6",
+    "models/DTAMI_C.py": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0"
+  },
+  "scores": [
+    {
+      "model": "Persistence",
+      "band": "(0,1]",
+      "mse": 1.212524175643921,
+      "nmse": 2.5471997261047363
+    },
+    {
+      "model": "Persistence",
+      "band": "(1,2]",
+      "mse": 0.9072510600090027,
+      "nmse": 2.23710036277771
+    },
+    {
+      "model": "Persistence",
+      "band": "(2,4]",
+      "mse": 0.6919160485267639,
+      "nmse": 2.1605513095855713
+    },
+    {
+      "model": "Zero",
+      "band": "(0,1]",
+      "mse": 0.4753436744213104,
+      "nmse": 1.0
+    },
+    {
+      "model": "Zero",
+      "band": "(1,2]",
+      "mse": 0.40506115555763245,
+      "nmse": 1.0
+    },
+    {
+      "model": "Zero",
+      "band": "(2,4]",
+      "mse": 0.31965261697769165,
+      "nmse": 1.0
+    },
+    {
+      "model": "DTAMI-C",
+      "band": "(0,1]",
+      "mse": 0.0025201113894581795,
+      "nmse": 0.006007542833685875
+    },
+    {
+      "model": "DTAMI-C",
+      "band": "(1,2]",
+      "mse": 6.284234046936035,
+      "nmse": 16.506393432617188
+    },
+    {
+      "model": "DTAMI-C",
+      "band": "(2,4]",
+      "mse": 28.260028839111328,
+      "nmse": 94.8907470703125
+    },
+    {
+      "model": "Time-aware GRU",
+      "band": "(0,1]",
+      "mse": 0.0013229718897491693,
+      "nmse": 0.003009685082361102
+    },
+    {
+      "model": "Time-aware GRU",
+      "band": "(1,2]",
+      "mse": 0.0018134238198399544,
+      "nmse": 0.00527066458016634
+    },
+    {
+      "model": "Time-aware GRU",
+      "band": "(2,4]",
+      "mse": 0.010688172653317451,
+      "nmse": 0.041613008826971054
+    },
+    {
+      "model": "ODE-RNN",
+      "band": "(0,1]",
+      "mse": 0.0014422355452552438,
+      "nmse": 0.0032842529471963644
+    },
+    {
+      "model": "ODE-RNN",
+      "band": "(1,2]",
+      "mse": 0.010931860655546188,
+      "nmse": 0.029583508148789406
+    },
+    {
+      "model": "ODE-RNN",
+      "band": "(2,4]",
+      "mse": 0.20752723515033722,
+      "nmse": 0.7485584020614624
+    }
+  ],
+  "composition": [
+    {
+      "lead": 1.0,
+      "subdivisions": 2,
+      "relative_state_error": 1.7041307728504762e-05,
+      "decoded_error_relative_to_truth_rms": 2.928538560809102e-05
+    },
+    {
+      "lead": 1.0,
+      "subdivisions": 4,
+      "relative_state_error": 4.9861326260725036e-05,
+      "decoded_error_relative_to_truth_rms": 8.980498387245461e-05
+    },
+    {
+      "lead": 1.0,
+      "subdivisions": 8,
+      "relative_state_error": 0.00011364187230356038,
+      "decoded_error_relative_to_truth_rms": 0.00021584115165751427
+    },
+    {
+      "lead": 2.0,
+      "subdivisions": 2,
+      "relative_state_error": 1.6571852029301226e-05,
+      "decoded_error_relative_to_truth_rms": 9.308371954830363e-05
+    },
+    {
+      "lead": 2.0,
+      "subdivisions": 4,
+      "relative_state_error": 4.5409920858219266e-05,
+      "decoded_error_relative_to_truth_rms": 0.0002795006148517132
+    },
+    {
+      "lead": 2.0,
+      "subdivisions": 8,
+      "relative_state_error": 0.00010289752390235662,
+      "decoded_error_relative_to_truth_rms": 0.0006431078654713929
+    },
+    {
+      "lead": 4.0,
+      "subdivisions": 2,
+      "relative_state_error": 1.2995932593184989e-05,
+      "decoded_error_relative_to_truth_rms": 0.00013831639080308378
+    },
+    {
+      "lead": 4.0,
+      "subdivisions": 4,
+      "relative_state_error": 3.553122223820537e-05,
+      "decoded_error_relative_to_truth_rms": 0.0004822503251489252
+    },
+    {
+      "lead": 4.0,
+      "subdivisions": 8,
+      "relative_state_error": 8.158251876011491e-05,
+      "decoded_error_relative_to_truth_rms": 0.0010114514734596014
+    }
+  ],
+  "native_diagnostics": {
+    "basis_orthogonality_error": 5.427971336757764e-05,
+    "normalized_composition_defect": 1.1832089512608945e-05
+  },
+  "n_test": 256,
+  "runtime": {
+    "torch": "2.9.1+cu128",
+    "python": "3.12.16",
+    "numpy": "2.1.3",
+    "device": "cpu"
+  }
+}

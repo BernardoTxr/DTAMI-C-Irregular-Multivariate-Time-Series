@@ -1,0 +1,39 @@
+\dtami{} achieved mean standardized MSEs of 0.2857 for 2-hour gaps and 0.4340 for 8-hour gaps (Table~\ref{tab:p12-gaps}). Its mean peak GPU allocation was 25.43\,MiB during training and 18.62\,MiB during inference (Table~\ref{tab:p12-resources}).
+
+\begin{table}[pos=!htbp]
+\centering
+\small
+\caption{Two-sided interpolation on P12. Errors pool measured, bracketed targets. Learned methods report the mean and sample SD over five fits.}
+\label{tab:p12-gaps}
+\setlength{\tabcolsep}{3.5pt}
+\scriptsize
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{2 h} & \multicolumn{2}{c}{4 h} & \multicolumn{2}{c}{8 h} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Method & MSE & MAE & MSE & MAE & MSE & MAE \\
+\midrule
+Linear interpolation & 0.2911 & 0.3288 & 0.3141 & 0.3537 & 0.5117 & 0.4009 \\
+mTAN & 0.5058 $\pm$ 0.0278 & 0.5104 $\pm$ 0.0203 & 0.4685 $\pm$ 0.0340 & 0.5123 $\pm$ 0.0209 & 0.6113 $\pm$ 0.0325 & 0.5297 $\pm$ 0.0205 \\
+GraFITi & \underline{0.3119 $\pm$ 0.0108} & \underline{0.3540 $\pm$ 0.0163} & \underline{0.2694 $\pm$ 0.0126} & \underline{0.3598 $\pm$ 0.0118} & \underline{0.4378 $\pm$ 0.0074} & \textbf{0.4006 $\pm$ 0.0069} \\
+DTAMI-C & \textbf{0.2857 $\pm$ 0.0074} & \textbf{0.3382 $\pm$ 0.0052} & \textbf{0.2613 $\pm$ 0.0039} & \textbf{0.3525 $\pm$ 0.0046} & \textbf{0.4340 $\pm$ 0.0045} & \underline{0.4029 $\pm$ 0.0030} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[pos=!htbp]
+\centering
+\small
+\caption{Trainable parameters and mean peak GPU allocation during two-sided P12 interpolation. Inference time is measured per stay and gap.}
+\label{tab:p12-resources}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Parameters & Train (MiB) & Infer (MiB) & Infer (ms) \\
+\midrule
+Linear interpolation & 0 & \textemdash & 1.43 & 0.02 \\
+mTAN & \underline{355,792} & 1013.36 & 629.93 & \textbf{0.36} \\
+GraFITi & 993,409 & \underline{451.97} & \underline{77.91} & \underline{0.42} \\
+DTAMI-C & \textbf{32,996} & \textbf{25.43} & \textbf{18.62} & 1.40 \\
+\bottomrule
+\end{tabular}
+\end{table}

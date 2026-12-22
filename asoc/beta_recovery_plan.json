@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "status": "frozen",
+  "recovery_id": "dtami-c-beta-stability-recovery-v1",
+  "reason": "Retain the completed publication panel, supersede the entire failed beta=0 launch, and rerun the required four-by-five USHCN beta panel after the DTAMI-C spectral-stability correction.",
+  "scope": {
+    "dataset": "USHCN",
+    "model": "DTAMI_C",
+    "betas": [
+      0.0,
+      0.1,
+      0.5,
+      1.0
+    ],
+    "seeds": [
+      2024,
+      2025,
+      2026,
+      2027,
+      2028
+    ],
+    "iterations": 5,
+    "train_epochs": 300
+  },
+  "counts": {
+    "retained_comparator_cells": 93,
+    "retained_latent_ode_cells": 15,
+    "retained_dtami_c_main_cells": 15,
+    "retained_main_cells": 123,
+    "superseded_beta_zero_cells": 5,
+    "new_ushcn_beta_cells": 20,
+    "effective_publication_cells": 143
+  },
+  "continuation_plan": {
+    "path": "asoc/continuation_plan.json",
+    "sha256": "fc1dfbea5b977e2c0a5fb6a1351a484ce43b079b93ea80e07347dd8a9b88a720"
+  },
+  "failed_continuation_status": {
+    "path": "storage/asoc_campaign_status.json",
+    "sha256": "2497bba0a635b4a8818ca2cf648e08b96401f55e03389d4c4acf36909661de56"
+  },
+  "pre_fix_source": {
+    "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+    "file_count": 249,
+    "snapshot": {
+      "path": "storage/source_snapshots/pre_beta_stability_fix_9c41e210c117.tar.gz",
+      "sha256": "1de2d4aedd85aead7416c56c1912c4ebfe20ec20e4b0796a5e8eee66fdb29aa3"
+    },
+    "manifest": {
+      "path": "storage/source_snapshots/post_fix_9c41e210c117.json",
+      "sha256": "85956608faa62caf0d46bf13c5ba889274c3d5574948db2162ce319a2c491396"
+    }
+  },
+  "required_model_fix": {
+    "path": "models/DTAMI_C.py",
+    "pre_fix_sha256": "7e3179ad41cbc94b7f5a1c2be20cb1903b0388f5a2600dc3e6151d7a161e8bc0",
+    "expected_post_fix_sha256": "eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0",
+    "contract": "The corrected launch is forbidden until the DTAMI-C model implementation differs from the source that produced the failed beta=0 attempt."
+  },
+  "retained_launch_records": [
+    {
+      "cohort": "latent-post-fix",
+      "path": "storage/asoc_launch_records/20261028T220230802048Z_final.json",
+      "sha256": "44d9305fff03357dc077f0ef88dcb88f195a1e49358f339678e713b9c7d60ecf",
+      "campaign_id": "20261028T220230802048Z",
+      "run_kind": "final",
+      "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+      "model": "Latent_ODE",
+      "cells": 15
+    },
+    {
+      "cohort": "dtami-main",
+      "path": "storage/asoc_launch_records/20261029T023924459538Z_final.json",
+      "sha256": "20dc0b8de80f9153b24247e69a80d9513e37396f21b0522e735f1a9a480a471f",
+      "campaign_id": "20261029T023924459538Z",
+      "run_kind": "final",
+      "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+      "model": "DTAMI_C",
+      "cells": 15
+    }
+  ],
+  "superseded_beta_launch": {
+    "path": "storage/asoc_launch_records/20261029T045719885204Z_final_reliability_beta_0.json",
+    "sha256": "0b518ed4fb6136f05a310a4dfb996d05684eb49e1127f63db6f594d0c473d25d",
+    "campaign_id": "20261029T045719885204Z",
+    "run_kind": "final_reliability_beta_0",
+    "source_tree_sha256": "9c41e210c117ad25ff0c4ad367ad6705cd9eca80fa13fd1d2117942d8cf5215e",
+    "beta": 0.0,
+    "cells": 5,
+    "completed_seeds": [
+      2024,
+      2026,
+      2027,
+      2028
+    ],
+    "failed_seed": 2025,
+    "failure_metadata": {
+      "path": "storage/results/USHCN/USHCN/DTAMI_C/DTAMI_C_asoc_final_reliability_beta_0_20261029T045719885204Z_seed2025/150_3/2026_1029_0202/iter0/run_metadata.json",
+      "sha256": "37105323764ed7579b02f3b8b82b0408eb276092d19f79e6db79cd6ac2f154d6"
+    }
+  }
+}
