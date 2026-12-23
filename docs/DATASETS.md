@@ -1,6 +1,6 @@
 # PyOmniTS dataset acquisition and preparation
 
-This guide covers the PyOmniTS data used by the forecasting campaign. Section 4.5 uses the HeTVAE PhysioNet archive and its evaluation masks. [PhysioNet interpolation setup](../experiments/shukla_physionet/README.md)
+This guide covers the PyOmniTS data used by the forecasting campaign. Section 4.4 uses the HeTVAE PhysioNet archive and its evaluation masks. [PhysioNet interpolation setup](../experiments/shukla_physionet/README.md)
 
 The public artifact does not redistribute the three real datasets. Prepare
 them locally, freeze their exact bytes in dataset manifests, and only then run

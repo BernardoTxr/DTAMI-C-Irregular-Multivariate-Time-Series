@@ -4,7 +4,8 @@ The [repository README](../README.md) maps each manuscript section to its result
 
 ## Current studies
 
-- [Signal recovery and seed-level regularization estimates](../experiments/signal_recovery/signed_latent/README.md)
+- [Spectral refinement and interpolation of damped oscillations](../experiments/signal_recovery/signed_latent/README.md)
+- [USHCN basis regularization and appendix tables](../experiments/signal_recovery/signed_latent/README.md#ushcn-basis-regularization)
 - [USHCN forecasting and resource measurements](../experiments/ushcn_efficiency/README.md)
 - [Human Activity forecasting and resource measurements](../experiments/human_activity_forecasting/README.md)
 - [PhysioNet interpolation with the released HeTVAE protocol](../experiments/shukla_physionet/README.md)

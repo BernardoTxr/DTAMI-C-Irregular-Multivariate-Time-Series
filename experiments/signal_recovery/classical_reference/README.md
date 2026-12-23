@@ -1,6 +1,6 @@
 # Classical three-mode signal recovery
 
-This diagnostic asks whether the visible noisy measurements identify the simulated frequencies when the estimator is given the correct parametric family. It fits an explicit sum of three damped sinusoids. The reference receives the mode count, physical timestamps, a frequency search interval and a range of nonnegative decay rates. It estimates the three frequencies and rates jointly across 384 training trajectories and all three observed channels. Amplitudes, phases, the mixing matrix, simulator frequencies and simulator rates are unknown to the estimator. This is a simulator-matched identification reference with stronger prior knowledge than the recurrent model.
+This diagnostic asks whether the visible noisy measurements identify the simulated frequencies when the estimator is given the correct parametric family. It fits an explicit sum of three damped sinusoids. The reference receives the mode count, physical timestamps, a frequency search interval and a range of nonnegative decay rates. It estimates the three frequencies and rates jointly across 384 training trajectories and all three observed channels. Amplitudes, phases, the mixing matrix, simulator frequencies and simulator rates are unknown to the estimator. The [Section 4.1 experiment](../signed_latent/README.md) perturbs the frequency centers from the two-sided fit to initialize the recurrent model. It initializes its own radial rates separately.
 
 ## Fit and prediction
 

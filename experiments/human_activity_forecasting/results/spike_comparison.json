@@ -1,0 +1,268 @@
+{
+  "source_forecast_sha256": "4c05610ad07d6e0a291703951ffa1370145714554edc59b73c0fdf192ba3128e",
+  "test_split_sha256": "09b5a62fe815c96af4205e43b55a55172807beda0df1cd36859c276dd691d848",
+  "seeds": [
+    2024,
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "training_step_cutoffs_by_channel": [
+    0.3099124193191525,
+    0.39277403354644774,
+    0.36483449339866597,
+    0.3229474067687989,
+    0.380041527748108,
+    0.35731778144836424,
+    0.3983272910118103,
+    0.3903249502182007,
+    0.3743804693222046,
+    0.5739588856697063,
+    0.5081197977066039,
+    0.5315029263496394
+  ],
+  "counts": {
+    "windows": 218,
+    "targets": 5910,
+    "history_spikes": 700,
+    "windows_with_history_spike": 150,
+    "targets_after_history_spike": 1007,
+    "large_target_changes": 285,
+    "targets_evaluable_for_spike": 3324,
+    "spikes_among_evaluable_targets": 49
+  },
+  "unclassifiable_targets": 2586,
+  "definition": "One flag per forecast.json target in identical window and target order. History flags refer to any completed same-channel spike during the three-second input. Age is measured from the flagged middle reading to the cutoff. Target spike labels score the middle of a same-channel triple retrospectively, and are null when an adjacent reading is unavailable within the window.",
+  "score": "MSE pooled over the observed test readings in the group and then averaged across fits. The last-observation baseline is deterministic.",
+  "groups": {
+    "no_history_spike": {
+      "readings": 4903,
+      "mean_absolute_observed_change": 0.10226663370663176,
+      "models": {
+        "LastObservation": {
+          "mse": 0.03577416984818906,
+          "mse_by_fit": [
+            0.03577416984818906
+          ],
+          "mean_absolute_forecast_change": 0.0
+        },
+        "DTAMI_C": {
+          "mse": 0.12298974151113129,
+          "mse_by_fit": [
+            0.11902335768192292,
+            0.11815069184678717,
+            0.12986440567284763,
+            0.13348080025706494,
+            0.11442945209703383
+          ],
+          "mean_absolute_forecast_change": 0.2724543556793248
+        },
+        "HyperIMTS": {
+          "mse": 0.02759891105289005,
+          "mse_by_fit": [
+            0.02746765214390656,
+            0.027660339387116366,
+            0.02758878916347175,
+            0.027732304115306524,
+            0.027545470454649064
+          ],
+          "mean_absolute_forecast_change": 0.06402086902735271
+        },
+        "GRU_D": {
+          "mse": 0.1614316420398938,
+          "mse_by_fit": [
+            0.20727790980427055,
+            0.11528782748759325,
+            0.17203669782685976,
+            0.18267780613637252,
+            0.12987796894437303
+          ],
+          "mean_absolute_forecast_change": 0.3069304336145423
+        },
+        "Latent_ODE": {
+          "mse": 0.2613295301189635,
+          "mse_by_fit": [
+            0.30061509630367833,
+            0.30131733639999864,
+            0.3096723661240888,
+            0.3085909007032614,
+            0.08645195106379017
+          ],
+          "mean_absolute_forecast_change": 0.370868993640917
+        }
+      }
+    },
+    "history_spike": {
+      "readings": 1007,
+      "mean_absolute_observed_change": 0.22110908495775788,
+      "models": {
+        "LastObservation": {
+          "mse": 0.18092968454364025,
+          "mse_by_fit": [
+            0.18092968454364025
+          ],
+          "mean_absolute_forecast_change": 0.0
+        },
+        "DTAMI_C": {
+          "mse": 0.18824880888248977,
+          "mse_by_fit": [
+            0.17595762861892045,
+            0.1819638398366223,
+            0.2033236776785883,
+            0.19432568015012142,
+            0.18567321812819632
+          ],
+          "mean_absolute_forecast_change": 0.3172789010659504
+        },
+        "HyperIMTS": {
+          "mse": 0.10891209128945452,
+          "mse_by_fit": [
+            0.10961088397603101,
+            0.11090457301533024,
+            0.10906589144612716,
+            0.10750056135332903,
+            0.10747854665645507
+          ],
+          "mean_absolute_forecast_change": 0.13506462757687002
+        },
+        "GRU_D": {
+          "mse": 0.2328532824794888,
+          "mse_by_fit": [
+            0.266250877297139,
+            0.17488629368772549,
+            0.25778063163976794,
+            0.2733163158269531,
+            0.19203229394585852
+          ],
+          "mean_absolute_forecast_change": 0.35915080751518996
+        },
+        "Latent_ODE": {
+          "mse": 0.32424851601935156,
+          "mse_by_fit": [
+            0.3556903286250435,
+            0.37041071401180836,
+            0.3538904709639396,
+            0.3624782550211587,
+            0.1787728114748076
+          ],
+          "mean_absolute_forecast_change": 0.4152516253515449
+        }
+      }
+    },
+    "nonspike_target": {
+      "readings": 3275,
+      "mean_absolute_observed_change": 0.10203918961486388,
+      "models": {
+        "LastObservation": {
+          "mse": 0.03684920363031118,
+          "mse_by_fit": [
+            0.03684920363031118
+          ],
+          "mean_absolute_forecast_change": 0.0
+        },
+        "DTAMI_C": {
+          "mse": 0.11732096155893831,
+          "mse_by_fit": [
+            0.11089447161088961,
+            0.11331082366388408,
+            0.12496532430392145,
+            0.12778471401606448,
+            0.10964947419993203
+          ],
+          "mean_absolute_forecast_change": 0.2656602275964683
+        },
+        "HyperIMTS": {
+          "mse": 0.02795061221564104,
+          "mse_by_fit": [
+            0.02806987306102027,
+            0.02827894066897288,
+            0.02789479295227037,
+            0.02789464117874053,
+            0.027614813217201155
+          ],
+          "mean_absolute_forecast_change": 0.07200593421940216
+        },
+        "GRU_D": {
+          "mse": 0.156880752036397,
+          "mse_by_fit": [
+            0.1999982992970516,
+            0.11154691167955932,
+            0.16918282911564506,
+            0.17927466611263634,
+            0.12440105397709282
+          ],
+          "mean_absolute_forecast_change": 0.3016129314117347
+        },
+        "Latent_ODE": {
+          "mse": 0.2494714078983095,
+          "mse_by_fit": [
+            0.2854853557043664,
+            0.28604472993604985,
+            0.29274710907279916,
+            0.2939221374076338,
+            0.08915770737069831
+          ],
+          "mean_absolute_forecast_change": 0.3630723283312973
+        }
+      }
+    },
+    "spike_target": {
+      "readings": 49,
+      "mean_absolute_observed_change": 0.7694621517189911,
+      "models": {
+        "LastObservation": {
+          "mse": 0.917691840509794,
+          "mse_by_fit": [
+            0.917691840509794
+          ],
+          "mean_absolute_forecast_change": 0.0
+        },
+        "DTAMI_C": {
+          "mse": 0.5967109478223073,
+          "mse_by_fit": [
+            0.5839111532952063,
+            0.6058924891824788,
+            0.6078077439089328,
+            0.6032710221453799,
+            0.5826723305795387
+          ],
+          "mean_absolute_forecast_change": 0.49166083366287
+        },
+        "HyperIMTS": {
+          "mse": 0.6226031195174876,
+          "mse_by_fit": [
+            0.6283552679126496,
+            0.6268686211345095,
+            0.6226086399309869,
+            0.6115052244656868,
+            0.6236778441436055
+          ],
+          "mean_absolute_forecast_change": 0.2733811417518526
+        },
+        "GRU_D": {
+          "mse": 0.6165760873825814,
+          "mse_by_fit": [
+            0.6490324682516694,
+            0.5762854796076841,
+            0.6438377271881596,
+            0.653534513353202,
+            0.5601902485121917
+          ],
+          "mean_absolute_forecast_change": 0.5208299878300453
+        },
+        "Latent_ODE": {
+          "mse": 0.662048337347393,
+          "mse_by_fit": [
+            0.6666046393809638,
+            0.676348896802593,
+            0.660123817278855,
+            0.6764034436713252,
+            0.6307608896032284
+          ],
+          "mean_absolute_forecast_change": 0.5111710470549914
+        }
+      }
+    }
+  }
+}

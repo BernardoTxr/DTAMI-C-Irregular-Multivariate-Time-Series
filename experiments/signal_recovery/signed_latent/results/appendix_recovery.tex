@@ -1,47 +1,36 @@
-\section{Learned spectral modes and basis regularization}
+\section{Basis regularization on USHCN}
 \label{app:recovery}
-Table~\ref{tab:app-modes} gives the mode parameters underlying Fig.~\ref{fig:current-signal}. The mode with generating rate $-0.150$ had fitted rates between $-0.356$ and $-0.170$ across the five seeds, all corresponding to faster decay than the generating signal.
+\label{sec:regularization}
+We varied the strength of the Parseval correction to measure its effect on forecast error and on the agreement between one time advance and two successive advances over the same interval. We used the USHCN forecasting task in Section~\ref{sec:forecasting} and trained five seeds (2024--2028) at each \(\beta\in\{0,0.1,0.5,1.0\}\), keeping the spectral-norm cap active throughout. We measured the basis residual and relative composition error in Eq.~\eqref{eq:diagnostics}, using intervals \(a=0.37\) and \(b=0.61\) in normalized time.
 
-\begin{table}[pos=!htbp]
+Table~\ref{tab:ushcn-current-beta} summarizes the 20 fits. The mean relative composition error fell from 0.0816 at \(\beta=0\) to \(4.87\times10^{-5}\) at \(\beta=0.5\), which also yielded the smallest mean basis residual. Forecast MSE and MAE were lowest at \(\beta=0.1\) (0.1796 and 0.2864, respectively).
+
+% DTAMI-C model SHA-256: eee1bd242e1728bf2bbdf469e1e327af8714f0088f22e4ff72dcacea845f45a0
+% Experiment source tree SHA-256: 4837de93f47fe19c1c40df3c29a6e34b3c9a3c2f8e06c7d85fc9ff9f498ea5ed
+\begin{table}[pos=!tbp]
 \centering
 \small
-\caption{Generating, initial and fitted mode parameters for the signal in Section~\ref{sec:controlled_results}. Frequency is in cycles per unit time. The signed forward radial rate $\rho$ is in inverse time units. Modes are matched in order of increasing fitted frequency. Initial and fitted values on a row refer to the same learned block.}
-\label{tab:app-modes}
-\begin{tabular}{@{}rrrrrrrr@{}}
+\caption{Effect of the Parseval coefficient \(\beta\) on \dtami{} in USHCN forecasting. Mean squared error (MSE) and mean absolute error (MAE) score the observed test values. The basis residual and the relative composition error in Eq.~\eqref{eq:diagnostics} are multiplied by \(10^3\) for display. Each cell gives the mean \(\pm\) sample standard deviation over five seeds and the two-sided 95\% Student-\(t\) confidence interval for the mean. Bold and underlined means indicate the lowest and second-lowest values, respectively.}
+\label{tab:ushcn-current-beta}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
 \toprule
- & & \multicolumn{3}{c}{Frequency $|\theta|/(2\pi)$} & \multicolumn{3}{c}{Radial rate $\rho$} \\
-\cmidrule(lr){3-5}\cmidrule(l){6-8}
-Seed & Mode & Generating & Initial & Fitted & Generating & Initial & Fitted \\
+$\beta$ & MSE & MAE & Basis error & Composition defect \\
 \midrule
-2024 & 1 & $1.000$ & $1.006$ & $0.999$ & $-0.150$ & $-0.183$ & $-0.170$ \\
- & 2 & $2.250$ & $2.340$ & $2.250$ & $-0.450$ & $-1.245$ & $-0.477$ \\
- & 3 & $3.750$ & $3.267$ & $3.733$ & $-0.750$ & $-0.082$ & $-0.622$ \\
-\addlinespace[2pt]
-2025 & 1 & $1.000$ & $0.944$ & $0.995$ & $-0.150$ & $-0.802$ & $-0.266$ \\
- & 2 & $2.250$ & $2.547$ & $2.259$ & $-0.450$ & $-0.100$ & $-0.495$ \\
- & 3 & $3.750$ & $4.018$ & $3.761$ & $-0.750$ & $-1.931$ & $-0.739$ \\
-\addlinespace[2pt]
-2026 & 1 & $1.000$ & $1.223$ & $1.004$ & $-0.150$ & $-1.309$ & $-0.356$ \\
- & 2 & $2.250$ & $2.715$ & $2.303$ & $-0.450$ & $-0.254$ & $-0.473$ \\
- & 3 & $3.750$ & $3.599$ & $3.756$ & $-0.750$ & $-0.750$ & $-0.747$ \\
-\addlinespace[2pt]
-2027 & 1 & $1.000$ & $0.573$ & $0.960$ & $-0.150$ & $-0.115$ & $-0.182$ \\
- & 2 & $2.250$ & $2.046$ & $2.254$ & $-0.450$ & $-0.308$ & $-0.451$ \\
- & 3 & $3.750$ & $3.328$ & $3.749$ & $-0.750$ & $-0.325$ & $-0.699$ \\
-\addlinespace[2pt]
-2028 & 1 & $1.000$ & $0.730$ & $0.982$ & $-0.150$ & $-0.827$ & $-0.176$ \\
- & 2 & $2.250$ & $2.018$ & $2.250$ & $-0.450$ & $-1.171$ & $-0.505$ \\
- & 3 & $3.750$ & $4.240$ & $3.803$ & $-0.750$ & $-0.434$ & $-0.752$ \\
+0.0 & \shortstack[r]{$\underline{0.1812} \pm 0.0059$\\$[0.1739, 0.1885]$} & \shortstack[r]{$0.3026 \pm 0.0130$\\$[0.2864, 0.3188]$} & \shortstack[r]{$680 \pm 64.8$\\$[600, 760]$} & \shortstack[r]{$81.6 \pm 7.57$\\$[72.2, 91]$} \\[3pt]
+0.1 & \shortstack[r]{$\mathbf{0.1796} \pm 0.0026$\\$[0.1764, 0.1828]$} & \shortstack[r]{$\mathbf{0.2864} \pm 0.0099$\\$[0.2741, 0.2987]$} & \shortstack[r]{$4.85 \pm 8.12$\\$[-5.24, 14.9]$} & \shortstack[r]{$0.564 \pm 0.922$\\$[-0.581, 1.71]$} \\[3pt]
+0.5 & \shortstack[r]{$0.1872 \pm 0.0046$\\$[0.1815, 0.1929]$} & \shortstack[r]{$\underline{0.2984} \pm 0.0027$\\$[0.2950, 0.3018]$} & \shortstack[r]{$\mathbf{0.391} \pm 0.0138$\\$[0.374, 0.409]$} & \shortstack[r]{$\mathbf{0.0487} \pm 0.00185$\\$[0.0464, 0.051]$} \\[3pt]
+1.0 & \shortstack[r]{$0.1854 \pm 0.0039$\\$[0.1806, 0.1903]$} & \shortstack[r]{$0.2999 \pm 0.0061$\\$[0.2923, 0.3074]$} & \shortstack[r]{$\underline{1.15} \pm 0.667$\\$[0.318, 1.97]$} & \shortstack[r]{$\underline{0.138} \pm 0.0809$\\$[0.0372, 0.238]$} \\[3pt]
 \bottomrule
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:app-beta} separates the individual fits summarized in Table~\ref{tab:ushcn-current-beta}. At $\beta=0.5$, the relative composition error ranged from $4.71\times10^{-5}$ to $5.08\times10^{-5}$. At $\beta=0.1$ it ranged from $4.69\times10^{-5}$ to $2.18\times10^{-3}$, although this coefficient gave the lowest mean forecast MSE.
+Table~\ref{tab:app-beta} gives the forecast MSE and relative composition error for each seed. At \(\beta=0.5\), the relative composition error ranged from \(4.71\times10^{-5}\) to \(5.08\times10^{-5}\). At \(\beta=0.1\), it ranged from \(4.69\times10^{-5}\) to \(2.18\times10^{-3}\).
 
 \begin{table}[pos=!htbp]
 \centering
 \small
-\caption{USHCN test MSE and relative composition error for each training seed. Column headers within each metric give the Parseval coefficient $\beta$. The composition error uses $a=0.37$ and $b=0.61$ in Eq.~\eqref{eq:diagnostics}. Bold and underlined entries indicate the two lowest values of each metric within a seed.}
+\caption{USHCN sensitivity to the Parseval coefficient \(\beta\) by training seed. MSE is mean squared test error over observed targets. \(E_{\mathrm{comp}}\) is the relative composition error in Eq.~\eqref{eq:diagnostics}, evaluated with \(a=0.37\) and \(b=0.61\) in normalized time and multiplied by \(10^3\) for display. Bold and underlined values mark the lowest and second-lowest values of each metric within a seed.}
 \label{tab:app-beta}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}rrrrrrrrr@{}}
@@ -58,5 +47,3 @@ Seed & 0.0 & 0.1 & 0.5 & 1.0 & 0.0 & 0.1 & 0.5 & 1.0 \\
 \bottomrule
 \end{tabular}
 \end{table}
-
-\FloatBarrier

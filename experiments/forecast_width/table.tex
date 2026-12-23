@@ -1,24 +1,27 @@
 \begin{table}[pos=!htbp]
 \centering
 \small
-\caption{Forecasting performance as a function of latent width \(H\). Parameter counts follow Eq.~\eqref{eq:parameter-count}. MSE is the mean \(\pm\) sample standard deviation over five fits. Resource columns give five-fit means on the RTX 2080 SUPER, with batch sizes 16 (USHCN) and 32 (Human Activity). The \(H=64\) rows use the fits reported in the main text. Bold and underlined values give the lowest and second-lowest parameter counts, errors and memory peaks within each complete comparison. Dashes denote measurements awaiting all five fits.}
+\caption{\dtami{} forecasting across latent widths \(H\) on USHCN and Human Activity. Mean squared error (MSE) is reported as the mean \(\pm\) sample standard deviation over five fits. Peak allocated GPU memory (MiB) during training and inference is averaged over those fits on the RTX 2080 SUPER, with batch sizes 16 (USHCN) and 32 (Human Activity). The \(H=64\) rows reuse the main forecasting runs. Bold and underlined values give the lowest and second-lowest parameter counts, errors and memory peaks within each complete comparison.}
 \label{tab:appendix-width}
 \setlength{\tabcolsep}{4pt}
-\begin{tabular}{lrrrrrr}
+\begin{tabular}{lrrrrr}
 \toprule
- & & & & \multicolumn{2}{c}{Peak memory (MiB)} & Train time \\
+ & & & & \multicolumn{2}{c}{Peak memory (MiB)} \\
 \cmidrule(lr){5-6}
-Dataset & \(H\) & Parameters & MSE & Train & Inference & (ms/iter.) \\
+Dataset & \(H\) & Parameters & MSE & Train & Inference \\
 \midrule
-USHCN & 16 & \textbf{1,701} & --- & --- & --- & --- \\
- & 32 & \underline{5,445} & --- & --- & --- & --- \\
- & 64 & 19,077 & 0.1872 \(\pm\) 0.0046 & 38.13 & 18.56 & 458.67 \\
- & 128 & 70,917 & --- & --- & --- & --- \\
+USHCN & 16 & \textbf{1,701} & 0.1908 \(\pm\) 0.0035 & \textbf{22.19} & \textbf{17.47} \\
+ & 32 & \underline{5,445} & \textbf{0.1818} \(\pm\) 0.0037 & \underline{27.48} & \underline{17.81} \\
+ & 64 & 19,077 & \underline{0.1872} \(\pm\) 0.0046 & 38.13 & 18.56 \\
+ & 128 & 70,917 & 0.1898 \(\pm\) 0.0142 & 59.74 & 20.34 \\
 \midrule
-Human Activity & 16 & \textbf{2,492} & --- & --- & --- & --- \\
- & 32 & \underline{7,020} & --- & --- & --- & --- \\
- & 64 & 22,220 & 0.1341 \(\pm\) 0.0083 & 33.66 & 20.01 & 177.68 \\
- & 128 & 77,196 & --- & --- & --- & --- \\
+Human Activity & 16 & \textbf{2,492} & 0.3059 \(\pm\) 0.0526 & \textbf{22.20} & \textbf{19.06} \\
+ & 32 & \underline{7,020} & 0.2071 \(\pm\) 0.0382 & \underline{25.92} & \underline{19.35} \\
+ & 64 & 22,220 & \underline{0.1341} \(\pm\) 0.0083 & 33.66 & 20.01 \\
+ & 128 & 77,196 & \textbf{0.1199} \(\pm\) 0.0101 & 50.14 & 21.60 \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+On USHCN, the lowest mean test MSE across widths was 0.1818 at \(H=32\).
+On Human Activity, the lowest mean test MSE across widths was 0.1199 at \(H=128\).

@@ -115,34 +115,29 @@ def collect():
 
 def table(groups):
     complete = all(len(g["runs"]) == len(SEEDS) for g in groups)
-    shared = lambda g: any(r["other_gpu_processes"] for r in g["runs"])
-    flagged = any(shared(g) and g["estimates"] for g in groups)
+    columns = ("MSE", "training_peak_allocated_memory", "inference_peak_allocated_memory")
     lines = [r"\begin{table}[pos=!htbp]", r"\centering", r"\small",
-             r"\caption{Forecasting performance as a function of latent width \(H\). Parameter counts follow Eq.~\eqref{eq:parameter-count}. MSE is the mean \(\pm\) sample standard deviation over five fits. Resource columns give five-fit means on the RTX 2080 SUPER, with batch sizes 16 (USHCN) and 32 (Human Activity). The \(H=64\) rows use the fits reported in the main text."
-             + " Bold and underlined values give the lowest and second-lowest parameter counts, errors and memory peaks within each complete comparison."
+             r"\caption{\dtami{} forecasting across latent widths \(H\) on USHCN and Human Activity. Mean squared error (MSE) is reported as the mean \(\pm\) sample standard deviation over five fits. Peak allocated GPU memory (MiB) during training and inference is averaged over those fits on the RTX 2080 SUPER, with batch sizes 16 (USHCN) and 32 (Human Activity). The \(H=64\) rows reuse the main forecasting runs."
+             + r" Bold and underlined values give the lowest and second-lowest parameter counts, errors and memory peaks within each complete comparison."
              + (" Dashes denote measurements awaiting all five fits." if not complete else "")
-             + (r" A dagger marks training times for a group in which another CUDA process was present during at least one fit." if flagged else "")
              + "}",
              r"\label{tab:appendix-width}", r"\setlength{\tabcolsep}{4pt}",
-             r"\begin{tabular}{lrrrrrr}", r"\toprule",
-             r" & & & & \multicolumn{2}{c}{Peak memory (MiB)} & Train time \\",
+             r"\begin{tabular}{lrrrrr}", r"\toprule",
+             r" & & & & \multicolumn{2}{c}{Peak memory (MiB)} \\",
              r"\cmidrule(lr){5-6}",
-             r"Dataset & \(H\) & Parameters & MSE & Train & Inference & (ms/iter.) \\",
+             r"Dataset & \(H\) & Parameters & MSE & Train & Inference \\",
              r"\midrule"]
     for dataset in FEATURES:
         block = [g for g in groups if g["dataset"] == dataset]
         if dataset != "USHCN":
             lines.append(r"\midrule")
         ranks = {}
-        for key in ("parameters", "MSE", *METRICS[2:5]):
+        for key in ("parameters", *columns):
             if key == "parameters":
                 values = [g[key] for g in block]
             else:
                 values = [g["estimates"][key]["mean"] for g in block if key in g["estimates"]]
             ranks[key] = sorted(set(values))[:2] if len(values) == len(block) else []
-        # No exclusivity log exists for the historical H=64 fits. Timings
-        # describe each native run; they are not ranked across GPU workloads.
-        ranks["training_ms_per_iteration"] = []
         def mark(val, key, label):
             rank = ranks[key]
             if val in rank:
@@ -152,7 +147,7 @@ def table(groups):
             h, n, estimates = g["width"], g["parameters"], g["estimates"]
             label = ("Human Activity" if dataset == "HumanActivity" else dataset) if i == 0 else ""
             row = [label, str(h), mark(n, "parameters", f"{n:,}")]
-            for key in ("MSE", *METRICS[2:5]):
+            for key in columns:
                 if key not in estimates:
                     row.append("---")
                     continue
@@ -160,8 +155,6 @@ def table(groups):
                 text = mark(m, key, f"{m:.4f}" if key == "MSE" else f"{m:.2f}")
                 if key == "MSE":
                     text += rf" \(\pm\) {s:.4f}"
-                if key == "training_ms_per_iteration" and shared(g):
-                    text += r"\(^{\dagger}\)"
                 row.append(text)
             lines.append(" & ".join(row) + r" \\")
     lines.extend([r"\bottomrule", r"\end{tabular}", r"\end{table}", ""])

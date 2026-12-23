@@ -1,6 +1,6 @@
 \begin{table}[pos=!htbp]
 \centering\small
-\caption{PhysioNet interpolation with half of each stay's observed timestamps available as context. The first nine rows reproduce Table~1 of \citet{shukla2022hetvae}, including the published dispersions. The \dtami{} row gives the mean and sample standard deviation over five fresh fits. Bold and underlined entries mark the two lowest values in each column.}
+\caption{Interpolation on PhysioNet Challenge 2012. A random sample of \(\lfloor n/2\rfloor\) of each stay's \(n\) observed timestamps forms the context. Errors are pooled over recorded values withheld at the remaining timestamps. The comparator values and dispersions are from Table~1 of \citet{shukla2022hetvae}. The \dtami{} row gives means \(\pm\) sample standard deviations across five fits. A dash indicates that negative log-likelihood is undefined for the point prediction. Bold and underlined values mark the lowest and second-lowest results in each column.}
 \label{tab:shukla-physionet}
 \begin{tabular}{lrrr}
 \toprule

@@ -1,7 +1,7 @@
 \begin{table}[pos=!htbp]
 \centering
 \scriptsize
-\caption{Human Activity forecasting. MSE and MAE are means $\pm$ sample SD over five seeds for learned models. Resource columns give trainable parameter counts, mean peak allocated GPU memory (MiB), training time (ms per iteration), and inference time (ms per series). Persistence was evaluated once. Bold and underlined values indicate first and second place, respectively.}
+\caption{Human Activity forecasting for the next 300\,ms after 3\,s of sensor observations. Mean squared error (MSE) and mean absolute error (MAE) score the observed test coordinates. For learned models, errors are means \(\pm\) sample standard deviations over five seeds. Peak allocated GPU memory (MiB), training time (ms per iteration) and inference time (ms per series) are means across the same runs at batch size 32. Parameter counts include all trainable tensors. Last-observation persistence was evaluated once. Dashes mark inapplicable training measures. Bold and underlined values indicate first and second place, respectively.}
 \label{tab:human-activity-current}
 \setlength{\tabcolsep}{3pt}
 \begin{tabular}{lrrrrrrr}

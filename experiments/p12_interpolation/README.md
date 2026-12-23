@@ -1,6 +1,6 @@
 # Two-sided interpolation on PhysioNet Challenge 2012
 
-This is the real-data interpolation experiment in Section 4.5. The P12 records cover the first 48 hours of intensive care. We retain PyOmniTS's stay split and hourly aggregates and define a separate interpolation task. [PhysioNet Challenge 2012](https://physionet.org/content/challenge-2012/1.0.0/) · [PyOmniTS snapshot](https://github.com/Ladbaby/PyOmniTS/tree/47d8a2ff774ee12ccae451b3f11c5e778dca3902)
+This archived experiment evaluates contiguous gaps in the P12 records. The manuscript’s interpolation comparison uses the [HeTVAE protocol](../shukla_physionet/README.md). The P12 records cover the first 48 hours of intensive care. We retain PyOmniTS's stay split and hourly aggregates and define a separate interpolation task. [PhysioNet Challenge 2012](https://physionet.org/content/challenge-2012/1.0.0/) · [PyOmniTS snapshot](https://github.com/Ladbaby/PyOmniTS/tree/47d8a2ff774ee12ccae451b3f11c5e778dca3902)
 
 ## Task
 

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DTAMI-C · Forecast diagnostics</title>
+<style>
+:root{color-scheme:light;--ink:#172a38;--muted:#495f6b;--line:#cbd6da;--accent:#116361;--paper:#fff;--bg:#f4f7f6;--model:#075e91;--persist:#ab4d00;--peer:#864575}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.48 system-ui,sans-serif}main,header>div{max-width:1180px;margin:auto;padding:0 24px}header{background:#17383b;color:#fff;padding:22px 0}header>div{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}h1{font:600 clamp(26px,4vw,36px)/1.1 Georgia,serif;margin:3px 0}h2{font:600 24px/1.15 Georgia,serif;margin:0}p{margin:8px 0;color:var(--muted)}small, .muted{color:var(--muted)}main{padding-top:18px;padding-bottom:40px}.tabs{display:flex;gap:5px}.tabs button{background:transparent;color:#fff;border:1px solid #88a6a6}.tabs button[aria-pressed=true]{background:#e2f1e8;color:#183739}.card{background:var(--paper);border:1px solid var(--line);border-radius:8px;margin:14px 0;padding:20px}.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.summary div{padding:0 12px;border-left:3px solid var(--line)}.summary strong{font:600 27px/1.3 Georgia,serif;display:block;font-variant-numeric:tabular-nums}.summary small{font-size:12px}button,select{font:inherit;border:1px solid #aebfc2;padding:6px 9px;border-radius:4px;background:white;color:var(--ink);max-width:100%}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}button:hover,select:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #ce8b24;outline-offset:2px}.controls{display:flex;gap:10px 15px;flex-wrap:wrap;align-items:end;margin:16px 0}.controls label{font-size:12px;font-weight:650;color:var(--muted);display:grid;gap:4px}.controls select{font-size:14px;font-weight:400}.stepper{display:flex;gap:3px}.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:9px 0 3px}.legend label,.legend span{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600}.legend input{margin:0;accent-color:currentColor}.legend label{cursor:pointer}.chart{position:relative;border-top:1px solid #e0e7e8;margin-top:8px}svg{display:block;width:100%;height:auto;font:11px system-ui,sans-serif;color:var(--muted)}.numbers{font-variant-numeric:tabular-nums}.tip{position:absolute;pointer-events:none;background:#fff;color:var(--ink);border:1px solid var(--line);padding:7px 10px;box-shadow:0 3px 12px #163c4626;font-size:12px;z-index:2;border-radius:4px;white-space:pre-line}.tip[hidden]{display:none}.motion-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:18px}.motion-head h3{margin:0;font:600 19px Georgia,serif}.move-row{display:grid;grid-template-columns:110px 1fr 72px;gap:10px;align-items:center;margin:5px 0;font-size:13px;font-variant-numeric:tabular-nums}.track{height:10px;background:#edf1f1}.track i{display:block;height:100%}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}th,td{text-align:right;border-bottom:1px solid #dde4e4;padding:6px 10px;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-size:12px}tbody tr:last-child td{border-bottom:0}.axis{stroke:#adbdc0}.grid{stroke:#e3eaea}details{margin-top:12px}summary{cursor:pointer;color:var(--accent);font-weight:600}.insight{border-left:3px solid #54807a;padding-left:12px;margin:11px 0}.note{font-size:13px}.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}.sub{font-weight:650;margin:15px 0 6px}.zoom{margin-left:auto}footer{color:var(--muted);font-size:13px;padding:4px 2px}@media(max-width:720px){main,header>div{padding-left:12px;padding-right:12px}.card{padding:13px}.split{display:block}.summary div{padding:0 6px}.summary strong{font-size:22px}.controls{gap:7px}.zoom{margin-left:0}th,td{padding:5px}.summary small{display:none}}@media print{body{background:white}.card{break-inside:avoid}.tabs,.stepper{display:none}}
+</style></head>
+<body><header><div><h1>DTAMI-C forecast diagnostics</h1><nav aria-label="Dataset" class="tabs" id="tabs"></nav></div></header>
+<main><section class="card"><h2 id="datasetTitle"></h2><p id="description"></p><div id="summary" class="summary"></div><p class="insight" id="reading"></p><p class="note">Test MSE over observed target values, averaged over five fits for each learned model. Persistence repeats the last observed value of each channel.</p></section>
+<section class="card" aria-labelledby="trajHeading"><h2 id="trajHeading">Held-out trajectories</h2>
+<div class="controls"><label>Order windows by<select id="order"><option value="median">Typical error gap first</option><option value="loss">Largest DTAMI-C loss to persistence</option><option value="gain">Largest DTAMI-C gain over persistence</option><option value="number">Dataset order</option></select></label><label>Window / record<select id="sample"></select></label><div class="stepper"><button id="prev" title="Previous window" aria-label="Previous window">←</button><button id="next" title="Next window" aria-label="Next window">→</button></div><label id="channelLabel">Sensor or variable<select id="group"></select></label><label>Training seed<select id="seed"></select></label><label>Vertical scale<select id="level"><option value="absolute">Recorded value</option><option value="change">Change from last observation</option></select></label><label class="zoom">Time range<select id="range"><option value="near">Near forecast cutoff</option><option value="full">Full history</option><option value="target">Forecast only</option></select></label></div>
+<p class="numbers" id="windowInfo" aria-live="polite"></p><div id="examples" class="legend" hidden></div><div class="legend" id="legend"></div>
+<div id="charts"></div><p class="note" id="axisNote"></p>
+<details id="pointDetails"><summary>Recorded and predicted values in the selected window and channel group (original scale)</summary><div id="points" class="table-wrap"></div></details>
+</section>
+<section class="card"><h2>Where does the forecast error occur?</h2><p>These summaries cover the entire selected test set. Each scored measurement contributes once per fit. Learned-model MSEs are averaged across the five seeds.</p>
+<div class="motion-head"><h3>Distance from the last observation</h3><select id="movementChannel" aria-label="Channel for displacement comparison"></select></div><p class="note">Mean absolute change from the last same-channel observation to the recorded target or model prediction, using targets with an observed history. Larger bars indicate larger predicted or observed movements, regardless of direction.</p><div id="movement"></div>
+<div class="split"><div><div class="sub">MSE by observed change</div><p class="note">Targets are grouped by their absolute difference from the last observed value of the same channel. Bins use the test-set quartiles. This uses the outcome to describe error after evaluation.</p><div class="table-wrap" id="bins"></div></div><div><div class="sub">MSE by channel</div><p class="note">Compare each channel with persistence and the learned comparator on the same recorded values.</p><div class="table-wrap" id="channels"></div></div></div>
+<p class="insight" id="finding"></p>
+</section><details class="card"><summary>Evaluation and plotting details</summary><p id="methods"></p><p>Window ordering uses each window’s DTAMI-C MSE minus persistence MSE, averaged over the five fits and all scored channels. “Typical” starts with the window closest to the median gap. Trajectories show one fit at a time. Lines connect the available points for visual reference. The numeric table lists every scored value in the selected channel group on the original scale.</p><p>GPU memory and timing are reported in the manuscript. This viewer replays the archived checkpoints and checks errors against the original benchmark runs. It is self-contained and works offline.</p></details>
+</main><script type="application/json" id="forecast-data">__DATA__</script><script>
+"use strict";
+const DATA=JSON.parse(document.getElementById("forecast-data").textContent);
+const $=id=>document.getElementById(id);
+const fmt=x=>Number.isFinite(x)?x.toFixed(4):"—";
+const average=values=>values.length?values.reduce((a,b)=>a+b,0)/values.length:NaN;
+const quantile=(values,p)=>{const a=(values.length-1)*p;return values[Math.floor(a)]+(a%1)*(values[Math.ceil(a)]-values[Math.floor(a)])};
+const names={DTAMI_C:"DTAMI-C",LastObservation:"Persistence",HyperIMTS:"HyperIMTS",Warpformer:"Warpformer"};
+const palette=["#075e91","#ab4d00","#864575"], ink="#1f323b";
+const el=(tag,txt)=>{const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;return e};
+function options(sel,pairs,chosen){sel.replaceChildren(...pairs.map(([v,t])=>new Option(t,String(v))));if(chosen!==undefined)sel.value=String(chosen)}
+function table(container,heads,rows){const t=el("table"),tr=el("tr");heads.forEach(h=>tr.append(el("th",h)));t.createTHead().append(tr);const b=t.createTBody();rows.forEach(row=>{const r=b.insertRow();row.forEach(v=>r.append(el("td",v)))});container.replaceChildren(t)}
+const configs={
+ HumanActivity:{name:"Human Activity",descr:"Three seconds of irregular body-position measurements followed by a 300 ms forecast. The test windows come from three recordings of one participant.",unit:"ms",peer:"HyperIMTS",axis:"Recorded coordinate",methods:"Test windows start every 4,000 ms within each recording. The horizontal axis uses milliseconds relative to the forecast cutoff. Coordinate values are in the recorded units. The models receive timestamps normalized within each window using its first context and last available timestamp. An observed timestamp may contain only one sensor."},
+ USHCN:{name:"USHCN",descr:"Climate measurements from held-out stations. The task predicts observed channels at the next three timestamps after benchmark time 149.5.",unit:"benchmark time units",peer:"Warpformer",axis:"Benchmark value",methods:"The horizontal axis shows benchmark time relative to the cutoff at 149.5. The model receives benchmark time divided by 200. If a channel has no observed history, the benchmark’s persistence forecast is zero. Channel values are plotted on the scale supplied by the benchmark."}};
+const cache={};let key,d,cfg,models,groups,active,ordered,selected,shown;
+function makeStats(){
+ const scores=d.channels.map(()=>({n:0,s:[0,0,0]})),motion=d.channels.map(()=>({n:0,s:[0,0,0,0]})),items=[],windows=[];
+ d.windows.forEach((w,idx)=>{
+  const prior=Array(d.channels.length).fill(null);w.context.forEach(([,ch,v])=>prior[ch]=v);
+  const local=[0,0,0];
+  w.targets.forEach(([t,ch,v],j)=>{
+   const sq=models.map(m=>average(d.models[m].map(seed=>(w.predictions[m][seed][j]-v)**2)));
+   scores[ch].n++;sq.forEach((s,k)=>{scores[ch].s[k]+=s;local[k]+=s});
+   if(prior[ch]!==null){
+    const base=prior[ch],observed=Math.abs(v-base),r=motion[ch];items.push({change:observed,sq});r.n++;r.s[0]+=observed;
+    models.forEach((m,k)=>r.s[k+1]+=average(d.models[m].map(seed=>Math.abs(w.predictions[m][seed][j]-base))))
+   }
+  });
+  const n=w.targets.length;windows.push({idx,n,gap:n?(local[0]-local[1])/n:NaN})
+ });
+ const changes=items.map(x=>x.change).sort((a,b)=>a-b),cuts=[.25,.5,.75].map(p=>quantile(changes,p)),bins=cuts.concat(Infinity).map(()=>({n:0,s:[0,0,0]}));
+ items.forEach(item=>{const i=cuts.findIndex(q=>item.change<=q),bin=bins[i===-1?3:i];bin.n++;item.sq.forEach((v,k)=>bin.s[k]+=v)});
+ return {scores,motion,windows,bins,cuts,total:windows.reduce((a,w)=>a+w.n,0),withPrior:items.length}
+}
+function nameWindow(w){return (key==="USHCN"?"Station ":"")+String(w.record_id)+(key==="HumanActivity"?" · "+w.window_start_ms+" ms":"")+" · #"+w.id}
+function motionPanel(){
+ const ch=Number($("movementChannel").value),parts=ch<0?active.motion:[active.motion[ch]],n=parts.reduce((s,p)=>s+p.n,0);
+ const values=[0,1,2,3].map(i=>parts.reduce((s,p)=>s+p.s[i],0)/n),max=Math.max(...values);
+ $("movement").replaceChildren(...["Observed target",...models.map(m=>names[m])].map((name,i)=>{
+  const row=el("div");row.className="move-row";const track=el("div"),bar=el("i");track.className="track";bar.style.width=(max?values[i]*100/max:0)+"%";bar.style.backgroundColor=[ink,...palette][i];track.append(bar);row.append(el("span",name),track,el("span",fmt(values[i])));return row}));
+}
+$("movementChannel").onchange=motionPanel;
+function summary(){
+ $("reading").textContent=key==="HumanActivity"?"Across 5,910 scored coordinates, the mean absolute change from the last reading was 0.1225. DTAMI-C predicted a mean absolute change of 0.2801 and HyperIMTS 0.0761. Choose “Change from last observation” below to inspect how far each forecast moves.":"Four Value_0 targets at stations 347 and 306 accounted for 61.2% of the total squared-error reduction of DTAMI-C over persistence. Each last reading exceeded 5 and the next two recorded values were about −0.306 on the benchmark scale.";
+ const metrics=models.map(m=>average(Object.values(d.metrics[m]).map(s=>s.mse)));
+ $("datasetTitle").textContent=cfg.name;$("description").textContent=cfg.descr;
+ $("summary").replaceChildren(...models.map((m,i)=>{const e=el("div");e.style.borderColor=palette[i];e.append(el("span",names[m]),el("strong",fmt(metrics[i])),el("small",i===1?"One deterministic run":"Five-seed mean"));return e}));
+ options($("movementChannel"),[[-1,"All channels"],...d.channels.map((n,i)=>[i,n])]);motionPanel();
+ const heads=["Channel","Targets",...models.map(m=>names[m])],statRow=(label,r)=>[label,r.n.toLocaleString("en-US"),...r.s.map(value=>fmt(value/r.n))];
+ table($("channels"),heads,active.scores.map((r,i)=>statRow(d.channels[i],r)));
+ const labels=["≤ "+fmt(active.cuts[0]),...active.cuts.slice(1).map((v,i)=>"> "+fmt(active.cuts[i])+" to "+fmt(v)),"> "+fmt(active.cuts[2])];
+ table($("bins"),["Absolute change",...heads.slice(1)],active.bins.map((r,i)=>statRow(labels[i],r)));
+ const won=active.windows.filter(w=>w.n&&w.gap<0).length;
+ $("finding").textContent="DTAMI-C had lower five-seed mean MSE than persistence in "+won+" of "+active.windows.filter(w=>w.n).length+" scored windows. The change bins cover "+active.withPrior.toLocaleString("en-US")+" of "+active.total.toLocaleString("en-US")+" targets with an observed same-channel history.";
+ const examples=$("examples");examples.replaceChildren();examples.style.display=key==="USHCN"?"flex":"none";
+ if(key==="USHCN"){examples.append(el("small","Inspect high-impact cases"));[347,306].forEach(station=>{const b=el("button","Station "+station);b.onclick=()=>{$("sample").value=String(d.windows.findIndex(w=>Number(w.record_id)===station));$("group").value="0";$("range").value="full";updateWindow()};examples.append(b)})}
+ $("methods").textContent=cfg.methods;
+}
+function setDataset(k){
+ key=k;d=DATA[k];cfg=configs[k];models=["DTAMI_C","LastObservation",cfg.peer];shown=[true,true,true];
+ groups=k==="HumanActivity"?["Left ankle","Right ankle","Chest","Belt"].map((n,i)=>({n,chs:[3*i,3*i+1,3*i+2]})):d.channels.map((n,i)=>({n,chs:[i]}));
+ active=cache[k]??(cache[k]=makeStats());
+ [...$("tabs").children].forEach(b=>b.setAttribute("aria-pressed",String(k===b.dataset.k)));
+ options($("group"),groups.map((g,i)=>[i,g.n]));options($("seed"),d.models.DTAMI_C.map(s=>[s,s]));
+ $("order").value="median";$("range").value="near";summary();sortWindows();legend();updateWindow(true)
+}
+function sortWindows(){
+ const mode=$("order").value,valid=active.windows.filter(w=>w.n),median=quantile(valid.map(w=>w.gap).sort((a,b)=>a-b),.5);
+ const rank=w=>mode==="number"?w.idx:mode==="gain"?w.gap:mode==="loss"?-w.gap:Math.abs(w.gap-median);
+ ordered=valid.slice().sort((a,b)=>rank(a)-rank(b)||a.idx-b.idx).map(w=>w.idx);
+ options($("sample"),ordered.map(i=>[i,nameWindow(d.windows[i])]));
+}
+function legend(){
+ const target=el("span","◆ Target"),history=el("span","● History");
+ $("legend").replaceChildren(history,target,...models.map((m,i)=>{const l=el("label"),cb=el("input");cb.type="checkbox";cb.checked=shown[i];cb.onchange=()=>{shown[i]=cb.checked;draw()};l.style.color=palette[i];l.append(cb,names[m]);return l}))
+}
+function updateWindow(chooseGroup=false){
+ selected=Number($("sample").value);const pos=ordered.indexOf(selected),w=d.windows[selected];$("prev").disabled=pos<=0;$("next").disabled=pos===ordered.length-1;
+ if(chooseGroup||!w.targets.some(t=>groups[+$("group").value].chs.includes(t[1]))){
+  $("group").value=String(groups.findIndex(g=>w.targets.some(t=>g.chs.includes(t[1]))));
+ }
+ draw()
+}
+function svg(tag,attrs={},text){const n=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(text!==undefined)n.textContent=text;return n}
+function timeLabel(t){return Math.abs(t-Math.round(t))<.0001?String(Math.round(t)):t.toFixed(1)}
+function series(w,j){return models.map(m=>w.predictions[m][m==="LastObservation"?"deterministic":$("seed").value][j])}
+function draw(){
+ const w=d.windows[selected],g=groups[+$("group").value],root=$("charts");root.replaceChildren();
+ const targets=w.targets.map(([t,ch,v],j)=>({t,ch,v,p:series(w,j)})).filter(r=>g.chs.includes(r.ch));
+ const scored=w.targets.length,shownMSE=models.map((m,i)=>average(w.targets.map((p,j)=>(series(w,j)[i]-p[2])**2)));
+ $("windowInfo").textContent=nameWindow(w)+"  ·  "+scored+" scored coordinates  ·  Window MSE, seed "+$("seed").value+": "+models.map((m,i)=>names[m]+" "+fmt(shownMSE[i])).join("  /  ");
+ $("axisNote").textContent="Time relative to forecast cutoff ("+cfg.unit+"). Shading marks the forecast interval. Each panel has its own vertical scale. Hover or tap near a point for plotted values.";
+ const lo=Math.min(0,...w.context.map(t=>t[0])),hi=key==="HumanActivity"?300:Math.max(...w.targets.map(t=>t[0]),.01);
+ const xmin=$("range").value==="target"?0:$("range").value==="full"?lo:key==="HumanActivity"?-500:Math.max(lo,-Math.max(3,hi*2));
+ g.chs.forEach(ch=>{
+  const past=w.context.filter(row=>row[1]===ch),relative=$("level").value==="change";
+  if(relative&&!past.length){const msg=el("p",d.channels[ch]+" · No same-channel history from which to measure change.");root.append(msg);return}
+  const origin=relative?past[past.length-1][2]:0;
+  const h=past.filter(row=>row[0]>=xmin).map(([t,,v])=>({t,v:v-origin}));
+  const f=targets.filter(row=>row.ch===ch).map(row=>({...row,v:row.v-origin,p:row.p.map(x=>x-origin)}));
+  drawChart(root,d.channels[ch]+(relative?" · change from last observation":""),h,f,xmin,hi)
+ });
+ table($("points"),["Time ("+cfg.unit+")","Channel","Target",...models.map(m=>names[m])],targets.map(r=>[timeLabel(r.t),d.channels[r.ch],fmt(r.v),...r.p.map(fmt)]));
+}
+function drawChart(root,title,history,future,xmin,xmax){
+ const box=el("div");box.className="chart";root.append(box);const W=Math.max(300,Math.round(box.clientWidth)),H=174,l=63,r=19,top=27,bot=25;
+ const chart=svg("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":title+" trajectory"});box.append(chart);
+ const vals=history.map(x=>x.v).concat(future.flatMap(x=>[x.v,...x.p.filter((v,i)=>shown[i])]));let low=vals.length?Math.min(...vals):0,high=vals.length?Math.max(...vals):1;
+ const pad=(high-low)*.11||Math.max(.03,Math.abs(high)*.02);low-=pad;high+=pad;
+ const X=t=>l+(t-xmin)/(xmax-xmin||1)*(W-l-r),Y=v=>H-bot-(v-low)/(high-low)*(H-bot-top),add=(tag,atts,txt)=>chart.append(svg(tag,atts,txt));
+ add("rect",{x:X(0),y:top,width:Math.max(0,X(xmax)-X(0)),height:H-bot-top,fill:"#eef7f2"});
+ add("text",{x:l,y:16,fill:ink,"font-weight":650},title);
+ if(!future.length)add("text",{x:W-r,y:16,"text-anchor":"end",fill:"#64747b"},"No scored target");
+ for(let i=0;i<4;i++){const val=low+(high-low)*i/3,y=Y(val);add("line",{x1:l,x2:W-r,y1:y,y2:y,class:"grid"});add("text",{x:l-6,y:y+4,"text-anchor":"end",fill:"#456"},String(+val.toPrecision(4)))}
+ const ticks=[xmin,(xmin+xmax)/2,xmax,0].sort((a,b)=>a-b).filter((t,i,arr)=>!i||t-arr[i-1]>(xmax-xmin)*.065||t===0&&arr[i-1]!==0);
+ for(const t of ticks)add("text",{x:X(t),y:H-6,"text-anchor":"middle",fill:"#456"},timeLabel(t));
+ add("line",{x1:X(0),x2:X(0),y1:top,y2:H-bot,stroke:"#70958a","stroke-dasharray":"4 3"});
+ const trace=(arr,color,dash,shape)=>{
+  if(arr.length>1)add("polyline",{points:arr.map(p=>X(p.t)+","+Y(p.v)).join(" "),fill:"none",stroke:color,"stroke-width":1.6,"stroke-dasharray":dash});
+  arr.forEach(p=>{const x=X(p.t),y=Y(p.v);if(shape==="diamond")add("polygon",{points:[x+","+ (y-3.8),(x+3.8)+","+y,x+","+(y+3.8),(x-3.8)+","+y].join(" "),fill:"#fff",stroke:color,"stroke-width":1.8});else add("circle",{cx:x,cy:y,r:shape==="history"?1.8:2.4,fill:color})})
+ };
+ trace(history,"#697b82","","history");models.forEach((m,i)=>{if(shown[i])trace(future.map(p=>({t:p.t,v:p.p[i]})),palette[i],["","5 4","2 3"][i],"model")});trace(future,ink,"","diamond");
+ const pts=[...history,...future],tip=el("div");tip.className="tip";tip.hidden=true;box.append(tip);
+ const cursor=svg("line",{y1:top,y2:H-bot,stroke:"#667","stroke-width":1,"stroke-dasharray":"2 3",visibility:"hidden"});chart.append(cursor);
+ function hover(e){if(!pts.length)return;const rect=chart.getBoundingClientRect(),px=(e.clientX-rect.left)*W/rect.width;
+ const p=pts.reduce((a,b)=>Math.abs(X(a.t)-px)<Math.abs(X(b.t)-px)?a:b);cursor.setAttribute("x1",X(p.t));cursor.setAttribute("x2",X(p.t));cursor.setAttribute("visibility","visible");
+ tip.textContent=timeLabel(p.t)+" "+cfg.unit+" · "+title+"\n"+(p.p?"Target":"History")+"  "+fmt(p.v)+(p.p?"\n"+models.map((m,i)=>shown[i]?names[m]+"  "+fmt(p.p[i]):"").filter(Boolean).join("\n"):"");
+ tip.hidden=false;tip.style.top="10px";tip.style.left=Math.max(0,Math.min(box.clientWidth-tip.offsetWidth-4,px+12))+"px"}
+ chart.onpointermove=hover;chart.onpointerdown=hover;chart.onpointerleave=()=>{tip.hidden=true;cursor.setAttribute("visibility","hidden")}
+}
+Object.keys(DATA).forEach(k=>{const b=el("button",configs[k].name);b.dataset.k=k;b.onclick=()=>setDataset(k);$("tabs").append(b)});
+$("sample").onchange=()=>updateWindow();$("order").onchange=()=>{sortWindows();updateWindow()};$("prev").onclick=()=>{$("sample").selectedIndex--;updateWindow()};$("next").onclick=()=>{$("sample").selectedIndex++;updateWindow()};
+for(const id of ["seed","group","range","level"])$(id).onchange=draw;
+let timer;window.addEventListener("resize",()=>{clearTimeout(timer);timer=setTimeout(draw,120)});
+setDataset("HumanActivity");
+</script></body></html>

@@ -1,10 +1,10 @@
 \section{PhysioNet interpolation by target position}
 \label{app:physionet-context}
-We grouped each withheld measurement by its timestamp relative to the visible timestamps in the same stay. An interior target has visible timestamps both before and after it. An observation in any channel provides context at its timestamp. A boundary target precedes the first visible timestamp or follows the last. Both groups use the same five fitted models and the fixed masks of Section~\ref{sec:interpolation}.
+We grouped each withheld measurement by its timestamp relative to the visible timestamps in the same stay. An interior target has visible timestamps both before and after it. An observation in any channel provides context at its timestamp. A boundary target precedes the first visible timestamp or follows the last. Both groups use the same five fitted models and the fixed masks of Section~\ref{sec:interpolation}. Table~\ref{tab:physionet-context} reports the errors by target position.
 
 \begin{table}[pos=!htbp]
 \centering\small
-\caption{PhysioNet test errors by available context. Each withheld scalar contributes once. Entries give the mean and sample standard deviation over five training seeds.}
+\caption{PhysioNet test errors by the position of each withheld target relative to the visible timestamps in its stay. Each withheld scalar contributes once. Mean absolute error (MAE) and mean squared error (MSE) are reported as means \(\pm\) sample standard deviations across five \dtami{} fits with the same test mask.}
 \label{tab:physionet-context}
 \begin{tabular}{lrrr}
 \toprule
@@ -18,5 +18,4 @@ All targets & 351,694 & 0.4016 $\pm$ 0.0009 & 0.5651 $\pm$ 0.0044 \\
 \end{tabular}
 \end{table}
 
-Interior targets account for 94.4\% of the scored measurements. The mean errors were higher at boundary targets (Table~\ref{tab:physionet-context}). The groups contain different measurements, so their error difference also reflects which targets fall near a boundary. The pooled scores reproduce the \dtami{} row in Table~\ref{tab:shukla-physionet}. The nine comparator rows in that table are the pooled scores reported by \citet{shukla2022hetvae}.
-\FloatBarrier
+Interior targets account for 94.4\% of the scored measurements. The mean errors were higher at boundary targets. The groups contain different measurements, so their error difference also reflects which targets fall near a boundary. The pooled scores reproduce the \dtami{} row in Table~\ref{tab:shukla-physionet}. The nine comparator rows in that table are the pooled scores reported by \citet{shukla2022hetvae}.

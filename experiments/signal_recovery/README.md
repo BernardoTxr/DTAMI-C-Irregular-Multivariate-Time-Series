@@ -1,5 +1,7 @@
 # Recovery of three damped oscillations from noisy prefixes
 
+Section 4.1 and Figure 2 of the journal manuscript use the [two-sided, peak-initialized experiment](signed_latent/README.md). This directory documents the earlier prefix-only experiment.
+
 This experiment trains the current PyOmniTS DTAMI-C adapter from scratch and asks two separate questions. Can its forecast recover the noise-free signals inside a held-out block, and do the fitted modes recover the simulator frequencies and decay rates? The model receives mixed channels. The known mixing matrix is used by the evaluator to score individual components in physical coordinates. It is never supplied to the model. This design does not establish blind source separation.
 
 ## Protocol

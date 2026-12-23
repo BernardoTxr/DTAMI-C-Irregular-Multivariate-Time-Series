@@ -66,12 +66,11 @@ def manuscript(rows):
         r"We grouped each withheld measurement by its timestamp relative to the visible timestamps in the same stay. "
         r"An interior target has visible timestamps both before and after it. An observation in any channel provides context at its timestamp. "
         r"A boundary target precedes the first visible timestamp or follows the last. "
-        r"Both groups use the same five fitted models and the fixed masks of Section~\ref{sec:interpolation}.",
+        r"Both groups use the same five fitted models and the fixed masks of Section~\ref{sec:interpolation}. Table~\ref{tab:physionet-context} reports the errors by target position.",
         "",
         r"\begin{table}[pos=!htbp]",
         r"\centering\small",
-        r"\caption{PhysioNet test errors by available context. Each withheld scalar contributes once. "
-        r"Entries give the mean and sample standard deviation over five training seeds.}",
+        r"\caption{PhysioNet test errors by the position of each withheld target relative to the visible timestamps in its stay. Each withheld scalar contributes once. Mean absolute error (MAE) and mean squared error (MSE) are reported as means \(\pm\) sample standard deviations across five \dtami{} fits with the same test mask.}",
         r"\label{tab:physionet-context}",
         r"\begin{tabular}{lrrr}", r"\toprule",
         r"Visible timestamps & Scored measurements & MAE & MSE \\", r"\midrule",
@@ -85,11 +84,11 @@ def manuscript(rows):
     lines += [
         r"\bottomrule", r"\end{tabular}", r"\end{table}", "",
         f"Interior targets account for {fraction:.1f}\\% of the scored measurements. "
-        r"The mean errors were higher at boundary targets (Table~\ref{tab:physionet-context}). "
+        r"The mean errors were higher at boundary targets. "
         r"The groups contain different measurements, so their error difference also reflects which targets fall near a boundary. "
         r"The pooled scores reproduce the \dtami{} row in Table~\ref{tab:shukla-physionet}. "
         r"The nine comparator rows in that table are the pooled scores reported by \citet{shukla2022hetvae}.",
-        r"\FloatBarrier", "",
+        "",
     ]
     return "\n".join(lines)
 

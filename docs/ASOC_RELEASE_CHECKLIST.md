@@ -1,7 +1,6 @@
-# ASOC release checklist
+# Archived October 2026 campaign checklist
 
-Status date: 2026-10-29. An unchecked box remains a manuscript or release
-gate; completed experiment evidence is explicitly marked below.
+This checklist records the state of the October campaign on 29 October 2026. Its checkboxes reflect the decisions and work outstanding on that date. The [repository README](../README.md) lists the experiments and results in the current manuscript.
 
 ## Already done
 

@@ -88,10 +88,7 @@ def make_table(published, measured):
         return text
 
     lines = [r"\begin{table}[pos=!htbp]",r"\centering\small",
-        r"\caption{PhysioNet interpolation with half of each stay's observed timestamps available as context. "
-        r"The first nine rows reproduce Table~1 of \citet{shukla2022hetvae}, including the published dispersions. "
-        r"The \dtami{} row gives the mean and sample standard deviation over five fresh fits. "
-        r"Bold and underlined entries mark the two lowest values in each column.}",
+        r"\caption{Interpolation on PhysioNet Challenge 2012. A random sample of \(\lfloor n/2\rfloor\) of each stay's \(n\) observed timestamps forms the context. Errors are pooled over recorded values withheld at the remaining timestamps. The comparator values and dispersions are from Table~1 of \citet{shukla2022hetvae}. The \dtami{} row gives means \(\pm\) sample standard deviations across five fits. A dash indicates that negative log-likelihood is undefined for the point prediction. Bold and underlined values mark the lowest and second-lowest results in each column.}",
         r"\label{tab:shukla-physionet}",r"\begin{tabular}{lrrr}",r"\toprule",
         r"Method & Negative log-likelihood & Mean absolute error & Mean squared error \\",r"\midrule"]
     for row in rows:

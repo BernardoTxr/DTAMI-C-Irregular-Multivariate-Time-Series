@@ -102,20 +102,14 @@
   "manuscript_experiments": [
     {
       "section": "4.1",
-      "study": "Signal recovery",
+      "study": "Local frequency refinement in two-sided interpolation",
       "artifacts": [
-        "experiments/signal_recovery/signed_latent/results/summary.json"
+        "experiments/signal_recovery/signed_latent/results/summary.json",
+        "experiments/signal_recovery/signed_latent/results/mode_parameters.csv"
       ]
     },
     {
       "section": "4.2",
-      "study": "Effect of basis regularization on USHCN",
-      "artifacts": [
-        "asoc/current_ushcn_results/beta.tex"
-      ]
-    },
-    {
-      "section": "4.3",
       "study": "USHCN forecasting with PyOmniTS",
       "artifacts": [
         "asoc/current_ushcn_results/forecasting.json",
@@ -123,14 +117,15 @@
       ]
     },
     {
-      "section": "4.4",
+      "section": "4.3",
       "study": "Human Activity forecasting with PyOmniTS",
       "artifacts": [
-        "experiments/human_activity_forecasting/summary.json"
+        "experiments/human_activity_forecasting/summary.json",
+        "experiments/human_activity_forecasting/results/spike_comparison.json"
       ]
     },
     {
-      "section": "4.5",
+      "section": "4.4",
       "study": "PhysioNet interpolation under the HeTVAE protocol",
       "artifacts": [
         "experiments/shukla_physionet/results/comparison.json"
@@ -146,8 +141,9 @@
     },
     {
       "section": "B",
-      "study": "Per-seed mode recovery and USHCN regularization",
+      "study": "Effect of basis regularization on USHCN",
       "artifacts": [
+        "asoc/current_ushcn_results/beta.tex",
         "experiments/signal_recovery/signed_latent/results/appendix_recovery.tex"
       ]
     },

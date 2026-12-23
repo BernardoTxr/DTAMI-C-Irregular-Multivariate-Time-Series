@@ -137,12 +137,17 @@ def render_table(summary: dict, selected: list[dict], *, dataset: str = "USHCN",
                            if model["estimates"][field] is not None)
         for field in METRICS
     }
+    if dataset == "USHCN":
+        task = r"USHCN forecasting for the next three timestamps after benchmark time 149.5. Mean squared error (MSE) and mean absolute error (MAE) score the observed test values."
+        batch_size = 16
+    else:
+        task = r"Human Activity forecasting for the next 300\,ms after 3\,s of sensor observations. Mean squared error (MSE) and mean absolute error (MAE) score the observed test coordinates."
+        batch_size = 32
     lines = [
         r"\begin{table}[pos=!htbp]", r"\centering", r"\scriptsize",
-        rf"\caption{{{audit.latex_escape(dataset)} forecasting. MSE and MAE are means $\pm$ sample SD over five seeds for learned models. "
-        r"Resource columns give trainable parameter counts, mean peak allocated GPU memory (MiB), training time (ms per iteration), "
-        r"and inference time (ms per series). Persistence was evaluated once. "
-        r"Bold and underlined values indicate first and second place, respectively.}",
+        r"\caption{" + task + " "
+        + r"For learned models, errors are means \(\pm\) sample standard deviations over five seeds. Peak allocated GPU memory (MiB), training time (ms per iteration) and inference time (ms per series) are means across the same runs at batch size "
+        + str(batch_size) + r". Parameter counts include all trainable tensors. Last-observation persistence was evaluated once. Dashes mark inapplicable training measures. Bold and underlined values indicate first and second place, respectively.}",
         rf"\label{{{label}}}", r"\setlength{\tabcolsep}{3pt}",
         r"\begin{tabular}{lrrrrrrr}", r"\toprule",
         r" & & & & \multicolumn{2}{c}{Peak memory (MiB)} & \multicolumn{2}{c}{Time (ms)} \\",
@@ -178,12 +183,8 @@ def render_beta_table(rows: list[dict], gate: dict) -> str:
     lines = [
         f"% DTAMI-C model SHA-256: {gate['corrected_model_sha256']}",
         f"% Experiment source tree SHA-256: {gate['to_source_tree_sha256']}",
-        r"\begin{table}[pos=!hb]", r"\centering", r"\small",
-        r"\caption{Effect of the Parseval coefficient $\beta$ on USHCN forecasting error and "
-        r"time advancement. Each cell gives the mean $\pm$ sample SD over five seeds, with the "
-        r"two-sided 95\% Student-$t$ confidence interval below. Both structural errors are "
-        r"multiplied by $10^3$ for display. Bold and underlined means indicate the lowest "
-        r"and second-lowest values in each metric column, respectively.}",
+        r"\begin{table}[pos=!tbp]", r"\centering", r"\small",
+        r"\caption{Effect of the Parseval coefficient \(\beta\) on \dtami{} in USHCN forecasting. Mean squared error (MSE) and mean absolute error (MAE) score the observed test values. The basis residual and the relative composition error in Eq.~\eqref{eq:diagnostics} are multiplied by \(10^3\) for display. Each cell gives the mean \(\pm\) sample standard deviation over five seeds and the two-sided 95\% Student-\(t\) confidence interval for the mean. Bold and underlined means indicate the lowest and second-lowest values, respectively.}",
         r"\label{tab:ushcn-current-beta}", r"\setlength{\tabcolsep}{3pt}",
         r"\begin{tabular}{lrrrr}", r"\toprule",
         r"$\beta$ & MSE & MAE & Basis error & Composition defect \\", r"\midrule",

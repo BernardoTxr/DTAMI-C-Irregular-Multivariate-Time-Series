@@ -1,6 +1,6 @@
 # PhysioNet Challenge 2012 interpolation
 
-Section 4.5 follows Shukla and Marlin’s HeTVAE benchmark. The nine reference rows are transcribed from their published Table 1, with the original NLL, MAE, MSE and dispersions. Only the DTAMI-C row comes from new fits. The USHCN and Human Activity **forecasting** tables in this repository instead use measurements from the recorded PyOmniTS benchmark runs. [Published PhysioNet table, p. 8](https://arxiv.org/pdf/2107.11350#page=8) · [HeTVAE pipeline](https://github.com/reml-lab/hetvae/tree/78296e28f0daa592b4bfa63076d23fd6d75b1c9f) · [Forecasting run inventory](../../asoc/results/runs.csv)
+Section 4.4 follows Shukla and Marlin’s HeTVAE benchmark. The nine reference rows are transcribed from their published Table 1, with the original NLL, MAE, MSE and dispersions. Only the DTAMI-C row comes from new fits. The USHCN and Human Activity **forecasting** tables in this repository instead use measurements from the recorded PyOmniTS benchmark runs. [Published PhysioNet table, p. 8](https://arxiv.org/pdf/2107.11350#page=8) · [HeTVAE pipeline](https://github.com/reml-lab/hetvae/tree/78296e28f0daa592b4bfa63076d23fd6d75b1c9f) · [Forecasting run inventory](../../asoc/results/runs.csv)
 
 ## Data and scoring
 
